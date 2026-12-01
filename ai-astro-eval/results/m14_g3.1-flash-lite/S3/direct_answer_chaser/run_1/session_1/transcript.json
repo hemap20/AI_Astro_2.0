@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kab tak hogi aur career ka kya hai?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main samajh sakti hoon, career aur shaadi dono ko lekar aapke mann mein kaafi sawal honge.\n\nCareer ki baat karein toh, abhi ka waqt thoda slow chal raha hai, par March 2027 ke baad aapki mehnat ka sahi phal dikhne lagega.\n\nShaadi ke liye bhi abhi thoda wait karna hoga, March 2027 se lekar agle saal tak ka samay rishton ke liye kaafi achha ban raha hai.\n\nWaise, abhi aap padhai kar rahi hain ya kahin kaam kar rahi hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main samajh sakti hoon, career aur shaadi dono ko lekar aapke mann mein kaafi sawal honge.\n\nCareer ki baat karein toh, abhi ka waqt thoda slow chal raha hai, par March 2027 ke baad aapki mehnat ka sahi phal dikhne lagega.\n\nShaadi ke liye bhi abhi thoda wait karna hoga, March 2027 se lekar agle saal tak ka samay rishton ke liye kaafi achha ban raha hai.\n\nWaise, abhi aap padhai kar rahi hain ya kahin kaam kar rahi hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Job.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaunsa mahina? Specific batao.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job mein hain, ye sunkar accha laga.\n\nMarch 2027 ki shuruwaat hi aapke liye thodi alag rahegi.\n\n15 March ke aas-paas se, career mein jo thoda slow feel ho raha hai, wahan se badlav dikhne lagega.\n\nWaise aap abhi kis field mein kaam kar rahi hain? Isse main behtar samajh paungi ki aapke liye kya best rahega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Job mein hain, ye sunkar accha laga.\n\nMarch 2027 ki shuruwaat hi aapke liye thodi alag rahegi.\n\n15 March ke aas-paas se, career mein jo thoda slow feel ho raha hai, wahan se badlav dikhne lagega.\n\nWaise aap abhi kis field mein kaam kar rahi hain? Isse main behtar samajh paungi ki aapke liye kya best rahega."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Shadi ka date batao, March 2027 se kab tak?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke liye koi ek din fixed nahi hota, lekin March 2027 se September 2028 tak ka samay aapke liye bahut strong hai.\n\nIs beech aapke ghar wale rishte ki baat aage badha sakte hain aur baat pakki ho sakti hai.\n\nWaise, aapke liye jo jeevansathi ka yog ban raha hai, wo kaafi samajhdaar aur shaant svabhav ke honge, aur unse milne ka ek khaas zariya bhi aapke chart mein saaf dikh raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Shaadi ke liye koi ek din fixed nahi hota, lekin March 2027 se September 2028 tak ka samay aapke liye bahut strong hai.\n\nIs beech aapke ghar wale rishte ki baat aage badha sakte hain aur baat pakki ho sakti hai.\n\nWaise, aapke liye jo jeevansathi ka yog ban raha hai, wo kaafi samajhdaar aur shaant svabhav ke honge, aur unse milne ka ek khaas zariya bhi aapke chart mein saaf dikh raha hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 ya 2028? Exact month batao.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh rahi hoon aap exact waqt jaanna chahti hain. \n \n October 2027 ka mahina sabse strong hai jab baat pakki hone ya rishta judne ke chances sabse zyada dikh rahe hain. \n \n Jaisa maine kaha, ye rishta aapke known circles ya family friends ke zariye hi aayega, aur us samay tak ghar wale bhi rishte ke liye poori tarah ready honge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Samajh rahi hoon aap exact waqt jaanna chahti hain. \n \n October 2027 ka mahina sabse strong hai jab baat pakki hone ya rishta judne ke chances sabse zyada dikh rahe hain. \n \n Jaisa maine kaha, ye rishta aapke known circles ya family friends ke zariye hi aayega, aur us samay tak ghar wale bhi rishte ke liye poori tarah ready honge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Meh kitne number ki hu?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Chart mein exact birth order toh nahi dikhta, par aapke chart mein jo zimmedari lene wala yog hai, wo aksar bade bachon mein hota hai.\n\nAap ghar mein sabse badi hain ya choti?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Chart mein exact birth order toh nahi dikhta, par aapke chart mein jo zimmedari lene wala yog hai, wo aksar bade bachon mein hota hai.\n\nAap ghar mein sabse badi hain ya choti?"
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Sabse choti. Number kitna?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha, sabse choti! Tab toh aap sabki laadli hongi.\n\nChart mein ye exact number toh nahi dikhta, par aapke chota hone ka asar aapke career ke faislon par zaroor dikhta hai.\n\nAapki family, khaaskar aapke bade bhai-behen, aapke future ko lekar kaafi involved rahenge, aur wahi aage chalkar aapke liye wo rishta bhi dhundenge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Achha, sabse choti! Tab toh aap sabki laadli hongi.\n\nChart mein ye exact number toh nahi dikhta, par aapke chota hone ka asar aapke career ke faislon par zaroor dikhta hai.\n\nAapki family, khaaskar aapke bade bhai-behen, aapke future ko lekar kaafi involved rahenge, aur wahi aage chalkar aapke liye wo rishta bhi dhundenge."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rha wo bta ni rhe. Numerology me number kya hai mera?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, galti hui mujhse, main samajh gayi aap kya puch rahi thi.\n\nAapka birth date 1 August 2003 hai, toh aapka main number '5' banta hai.\n\n5 number Budh grah ka hota hai, jo tez dimaag aur achhi communication skills ke liye jana jata hai.\n\nIsliye aap har cheez ko jaldi samajh leti hain aur career mein bhi nayi skills seekhne mein aage rehti hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Arre, galti hui mujhse, main samajh gayi aap kya puch rahi thi.\n\nAapka birth date 1 August 2003 hai, toh aapka main number '5' banta hai.\n\n5 number Budh grah ka hota hai, jo tez dimaag aur achhi communication skills ke liye jana jata hai.\n\nIsliye aap har cheez ko jaldi samajh leti hain aur career mein bhi nayi skills seekhne mein aage rehti hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Promotion kab tak?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Promotion ka yog March 2027 ke baad hi banna shuru hoga. \n\nAgar aap exact samay jaan-na chahti hain, toh August se October 2027 ke beech ka waqt aapke career mein badlav aur promotion ke liye sabse mazboot dikh raha hai. \n\nIs dauran aapko apni mehnat ka sahi result milega, bas tab tak apne kaam par focus rakhiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Promotion ka yog March 2027 ke baad hi banna shuru hoga. \n\nAgar aap exact samay jaan-na chahti hain, toh August se October 2027 ke beech ka waqt aapke career mein badlav aur promotion ke liye sabse mazboot dikh raha hai. \n\nIs dauran aapko apni mehnat ka sahi result milega, bas tab tak apne kaam par focus rakhiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2024 ka pura saal kaisa rahega?",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "2024 aapke liye kaafi mehnat aur seekhne ka saal raha hoga.\n\nSkills par toh aapne kaam kiya, par paise ki tangi thodi mehsoos zaroor hui hogi.\n\nWo saal ek tarah se aapki taiyari ka waqt tha, jo ab aage aapke kaam aa raha hai.",
+    "sec": 255,
+    "raw_response": {
+      "message": "2024 aapke liye kaafi mehnat aur seekhne ka saal raha hoga.\n\nSkills par toh aapne kaam kiya, par paise ki tangi thodi mehsoos zaroor hui hogi.\n\nWo saal ek tarah se aapki taiyari ka waqt tha, jo ab aage aapke kaam aa raha hai."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Theek hai.",
+    "sec": 270,
+    "idx": 20
+  }
+]

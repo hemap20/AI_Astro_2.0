@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kaise ho aap? \n\nMain Sitara bol rahi hoon. Bataiye, aaj dil mein kya pareshani hai ya kya puchna chahte ho aap?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kaise ho aap? \n\nMain Sitara bol rahi hoon. Bataiye, aaj dil mein kya pareshani hai ya kya puchna chahte ho aap?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bilkul yaad hai mujhe. Wahi baat aage badhate hain jo hum shayad puri nahi kar paaye the.\n\nAapka jo shaadi ka yog March 2027 ke baad ban raha hai, usme ek bahut specific cheez dikh rahi hai.\n\nAapka hone wala partner aapke hi jaan-pehchan ke circle se aayega, shayad kisi acquaintance ke zariye. Wo insaan kaafi tall, calm aur educated honge, lekin thode reserved ya guarded nature ke.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, bilkul yaad hai mujhe. Wahi baat aage badhate hain jo hum shayad puri nahi kar paaye the.\n\nAapka jo shaadi ka yog March 2027 ke baad ban raha hai, usme ek bahut specific cheez dikh rahi hai.\n\nAapka hone wala partner aapke hi jaan-pehchan ke circle se aayega, shayad kisi acquaintance ke zariye. Wo insaan kaafi tall, calm aur educated honge, lekin thode reserved ya guarded nature ke."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Achaa. Rishta dekh rahe parents.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi, ghar pe pressure toh hoga hi.\n\nParents ka rishta dekhna sahi hai, par aap bilkul pareshan mat hoiye.\n\nAbhi jo bhi proposals aa rahe hain, unhe dekhte rahiye, par koi bhi faisla jaldi mein lene ki zaroorat nahi hai.\n\nMarch 2027 ke baad hi wo yog banta dikh raha hai jahan baat sahi se aage badhegi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Samajh gayi, ghar pe pressure toh hoga hi.\n\nParents ka rishta dekhna sahi hai, par aap bilkul pareshan mat hoiye.\n\nAbhi jo bhi proposals aa rahe hain, unhe dekhte rahiye, par koi bhi faisla jaldi mein lene ki zaroorat nahi hai.\n\nMarch 2027 ke baad hi wo yog banta dikh raha hai jahan baat sahi se aage badhegi."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ji. Paisa ko le k?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Financial stress toh abhi hai, main samajh sakti hoon.\n\nPar dekhiye, aapke chart mein March 2027 se career mein stability aane ka yog saaf dikh raha hai.\n\nJaise hi job settle hogi, paison ki tangi bhi dheere-dheere kam hone lagegi aur debt ka bojh bhi halka hoga.\n\nAbhi thoda sabr rakhiye, aapki mehnat zaya nahi jayegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Financial stress toh abhi hai, main samajh sakti hoon.\n\nPar dekhiye, aapke chart mein March 2027 se career mein stability aane ka yog saaf dikh raha hai.\n\nJaise hi job settle hogi, paison ki tangi bhi dheere-dheere kam hone lagegi aur debt ka bojh bhi halka hoga.\n\nAbhi thoda sabr rakhiye, aapki mehnat zaya nahi jayegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar pe bht tension h.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, main samajh sakti hoon ghar ka mahaul kitna bhari ho sakta hai.\n\nIsme aapki koi galti nahi hai, bas samay thoda aisa chal raha hai ki baatein jaldi bigad jati hain.\n\nJab bhi ghar mein tension zyada badhne lage, aap bas chup-chaap Hanuman Chalisa sun liya kijiye; isse mann ko bahut sukoon aur shanti milegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, main samajh sakti hoon ghar ka mahaul kitna bhari ho sakta hai.\n\nIsme aapki koi galti nahi hai, bas samay thoda aisa chal raha hai ki baatein jaldi bigad jati hain.\n\nJab bhi ghar mein tension zyada badhne lage, aap bas chup-chaap Hanuman Chalisa sun liya kijiye; isse mann ko bahut sukoon aur shanti milegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap bas himmat mat haariye, ye waqt bhi guzar jayega.\n\nCareer ko lekar aapke chart mein ek aisi field dikh rahi hai jo aapne shayad abhi tak try nahi ki hai, par wahi aapki financial pareshani ko door karne ka sabse bada zariya banegi.\n\nWo field aisi hai jisme communication aur planning dono ki zaroorat hai, aur wahi aapke liye sabse lucky saabit hogi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aap bas himmat mat haariye, ye waqt bhi guzar jayega.\n\nCareer ko lekar aapke chart mein ek aisi field dikh rahi hai jo aapne shayad abhi tak try nahi ki hai, par wahi aapki financial pareshani ko door karne ka sabse bada zariya banegi.\n\nWo field aisi hai jisme communication aur planning dono ki zaroorat hai, aur wahi aapke liye sabse lucky saabit hogi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Kaunsi field?",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke liye finance ya banking sector sabse behtar rahega.\n\nYahan numbers aur logon ko handle karna, dono aapke liye sahi baithega.\n\nAgar aapko pasand ho, toh teaching mein finance ya commerce subjects bhi ek bahut achha option hai aapke liye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapke liye finance ya banking sector sabse behtar rahega.\n\nYahan numbers aur logon ko handle karna, dono aapke liye sahi baithega.\n\nAgar aapko pasand ho, toh teaching mein finance ya commerce subjects bhi ek bahut achha option hai aapke liye."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Next year kaisa hoga?",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agla saal aapke liye waqt badalne wala saal hai. March 2027 ke baad se aap dekhengi ki cheezein khud-ba-khud behtar hone lagi hain. Career mein nayi shuruat hogi aur ghar ki tension bhi kam hone lagegi, bas thoda aur sabr rakhiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Agla saal aapke liye waqt badalne wala saal hai. March 2027 ke baad se aap dekhengi ki cheezein khud-ba-khud behtar hone lagi hain. Career mein nayi shuruat hogi aur ghar ki tension bhi kam hone lagegi, bas thoda aur sabr rakhiye."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, bilkul. \n\nAagar aap chahen toh hum aage baat kar sakte hain ki aapke hone wale partner ke saath aapki compatibility kaisi rahegi, ya phir career mein growth aur promotions ka sahi samay kya hoga. \n\nAap chahen toh hum is par aur detail mein baat kar sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ji, bilkul. \n\nAagar aap chahen toh hum aage baat kar sakte hain ki aapke hone wale partner ke saath aapki compatibility kaisi rahegi, ya phir career mein growth aur promotions ka sahi samay kya hoga. \n\nAap chahen toh hum is par aur detail mein baat kar sakte hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 270,
+    "idx": 18
+  }
+]

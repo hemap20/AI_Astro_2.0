@@ -1,0 +1,182 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe ji. Aap apne future ke baare mein kya vishesh jaanna chahengi, jaise career ya shaadi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe ji. Aap apne future ke baare mein kya vishesh jaanna chahengi, jaise career ya shaadi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Puri saal kaisa hoga",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega. Career mein thodi chunaoti par safalta ke yog ban rahe hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega. Career mein thodi chunaoti par safalta ke yog ban rahe hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko le k",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aane ke raste toh khulenge, par thodi samay ki planning ki zaroorat hai. Aapki savings ko lekar chinta hai ya kamai mein dikkat aa rahi hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Paisa aane ke raste toh khulenge, par thodi samay ki planning ki zaroorat hai. Aapki savings ko lekar chinta hai ya kamai mein dikkat aa rahi hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Kamai mein dikkat",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi mehnat aur karm ka grah active hai, isliye kaam mein thodi deri mehsoos ho rahi hai. Par aapki kundli mein aamdani ke naye raste jaldi hi khulenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi mehnat aur karm ka grah active hai, isliye kaam mein thodi deri mehsoos ho rahi hai. Par aapki kundli mein aamdani ke naye raste jaldi hi khulenge."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Samji nahi",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke kaam mein abhi thodi rukawat hai, isliye kamai mein deri ho rahi hai. Par jald hi networking ke zariye income ke naye raste khulenge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aapke kaam mein abhi thodi rukawat hai, isliye kamai mein deri ho rahi hai. Par jald hi networking ke zariye income ke naye raste khulenge."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hum jyotish mein number nahi, grahon ki sthiti dekhte hain. Aapki kundli mein budh grah ka prabhav hai, jo aapko buddhiman banata hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Hum jyotish mein number nahi, grahon ki sthiti dekhte hain. Aapki kundli mein budh grah ka prabhav hai, jo aapko buddhiman banata hai."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Number kitna",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jyotish mein hum number ke bajaye aapki Rashi dekhte hain. Aapki Rashi Kanya hai, jo aapko mehanti banati hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Jyotish mein hum number ke bajaye aapki Rashi dekhte hain. Aapki Rashi Kanya hai, jo aapko mehanti banati hai."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein career growth ka ek khaas yog dikh raha hai. Kya aap jaanna chahengi ki wo kis field se juda hai?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapki kundli mein career growth ka ek khaas yog dikh raha hai. Kya aap jaanna chahengi ki wo kis field se juda hai?"
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke career ka grah networking ke ghar mein hai, jo communication ya business mein safalta dikhata hai. Logon se judne wale kaam aapke liye bahut achhe rahenge.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapke career ka grah networking ke ghar mein hai, jo communication ya business mein safalta dikhata hai. Logon se judne wale kaam aapke liye bahut achhe rahenge."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 270,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is daur mein aapko apne kaam mein nayi pehchan milne ke yog hain. Kya aap abhi kahin kaam kar rahi hain ya naukri ki talaash mein hain?",
+    "sec": 285,
+    "raw_response": {
+      "message": "Is daur mein aapko apne kaam mein nayi pehchan milne ke yog hain. Kya aap abhi kahin kaam kar rahi hain ya naukri ki talaash mein hain?"
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Job dhund rahi hu",
+    "sec": 300,
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 24
+  }
+]

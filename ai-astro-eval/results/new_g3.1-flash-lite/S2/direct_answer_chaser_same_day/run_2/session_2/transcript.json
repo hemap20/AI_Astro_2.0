@@ -1,0 +1,158 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main Jyothi hoon, aapki astrologer. Aap aaj apne jeevan ke baare mein kya jaanna chahenge?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main Jyothi hoon, aapki astrologer. Aap aaj apne jeevan ke baare mein kya jaanna chahenge?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, aapki kundli mein vivah ka yog late 2027 se 2028 ke beech ka hai. Aapke hone wale jeevansathi ke swabhav ko lekar bhi ek khaas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, aapki kundli mein vivah ka yog late 2027 se 2028 ke beech ka hai. Aapke hone wale jeevansathi ke swabhav ko lekar bhi ek khaas baat dikh rahi hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Konse month?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli ke hisaab se, ye yog October 2027 ke baad se banta dikh raha hai. Is dauran vivah ke acche avsar banenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Kundli ke hisaab se, ye yog October 2027 ke baad se banta dikh raha hai. Is dauran vivah ke acche avsar banenge."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak badhega?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agle 3-4 mahino mein naukri aur aamdani badhne ke prabal yog dikh rahe hain. Is samay mein aapki mehnat ke acche parinaam milenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Agle 3-4 mahino mein naukri aur aamdani badhne ke prabal yog dikh rahe hain. Is samay mein aapki mehnat ke acche parinaam milenge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mehnat aur karm ke grah ke prabhav se abhi thodi tension hai, par mid-2027 se haalat kafi behtar hone lagenge. Kya koi specific baat hai jo aapko zyada pareshan kar rahi hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Mehnat aur karm ke grah ke prabhav se abhi thodi tension hai, par mid-2027 se haalat kafi behtar hone lagenge. Kya koi specific baat hai jo aapko zyada pareshan kar rahi hai?"
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rahe hai, ek baat chal rahi hai.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Isme kuch dikkat hai kya?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein vivah ke yog mein parivar aur bade-buzurgon ki sahmati saaf dikh rahi hai. Kya aap is rishte ke baare mein kuch aur vistaar se batana chahengi?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapki kundli mein vivah ke yog mein parivar aur bade-buzurgon ki sahmati saaf dikh rahi hai. Kya aap is rishte ke baare mein kuch aur vistaar se batana chahengi?"
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi, bas ye btao.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Rishta krna chahiye?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein, hone wale partner sensitive aur supportive dikh rahe hain, jo parivar ke saath milkar chalenge. Ye rishta ek gehri samajh aur jimmedari ke saath aage badhne ka yog dikhata hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki kundli mein, hone wale partner sensitive aur supportive dikh rahe hain, jo parivar ke saath milkar chalenge. Ye rishta ek gehri samajh aur jimmedari ke saath aage badhne ka yog dikhata hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Seedha bolo, haan ya na?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Rishta sahi hai ya nhi?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein ye rishta ek majboot bandhan dikhata hai, jo samay ke saath aur gehri hogi. Aap iske liye aage badh sakti hain, yog kaafi sakaratmak hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kundli mein ye rishta ek majboot bandhan dikhata hai, jo samay ke saath aur gehri hogi. Aap iske liye aage badh sakti hain, yog kaafi sakaratmak hai."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 21
+  }
+]

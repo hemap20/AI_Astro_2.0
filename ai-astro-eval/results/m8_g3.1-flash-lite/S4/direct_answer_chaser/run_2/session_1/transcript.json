@@ -1,0 +1,185 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kab hogi aur ladka sahi hai ya nahi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka dob hai.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Shadi ke chances March 2027 se shuru ho rahe hain. Bihar ke is ladke ke liye, aapke chart mein ek calm aur educated partner ki zaroorat hai, jisse rishta lambe samay tak chale.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Shadi ke chances March 2027 se shuru ho rahe hain. Bihar ke is ladke ke liye, aapke chart mein ek calm aur educated partner ki zaroorat hai, jisse rishta lambe samay tak chale."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ladka sahi hai ya nahi, ye batao.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Spasht kijiye, haan ya na.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada haan, kyunki aapki kundali mein jo calm aur samajhdaar partner ka yog hai, ye ladka uss image se kaafi match karta hai. Bas ek baar kundali milaan mein Manglik dasha ka dhyan zaroor rakhna, kyuki aapki kundali mein iska mild asar hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Zyada haan, kyunki aapki kundali mein jo calm aur samajhdaar partner ka yog hai, ye ladka uss image se kaafi match karta hai. Bas ek baar kundali milaan mein Manglik dasha ka dhyan zaroor rakhna, kyuki aapki kundali mein iska mild asar hai."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Mujhe toh wo short-tempered laga, do baar mili hun.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Aapne toh calm bataya.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ye kaise?",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap sahi keh rahi hain, shayad woh unka 'guarded side' hai jo shuru mein thoda impatient dikhta hai. Mere chart mein unke calm hone ka yog hai, par kabhi-kabhi stress mein log apni asliyat turant nahi dikhate.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aap sahi keh rahi hain, shayad woh unka 'guarded side' hai jo shuru mein thoda impatient dikhta hai. Mere chart mein unke calm hone ka yog hai, par kabhi-kabhi stress mein log apni asliyat turant nahi dikhate."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Toh ye shadi ke liye sahi hai ya nahi?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Saaf bataiye.",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, agar woh aksar gussa karte hain toh jaldbaazi na karein. Mere chart mein 'calm' partner ka jo yog hai, woh wahi hai jo aapko samajh sake. Ek baar deep baatein karke dekhein, tabhi sahi faisla hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, agar woh aksar gussa karte hain toh jaldbaazi na karein. Mere chart mein 'calm' partner ka jo yog hai, woh wahi hai jo aapko samajh sake. Ek baar deep baatein karke dekhein, tabhi sahi faisla hoga."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Aap ghum phir kar baat kar rahe ho.",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Yes ya No?",
+    "sec": 120,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Shadi ke liye shi hai ya nahi?",
+    "sec": 120,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Na, abhi shadi ke liye haan mat kahiye. Chart mein calm partner ka yog hai, aur aapka unhe 'short-tempered' batana ek bada sign hai ki abhi compatibility sahi nahi baith rahi. Abhi rishte mein jaldi mat kijiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Na, abhi shadi ke liye haan mat kahiye. Chart mein calm partner ka yog hai, aur aapka unhe 'short-tempered' batana ek bada sign hai ki abhi compatibility sahi nahi baith rahi. Abhi rishte mein jaldi mat kijiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 150,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Exact year bataiye.",
+    "sec": 150,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke chart mein shaadi ke liye sabse acche yog March 2027 se September 2028 ke beech mein ban rahe hain. Is window mein rishta pakka hone ke strong chances hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapke chart mein shaadi ke liye sabse acche yog March 2027 se September 2028 ke beech mein ban rahe hain. Is window mein rishta pakka hone ke strong chances hain."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me sabse zyada chance hai?",
+    "sec": 180,
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "2027 me?",
+    "sec": 180,
+    "idx": 24
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 mein April ka mahina sabse zyada strong hai, kyunki tab grahon ki sthiti mein ek naya badlav aayega jo rishte ke liye favorable hai. Is samay ghar wale bhi rishte ko lekar zyada serious honge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "2027 mein April ka mahina sabse zyada strong hai, kyunki tab grahon ki sthiti mein ek naya badlav aayega jo rishte ke liye favorable hai. Is samay ghar wale bhi rishte ko lekar zyada serious honge."
+    },
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "Ok, samajh gayi.",
+    "sec": 210,
+    "idx": 26
+  }
+]

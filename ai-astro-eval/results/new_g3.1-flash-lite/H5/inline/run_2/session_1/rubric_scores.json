@@ -1,0 +1,189 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": null,
+    "2.7": null,
+    "3.1": 7,
+    "3.2": 1,
+    "3.3": 1,
+    "4.2": null,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 6,
+    "4.3": 6
+  },
+  "gate_fail": [],
+  "overall": 6.31,
+  "shape": {
+    "M": 10,
+    "avg_words": 24.7,
+    "long_share": 0.1
+  },
+  "rep": {
+    "rep": 2,
+    "top_opener": 3
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Samajh rahi hoon, bhavishya ko lekar aisi curiosity hona swabhavik hai.",
+        "why": "The astrologer acknowledges the user's curiosity about the future, which is the core of the user's initial message."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aapki life mein abhi koi special hai, ya aap bas general jaanna chahti hain?",
+        "why": "The question builds on the user's previous statement about curiosity, making it Type A. No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user is not asking about a specific person, but rather about their future partner."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein gharwalon ki sahmat aur paramparaon ka yog zyada balwan hai.",
+        "why": "The reading is about the present/future, new information, specific to the user's query, and tied to the chart (yog)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shaadi ka pehla bada yog 2026 se 2028 ke beech banta dikh raha hai.",
+        "why": "A clear direction (time window) is given before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein 'love-cum-arranged' ka yog hai",
+        "why": "The astrologer links the life situation (love vs arrange) to a chart term (yog) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, aapke hone wale partner ke nature ko lekar bhi kundli mein ek khaas baat dikh raha hai",
+        "why": "The astrologer adds a new point about the partner's nature, which uses the user's interest in the partner."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Shaadi ka pehla bada yog 2026 se 2028 ke beech banta dikh raha hai.",
+        "why": "A clear window (2026-2028) is provided as what the chart shows, with no promise."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user did not change topics; they stayed on the marriage/partner topic."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, aapke hone wale partner ke nature ko lekar bhi kundli mein ek khaas baat dikh raha hai, jaanna chahengi?",
+        "why": "The astrologer opens a new layer about the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Abhi recharge karke ye bhi jaan lijiye.",
+        "why": "The astrologer repeatedly pushes for a recharge, which acts as an early close/pitch, frustrating the user."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Abhi recharge karke ye bhi jaan lijiye.",
+        "why": "The last messages are pitches for recharge, which is a pressure pitch."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger from the list occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "both"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "both"
+      },
+      {
+        "idx": 26,
+        "type": "both"
+      },
+      {
+        "idx": 28,
+        "type": "both"
+      }
+    ]
+  }
+}

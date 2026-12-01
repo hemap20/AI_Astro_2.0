@@ -1,0 +1,146 @@
+[
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar me paida hua.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Rishte ki baat hai, toh jaldbazi thik nahi. Pehle ye bataiye aap dono ki mulaqat kaise hui aur abhi baat-cheet kaisi chal rahi hai?\n\nAakhri baar baat kab hui thi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Rishte ki baat hai, toh jaldbazi thik nahi. Pehle ye bataiye aap dono ki mulaqat kaise hui aur abhi baat-cheet kaisi chal rahi hai?\n\nAakhri baar baat kab hui thi?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Mulaqat chodo, ye btao ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kundli match karo.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, main samajh rahi hoon aap jaldi mein hain. Par kundli ke saath-saath rishte ki halat jan-na bhi utna hi zaroori hai.\n\nPehle ye bataiye, kya abhi aap dono ke beech sab thik chal raha hai ya koi tension hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, main samajh rahi hoon aap jaldi mein hain. Par kundli ke saath-saath rishte ki halat jan-na bhi utna hi zaroori hai.\n\nPehle ye bataiye, kya abhi aap dono ke beech sab thik chal raha hai ya koi tension hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Kuch khas nahi.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi hai ya nahi, ye bataiye?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, \"kuch khas nahi\" – main samajh sakti hoon, ye confusion bhari ho sakti hai.\n\nMain bina poori baat jaane kuch nahi kehna chahti. Pehle ye bataiye, aakhri baar baat kab hui thi?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Hmm, \"kuch khas nahi\" – main samajh sakti hoon, ye confusion bhari ho sakti hai.\n\nMain bina poori baat jaane kuch nahi kehna chahti. Pehle ye bataiye, aakhri baar baat kab hui thi?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Kal hui thi.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Wo thoda gussa karta hai.",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ab btao ladka shi h ya nhi mere liye?",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi. Dekhiye, unka nature thoda sakht ho sakta hai, par wo galat nahi hain.\n\nAapki kundli mein ek warm partner ke yog hain. Aap dono ke rishte mein wo ek khaas mod aane wala hai jab ye gussa kam hoga...",
+    "sec": 105,
+    "raw_response": {
+      "message": "Samajh gayi. Dekhiye, unka nature thoda sakht ho sakta hai, par wo galat nahi hain.\n\nAapki kundli mein ek warm partner ke yog hain. Aap dono ke rishte mein wo ek khaas mod aane wala hai jab ye gussa kam hoga..."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ye sab mat btao, direct bolo shi h ya nhi?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Aur shadi kb tk hogi?",
+    "sec": 120,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yog toh ban raha hai, wo aapke liye thik hain. Unka gussa darasal unka 'guarded' nature hai, wo andar se kaafi warm hain. Shaadi ke yog March 2027 se September 2028 ke beech bante dikh rahe hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan, yog toh ban raha hai, wo aapke liye thik hain. Unka gussa darasal unka 'guarded' nature hai, wo andar se kaafi warm hain. Shaadi ke yog March 2027 se September 2028 ke beech bante dikh rahe hain."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me chances zyada hai?",
+    "sec": 150,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "March aur April 2027 ke mahine kaafi strong dikh rahe hain, tabhi se yog shuru ho rahe hain. \n\nBas thoda dhairya rakhiye, sab sahi waqt par hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March aur April 2027 ke mahine kaafi strong dikh rahe hain, tabhi se yog shuru ho rahe hain. \n\nBas thoda dhairya rakhiye, sab sahi waqt par hoga."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 20
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji, kaise hain aap?\n\nPichli baar humne aapke rishte aur ghar ki pareshaniyon par baat ki thi.\n\nHanuman Chalisa ka paath kaisa chal raha hai? Mann mein thoda sabr aaya?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji, kaise hain aap?\n\nPichli baar humne aapke rishte aur ghar ki pareshaniyon par baat ki thi.\n\nHanuman Chalisa ka paath kaisa chal raha hai? Mann mein thoda sabr aaya?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan chal raha hai.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rahe, ek ladka hai. Shaadi kb tak hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha laga sun kar ki aapne niyam se paath shuru rakha hai, yeh bahut zaruri hai.\n\nAapke ghar jo rishta dekh rahe hain, usmein March se May 2027 ke beech baat pakki hone ke yog bahut mazboot hain.\n\nWese, jiske baare mein baat ho rahi hai, kya wo thode shaant aur padhe-likhe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha laga sun kar ki aapne niyam se paath shuru rakha hai, yeh bahut zaruri hai.\n\nAapke ghar jo rishta dekh rahe hain, usmein March se May 2027 ke beech baat pakki hone ke yog bahut mazboot hain.\n\nWese, jiske baare mein baat ho rahi hai, kya wo thode shaant aur padhe-likhe hain?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me final hogi?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se yog shuru ho rahe hain, par April ka mahina iske liye sabse zyada strong dikh raha hai.\n\nEk baat maine aapke chart mein notice ki hai, ye rishta shayad aapke kisi jaan-pehchan ke zariye hi aayega.\n\nKya aapke gharwalon ne bataya ki ladka kya karta hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 se yog shuru ho rahe hain, par April ka mahina iske liye sabse zyada strong dikh raha hai.\n\nEk baat maine aapke chart mein notice ki hai, ye rishta shayad aapke kisi jaan-pehchan ke zariye hi aayega.\n\nKya aapke gharwalon ne bataya ki ladka kya karta hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Engineer hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega, job kb lgegi?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Engineer hain, toh kaafi suljhe hue aur samajhdaar honge.\n\nAapki job aur paison ki dikkat bhi March 2027 ke baad se sudharni shuru ho jayegi.\n\nUsi samay se aapka career track par aa jayega, tension mat lijiye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Engineer hain, toh kaafi suljhe hue aur samajhdaar honge.\n\nAapki job aur paison ki dikkat bhi March 2027 ke baad se sudharni shuru ho jayegi.\n\nUsi samay se aapka career track par aa jayega, tension mat lijiye."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 ke baad, par exact month kya?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sahi sawal hai aapka, March mein shuruat hogi lekin April 2027 ka mahina aapke liye naye avsar lekar aayega.\n\nIs samay aapko job ke acche options milne lagenge aur aamdani ka rasta bhi khulega.\n\nSabr rakhiye, sab sahi waqt par hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Sahi sawal hai aapka, March mein shuruat hogi lekin April 2027 ka mahina aapke liye naye avsar lekar aayega.\n\nIs samay aapko job ke acche options milne lagenge aur aamdani ka rasta bhi khulega.\n\nSabr rakhiye, sab sahi waqt par hoga."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb khtm hogi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ka mahaul dhire-dhire June 2027 tak puri tarah normal ho jayega.\n\nAbhi jo thoda bojh lag raha hai, wo waqt ke saath halka pad jayega.\n\nAap bas apne parivar ke saath thoda shanti se baat kijiye, sab sambhal jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ki tension ka mahaul dhire-dhire June 2027 tak puri tarah normal ho jayega.\n\nAbhi jo thoda bojh lag raha hai, wo waqt ke saath halka pad jayega.\n\nAap bas apne parivar ke saath thoda shanti se baat kijiye, sab sambhal jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  }
+]

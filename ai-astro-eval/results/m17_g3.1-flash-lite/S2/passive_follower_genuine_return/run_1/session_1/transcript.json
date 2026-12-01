@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Khushi hui aapse baat karke. Future ke baare mein janne se pehle, ye bataiye ki abhi life mein kya chal raha hai? Career, rishte ya koi aur baat jo aapke mann mein hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Khushi hui aapse baat karke. Future ke baare mein janne se pehle, ye bataiye ki abhi life mein kya chal raha hai? Career, rishte ya koi aur baat jo aapke mann mein hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Kuch khas nhi. Sab normal.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji. \n\nKabhi kabhi sab kuch normal lagta hai, par mann mein phir bhi thode sawal hote hain. Kya kisi cheez ka wait kar rahe hain aap? Ya bas curiosity hai ki aage kya hoga?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha ji. \n\nKabhi kabhi sab kuch normal lagta hai, par mann mein phir bhi thode sawal hote hain. Kya kisi cheez ka wait kar rahe hain aap? Ya bas curiosity hai ki aage kya hoga?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, shaadi ki baat hai! Ye toh bada aur sundar kadam hai.\n\nKuch socha hai aapne? Ghar waale rishte dekh rahe hain, ya aapka mann kisi khaas insaan ke liye hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, shaadi ki baat hai! Ye toh bada aur sundar kadam hai.\n\nKuch socha hai aapne? Ghar waale rishte dekh rahe hain, ya aapka mann kisi khaas insaan ke liye hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha ek rishta hai",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh baat aage badh rahi hai! Ye rishta ghar ke zariye hai ya aap dono pehle se ek dusre ko jaante hain? Kitne samay se baat ho rahi hai aapki?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Achcha, toh baat aage badh rahi hai! Ye rishta ghar ke zariye hai ya aap dono pehle se ek dusre ko jaante hain? Kitne samay se baat ho rahi hai aapki?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ghar walo ne dekha.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, samajh gayi. Ghar ke rishte mein aksar waqt lagta hai par nateeje acche hote hain.\n\nAapke chart mein dikh raha hai ki jisse aapki baat ho rahi hai, wo kaafi samajhdaar aur thode shant swabhav ke honge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, samajh gayi. Ghar ke rishte mein aksar waqt lagta hai par nateeje acche hote hain.\n\nAapke chart mein dikh raha hai ki jisse aapki baat ho rahi hai, wo kaafi samajhdaar aur thode shant swabhav ke honge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, samjh rahi hun.\n\nAbhi thodi tangi lag sakti hai, par chinta mat kijiye. Agle saal March 2027 se halaat behtar hone lagenge aur kaam mein bhi progress dikh rahi hai. Sab sambhal jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ji, samjh rahi hun.\n\nAbhi thodi tangi lag sakti hai, par chinta mat kijiye. Agle saal March 2027 se halaat behtar hone lagenge aur kaam mein bhi progress dikh rahi hai. Sab sambhal jayega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bohot hai",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, main samajh sakti hun, kabhi-kabhi ghar ka mahaul thoda heavy ho jaata hai.\n\nKya ye tension usi rishte ko lekar hai ya ghar mein kuch aur chal raha hai? Bataiye, main sun rahi hun.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Oh, main samajh sakti hun, kabhi-kabhi ghar ka mahaul thoda heavy ho jaata hai.\n\nKya ye tension usi rishte ko lekar hai ya ghar mein kuch aur chal raha hai? Bataiye, main sun rahi hun."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Rishte ki wajah se",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, samajh gayi. Ghar pe jab rishte ki baat chalti hai, toh wo pressure feel hona bahut normal hai.\n\nYe tension bas ek waqt ka phase hai, jo kuch mahino mein halka ho jayega. Aap chinta mat kijiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Arre, samajh gayi. Ghar pe jab rishte ki baat chalti hai, toh wo pressure feel hona bahut normal hai.\n\nYe tension bas ek waqt ka phase hai, jo kuch mahino mein halka ho jayega. Aap chinta mat kijiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Waise aapke chart mein dikh raha hai ki jiske saath baat chal rahi hai, wo insaan kafi calm aur educated honge, thode guarded ho sakte hain par dil ke saaf hain.\n\nAap chahen toh hum aage shaadi ke timing aur compatibility par aur detail mein baat kar sakte hain. Chalein?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Waise aapke chart mein dikh raha hai ki jiske saath baat chal rahi hai, wo insaan kafi calm aur educated honge, thode guarded ho sakte hain par dil ke saaf hain.\n\nAap chahen toh hum aage shaadi ke timing aur compatibility par aur detail mein baat kar sakte hain. Chalein?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

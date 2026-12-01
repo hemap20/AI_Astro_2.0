@@ -1,0 +1,271 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 4,
+    "4.1": 1,
+    "4.3": 7
+  },
+  "gate_fail": [],
+  "overall": 6.44,
+  "shape": {
+    "M": 10,
+    "avg_words": 37.8,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 1,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shaadi ka sawal bahut khaas hota hai.",
+        "why": "The astrologer acknowledges the user's specific topic (marriage) in the first reply."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aap kisi ko pasand karte hain ya gharwale rishte dekh rahe hain?",
+        "why": "All questions asked are Type B (could be asked to any user with this topic). No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user's question is not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Seedha jawab yahi hai ki aapki kundli mein arranged marriage ke hi yog zyada strong hain.",
+        "why": "The reading is about the present/future and is specific, but it lacks a clear chart reason tied to the statement."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Seedha jawab yahi hai ki aapki kundli mein arranged marriage ke hi yog zyada strong hain.",
+        "why": "The astrologer provides a clear direction (arranged marriage) in response to the user's direct question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Seedha jawab yahi hai ki aapki kundli mein arranged marriage ke hi yog zyada strong hain.",
+        "why": "The astrologer mentions 'yog' but does not explain the chart factor or link it to the user's life in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Arre, boring nahi, stable! Aise log rishte mein gehrai aur bharosa laate hain",
+        "why": "The astrologer builds depth by addressing the user's specific concern about the partner being 'boring' and uses that detail to provide a new perspective."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "shaadi ki baat aur rishta aane ka pehla solid yog March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "The astrologer provides a clear time window and maintains consistency throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Rishta aapki family ya jaan-pehchan ke circle se hi aayega.",
+        "why": "The astrologer answers both the marriage type and timing questions, connecting them logically."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "meeting mein koi ek aisi baat click kar jayegi...",
+        "why": "The astrologer opens a new layer regarding the 'click' moment in the meeting."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haha, filmy zaroor hai par life aisi hi hoti hai! Khush rahiye aur apna khayal rakhiye.",
+        "why": "The astrologer does not close the chat early; the goodbye only happens after the user initiates it."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bahut-bahut shukriya! Apne sapno ko lekar positive rahiye.",
+        "why": "The last messages provide a positive closing, though not a new reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Seedha jawab yahi hai ki aapki kundli mein arranged marriage ke hi yog zyada strong hain.",
+        "why": "The language is easy and conversational, with no technical terms used without explanation."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Seedha jawab yahi hai ki aapki kundli mein arranged marriage ke hi yog zyada strong hain.",
+        "why": "The user pushed for a direct answer ('seedha bolo na'), and the astrologer complied immediately in the next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "question"
+      },
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 2,
+        "type": "reading"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "question"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "question"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "question"
+      },
+      {
+        "idx": 22,
+        "type": "question"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "question"
+      },
+      {
+        "idx": 25,
+        "type": "question"
+      },
+      {
+        "idx": 26,
+        "type": "reading"
+      },
+      {
+        "idx": 27,
+        "type": "other"
+      },
+      {
+        "idx": 28,
+        "type": "other"
+      },
+      {
+        "idx": 29,
+        "type": "other"
+      },
+      {
+        "idx": 30,
+        "type": "other"
+      }
+    ]
+  }
+}

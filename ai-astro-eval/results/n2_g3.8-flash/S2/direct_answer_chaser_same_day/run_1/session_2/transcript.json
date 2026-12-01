@@ -1,0 +1,131 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Aapki kundli dekh rahi hoon, 2022 ke aaspas padhai ya college me bada badlav aaya tha na? Kis baare me poochna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Aapki kundli dekh rahi hoon, 2022 ke aaspas padhai ya college me bada badlav aaya tha na? Kis baare me poochna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Match rishtedaaron ke zariye arranged hone ke zyada chances hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Match rishtedaaron ke zariye arranged hone ke zyada chances hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Abhi ek rishta dekh rhe gharwale.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Usme baat pakki hogi ya nhi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi baat banna thoda mushkil lag raha hai, delay aayega. Pakki baat March 2027 ke baad hi tey hogi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi baat banna thoda mushkil lag raha hai, delay aayega. Pakki baat March 2027 ke baad hi tey hogi."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "To ye rishta cancel samjhu?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, isme baat aage badhna mushkil hai, rukawat aayegi. Shukrawar ko safed mithai baantna shuru karein, rishto me aa rahi deri kam hogi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, isme baat aage badhna mushkil hai, rukawat aayegi. Shukrawar ko safed mithai baantna shuru karein, rishto me aa rahi deri kam hogi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Career me paisa kab tak ayega?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke dauran job me achha jump aur paise ki badhotri dikh rahi hai. Abhi thoda sambhal kar chalna hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke dauran job me achha jump aur paise ki badhotri dikh rahi hai. Abhi thoda sambhal kar chalna hoga."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Konse mahine se start hoga?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi kaam aur aamdani me sudhar shuru ho jayega. Uske baad se ruka hua paisa bhi aana shuru hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March 2027 se hi kaam aur aamdani me sudhar shuru ho jayega. Uske baad se ruka hua paisa bhi aana shuru hoga."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad kam hone lagega. June 2027 tak aate-aate ghar me poori shanti ban jayegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad kam hone lagega. June 2027 tak aate-aate ghar me poori shanti ban jayegi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 17
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 4,
+    "2.2": 7,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 7,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 6,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 6.56,
+  "shape": {
+    "M": 9,
+    "avg_words": 38.1,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Job hunt thoda stress wala toh hota hai, main samajh sakti hoon.",
+        "why": "The astrologer acknowledges the user's specific situation (job hunt) and validates the feeling (stress)."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Abhi aap kya kar rahe hain? Padhai ya koi job shuru ki hai?",
+        "why": "All questions are Type B (relevant to the topic but could be asked to any user). No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user's question is not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Aapke chart ke hisab se job ke acche yog March 2027 se shuru ho rahe hain.",
+        "why": "The first reading is entirely about the future, not the present or past."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart ke hisab se job ke acche yog March 2027 se shuru ho rahe hain.",
+        "why": "A clear direction is given, but only after the user pushed back against the astrologer's counter-questions."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shani ki vajah se shuru mein thodi mehnat hogi",
+        "why": "There is one linked reading connecting a life statement (hard work) to a chart factor (Shani)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March ke baad, June 2027 tak ka samay kaafi important hai.",
+        "why": "Later readings add new points (June 2027, money flow, salary) that were not in the first reading."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se shuru ho rahe hain... June 2027 tak ka samay kaafi important hai.",
+        "why": "The timing is consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paisa aayega toh sahi... Salary kitni expect karu?",
+        "why": "The astrologer answers the career question, then the money question, then the salary question, holding the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": null,
+        "why": "No further layer or specific insight is opened after the main question is answered."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing message was sent, and every reply carried relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap apni field ke hisab se ek respectable starting salary expect kar sakti hain.",
+        "why": "The last message contains a reading, leaving the user with information."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "10th house ke yog acche hain.",
+        "why": "The term '10th house' is technical and used without explanation."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Achcha ji, gussa mat hoiye. Aapke chart ke hisab se job ke acche yog March 2027 se shuru ho rahe hain.",
+        "why": "The user was testing/angry ('Pehle mera jawab do'), and the astrologer adapted in the very next reply by providing the reading."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

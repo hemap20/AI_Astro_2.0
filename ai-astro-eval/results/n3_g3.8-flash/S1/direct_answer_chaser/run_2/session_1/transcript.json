@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se bulawa aane ke aasaar kam hain. 2023 se 2025 ke beech mehnat zyada rahi par rukaavtein aayi thin, kya aisa hua tha?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Purani job se bulawa aane ke aasaar kam hain. 2023 se 2025 ke beech mehnat zyada rahi par rukaavtein aayi thin, kya aisa hua tha?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Matlab hoga ya nahi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Wahan wapsi ke aasaar na ke barabar hain. Par aapke kaam ke naye raste aage nikal rahe hain, ek khaas mod bhi dikh raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Wahan wapsi ke aasaar na ke barabar hain. Par aapke kaam ke naye raste aage nikal rahe hain, ek khaas mod bhi dikh raha hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Nayi job kab tak milegi? Agle hafte interview hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Khaas mod ye hai ki nayi jagah behtar sambhavna banegi. Agle hafte poori taiyari se jaiye, achhi job ka mazboot yog March 2027 se September 2028 ke beech hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Khaas mod ye hai ki nayi jagah behtar sambhavna banegi. Agle hafte poori taiyari se jaiye, achhi job ka mazboot yog March 2027 se September 2028 ke beech hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao. 2027 me kaun sa mahina?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sabse mazboot yog March aur June ke dauran ban raha hai. Isi samay aapke kaam ka rasta poori tarah khulega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Sabse mazboot yog March aur June ke dauran ban raha hai. Isi samay aapke kaam ka rasta poori tarah khulega."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi, pichli baar bhi galat hua.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2025 se abhi tak kaam mein rukaawat aur mann par bojh raha hai. Yahi bhari samay aage badlav ki taraf le jaayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2025 se abhi tak kaam mein rukaawat aur mann par bojh raha hai. Yahi bhari samay aage badlav ki taraf le jaayega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rha wo bta ni rhe. Exact mahina kya hai?",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kismat ki dasha dekhein to June ke mahine mein naye kaam ka yog sabse gehra baithta hai. Tab tak aane wale maukon par dhyan lagaiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Kismat ki dasha dekhein to June ke mahine mein naye kaam ka yog sabse gehra baithta hai. Tab tak aane wale maukon par dhyan lagaiye."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Teaching, finance ya media jaise kshetra aapke liye sabse labhdayak rahenge. Guruvar ko chana dal daan karne se kaam ki rukawat dur hogi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Teaching, finance ya media jaise kshetra aapke liye sabse labhdayak rahenge. Guruvar ko chana dal daan karne se kaam ki rukawat dur hogi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Kitne din tak karna hai ye daan?",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kam se kam 7 ya 11 lagatar Guruvar karein. Aisa karne se kaam mein chal rahi der dheere-dheere khatam hone lagegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kam se kam 7 ya 11 lagatar Guruvar karein. Aisa karne se kaam mein chal rahi der dheere-dheere khatam hone lagegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 16
+  }
+]

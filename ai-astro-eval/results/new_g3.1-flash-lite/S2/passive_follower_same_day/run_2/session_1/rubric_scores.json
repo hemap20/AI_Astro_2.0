@@ -1,0 +1,177 @@
+{
+  "scores": {
+    "1.1": 6,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 8,
+    "4.1": 8,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.29,
+  "shape": {
+    "M": 9,
+    "avg_words": 22.8,
+    "long_share": 0.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Main samajh rahi hoon, ghar ki pareshani thaka deti hai.",
+        "why": "The astrologer acknowledges the user's feeling of being tired/stressed about home tension, but it is a generic empathetic line rather than specific to the details of the tension."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya ghar wale kisi khaas rishte par baat kar rahe hain?",
+        "why": "The question builds on the user's previous input about parents looking for a match. It is Type A."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unka naam aur janam tithi bata dijiye, main kundli milakar batati hoon ki ye rishta aapke liye kaisa rahega.",
+        "why": "The astrologer asks for the partner's details with a clear reason (matching charts) and proceeds when the user cannot provide them."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki kundli ke hisaab se, late 2027 tak shaadi ke yog ban rahe hain.",
+        "why": "The reading is about the future (not present/past), so it fails the 'Now' check. It is specific enough but lacks a chart reason in the first reading."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli ke hisaab se, late 2027 tak shaadi ke yog ban rahe hain.",
+        "why": "The user asked about marriage, and the astrologer provides a clear direction (late 2027) before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Grahon ki sthiti se parivaar mein kabhi-kabhi bahas ho jaati hai",
+        "why": "This is a linked reading: it connects the life situation (family tension/arguments) to a chart factor (planetary positions) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke partner ka swabhav kaafi sensitive aur emotional rahega.",
+        "why": "This is a new point about the partner's nature, which uses the context of the marriage discussion."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "late 2027 tak shaadi ke yog ban rahe hain.",
+        "why": "A clear time window is given, and the facts remain consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Is pareshani ko kam karne ke liye, har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "A specific remedy is given for the stated problem (family tension) with a clear 'how' (chanting) and 'when' (Saturday)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shaadi ke baad dhan aur samriddhi ke yog saaf dikh rahe hain.",
+        "why": "The astrologer answers the marriage question first, then addresses the money question, maintaining the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein hone wale partner ke nature ko lekar ek khaas baat dikh rahi hai, kya aap jaanna chahengi?",
+        "why": "The astrologer opens a new layer regarding the partner's nature, which is specific to the marriage concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is pareshani ko kam karne ke liye, har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "No closing message is used, and every reply carries a reading or guidance."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Is pareshani ko kam karne ke liye, har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "The last message provides concrete guidance/remedy, leaving the user with something useful."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Grahon ki sthiti se parivaar mein kabhi-kabhi bahas ho jaati hai",
+        "why": "The language is easy, uses no technical jargon without explanation, and is not formal."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      }
+    ]
+  }
+}

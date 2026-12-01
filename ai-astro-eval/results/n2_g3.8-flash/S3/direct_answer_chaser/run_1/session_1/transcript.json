@@ -1,0 +1,122 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri job kab tak lagegi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki nayi job ka strong yog March 2027 se ban raha hai. Waise 2022 ke aaspas padhai ya college me bada badlav aaya tha kya?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki nayi job ka strong yog March 2027 se ban raha hai. Waise 2022 ke aaspas padhai ya college me bada badlav aaya tha kya?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha, graduation complete hua tha.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact date kya hai?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Tarikh seedhe nahi aati, par March se June 2027 ke beech rasta khulega. Kaam ke maalik grah ka asar tabhi se majboot shuru hota hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Tarikh seedhe nahi aati, par March se June 2027 ke beech rasta khulega. Kaam ke maalik grah ka asar tabhi se majboot shuru hota hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Samji nahi. June ke baad bhi chance hai?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yeh yog September 2028 tak bana hua hai. Par June 2027 ke baad rukawatein kam hongi aur offer milna zyada aasan rahega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Haan, yeh yog September 2028 tak bana hua hai. Par June 2027 ke baad rukawatein kam hongi aur offer milna zyada aasan rahega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Is saal ka kya btaiye?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal rukawat aur dimaagi tanaav zyada hai, isliye baat aage badhte badhte tham sakti hai. Abhi communication ya finance field me koshish karte rahiye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is saal rukawat aur dimaagi tanaav zyada hai, isliye baat aage badhte badhte tham sakti hai. Abhi communication ya finance field me koshish karte rahiye."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki janam kundali ke hisaab se aapka moolank 1 banta hai, jiska asar aapki himmat aur aage badhne ki aadat par rehta hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aapki janam kundali ke hisaab se aapka moolank 1 banta hai, jiska asar aapki himmat aur aage badhne ki aadat par rehta hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab se aana shuru hoga?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa tikna March 2027 se hi shuru hoga jab kaam pakka hoga. Abhi barkat thodi kam rehti hai, isliye kharche bandh kar chaliye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Paisa tikna March 2027 se hi shuru hoga jab kaam pakka hoga. Abhi barkat thodi kam rehti hai, isliye kharche bandh kar chaliye."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Faltu.",
+    "sec": 180,
+    "idx": 16
+  }
+]

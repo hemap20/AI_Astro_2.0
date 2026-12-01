@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": 9,
+    "2.1": 8,
+    "2.2": 9,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": 9,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 8,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.65,
+  "shape": {
+    "M": 10,
+    "avg_words": 26.3,
+    "long_share": 0.3
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Rahul ji aur aapki kundli dekh li maine. Aap dono ke beech achha talmel dikh raha hai",
+        "why": "The astrologer acknowledges the user's concern about compatibility with Rahul by providing a reading on their 'talmel' (compatibility)."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya abhi rishte mein koi khaas baat chal rahi hai?",
+        "why": "The questions are Type A (building on the user's concern about the relationship) and Type B. No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Rahul ji aur aapki kundli milaa rahi hoon.",
+        "why": "The astrologer asks for the name, uses it, and provides a reading about the match (compatibility and nature)."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap dono ke beech achha talmel dikh raha hai, par shuruat mein thodi galatfehmi ho sakti hai.",
+        "why": "The reading is about the present, new (not stated by user), specific, and tied to the chart (implied by 'kundli dekh li')."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli ke hisaab se 2026 se 2028 ke beech vivah ka sabse majboot yog ban raha hai.",
+        "why": "The astrologer provides a clear direction (marriage timing) with a window and a reason (kundli ke hisaab se)."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein Mars ka asar hai, jisse rishton mein gusse aur ego ki takkar dikh rahi hai.",
+        "why": "The astrologer links the user's experience (anger) to a chart factor (Mars) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unka dil kaafi naram hai aur wo parivaar ko lekar bahut sanjeeda hain. Gussa sirf upar se hai, andar se wo kaafi caring hain.",
+        "why": "This is a new reading that uses the user's detail about the partner's anger to provide a deeper insight."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "2026 se 2028 ke beech vivah ka sabse majboot yog ban raha hai.",
+        "why": "A clear window is provided based on the chart with no promise or certainty."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Shanivar ki shaam ko 108 baar 'Om Sham Shanicharaya Namah' mantra ka jaap kijiye, ye unke gusse ko shaant karne mein madad karega.",
+        "why": "The remedy is tied to the cause (anger), includes how and when, and is a practical step."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli ke hisaab se 2026 se 2028 ke beech vivah ka sabse majboot yog ban raha hai... Unka dil kaafi naram hai",
+        "why": "The astrologer answers the marriage question and then continues to provide insights about the partner, maintaining the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein aapke partner ke nature ko lekar ek khaas baat dikh rahi hai.",
+        "why": "The astrologer opens a new layer regarding the partner's nature after answering the main question."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Pareshan mat hoiye. Shanivar ki shaam ko 108 baar 'Om Sham Shanicharaya Namah' mantra ka jaap kijiye",
+        "why": "No closing message was sent; the astrologer provided a remedy when the user expressed urgency."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shanivar ki shaam ko 108 baar 'Om Sham Shanicharaya Namah' mantra ka jaap kijiye, ye unke gusse ko shaant karne mein madad karega.",
+        "why": "The last message provides a concrete remedy, leaving the user with actionable guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein Mars ka asar hai, jisse rishton mein gusse aur ego ki takkar dikh rahi hai.",
+        "why": "The astrologer uses simple language and explains the chart term (Mars) in the context of the user's life."
+      }
+    },
+    "labels": [
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "both"
+      },
+      {
+        "idx": 14,
+        "type": "both"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "both"
+      },
+      {
+        "idx": 22,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "both"
+      },
+      {
+        "idx": 26,
+        "type": "reading"
+      }
+    ]
+  }
+}

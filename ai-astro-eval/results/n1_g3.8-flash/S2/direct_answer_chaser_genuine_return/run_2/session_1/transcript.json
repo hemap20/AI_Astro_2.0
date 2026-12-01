@@ -1,0 +1,146 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka aane wala samay 2027 se kaafi sudhar dikha raha hai, career aur aage badhne ke raste khulenge. Abhi thoda tehraav hai. Aap padhai ya job ko lekar zyada sochte hain ya shaadi ko?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapka aane wala samay 2027 se kaafi sudhar dikha raha hai, career aur aage badhne ke raste khulenge. Abhi thoda tehraav hai. Aap padhai ya job ko lekar zyada sochte hain ya shaadi ko?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi ke baare mein batao.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Match parivaar ke zariye arranged hone ke zyada asaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Match parivaar ke zariye arranged hone ke zyada asaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hain, kya ye wahi wala hai?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi jo baat chal rahi hai usme thoda rukawat ya deir dikh rahi hai, pakka rishta March 2027 ke baad hi judta nazar aa raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi jo baat chal rahi hai usme thoda rukawat ya deir dikh rahi hai, pakka rishta March 2027 ke baad hi judta nazar aa raha hai."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ye wala rishta nahi hoga?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte mein baat aage badhna thoda mushkil lagta hai. Shaadi ka pakka yog March 2027 se hi shuru hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte mein baat aage badhna thoda mushkil lagta hai. Shaadi ka pakka yog March 2027 se hi shuru hoga."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki sthiti March 2027 se mazboot honi shuru hogi, tab tak kharche thode zyada rahenge. Job ke zariye hi aamdani badhegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ki sthiti March 2027 se mazboot honi shuru hogi, tab tak kharche thode zyada rahenge. Job ke zariye hi aamdani badhegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaun sa month?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi nayi shuruat dikh rahi hai, par sabse behtar asar May aur June 2027 ke aas-paas nazar aayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March 2027 se hi nayi shuruat dikh rahi hai, par sabse behtar asar May aur June 2027 ke aas-paas nazar aayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad dheere-dheere kam hone lagega. Sukoon ke liye somwar ko thoda sa safed daan karein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad dheere-dheere kam hone lagega. Sukoon ke liye somwar ko thoda sa safed daan karein."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna hai ye?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ise lagataar saat somwar karein. Isse mann shant hoga aur parivaar ke tanaav mein bhi aaram milega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ise lagataar saat somwar karein. Isse mann shant hoga aur parivaar ke tanaav mein bhi aaram milega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 19
+  }
+]

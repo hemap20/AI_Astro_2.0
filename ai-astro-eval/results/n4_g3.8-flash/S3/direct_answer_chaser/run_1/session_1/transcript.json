@@ -1,0 +1,113 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future. Career aur paisa kaisa rahega is saal?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal kaam mein thoda rukawat aur dabav bana rahega. Asal tezi March 2027 se shuru hogi, jahan aage badhne aur achhe paise ke pakke yog dikh rahe hain.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Is saal kaam mein thoda rukawat aur dabav bana rahega. Asal tezi March 2027 se shuru hogi, jahan aage badhne aur achhe paise ke pakke yog dikh rahe hain."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ok. March 2027 me exact kaunse month se change aayega?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi badlav shuru ho jayega. Nayi dasha aate hi kaam mein ruki hui baat aage badhegi aur paisa aana aasan hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se hi badlav shuru ho jayega. Nayi dasha aate hi kaam mein ruki hui baat aage badhegi aur paisa aana aasan hoga."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Samji nahi. Nayi dasha kya hai? Sirf month batao.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ka mahina hi hai. Aapki kismat ka samay badal raha hai, isiliye usi mahine se naya rasta khulega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March ka mahina hi hai. Aapki kismat ka samay badal raha hai, isiliye usi mahine se naya rasta khulega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok. March 2027 confirmed? Aur meh kitne number ki hu?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, March 2027 se hi rasta banega. Aapka birth number 1 hai, jisme khud ke dum par aage badhne ki taqat hoti hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, March 2027 se hi rasta banega. Aapka birth number 1 hai, jisme khud ke dum par aage badhne ki taqat hoti hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. March 2027 se paisa kitna stable hoga?",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aana shuru ho jayega aur purana karz ya kheenchtan kam hogi. Lekin bachat banne mein thoda samay lagega kyunki kharche jaldi nikal aate hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paisa aana shuru ho jayega aur purana karz ya kheenchtan kam hogi. Lekin bachat banne mein thoda samay lagega kyunki kharche jaldi nikal aate hain."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Savings stable kab tak hogi? Year batao.",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Savings 2028 se ache se tikni shuru hogi. Tab aamdani pakki hogi aur paisa haath mein rukne lagega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Savings 2028 se ache se tikni shuru hogi. Tab aamdani pakki hogi aur paisa haath mein rukne lagega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kareeb October 2028 se February 2030 ke beech aapke khud ke makaan ya zameen banne ke bhi mazboot yog ban rahe hain. Kya 2023 se 2025 ke beech paise ko lekar kafi tangi dekhi thi aapne?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Kareeb October 2028 se February 2030 ke beech aapke khud ke makaan ya zameen banne ke bhi mazboot yog ban rahe hain. Kya 2023 se 2025 ke beech paise ko lekar kafi tangi dekhi thi aapne?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ha sahi. 2023-2025 bohot bura tha. Ok.",
+    "sec": 210,
+    "idx": 14
+  }
+]

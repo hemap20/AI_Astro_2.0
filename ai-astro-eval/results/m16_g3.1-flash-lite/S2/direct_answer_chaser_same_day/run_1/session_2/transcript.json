@@ -1,0 +1,131 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon.\n\nKaise hain aap? Aaj mann mein kya chal raha hai, bataiye? Main aapki poori tarah madad karne ki koshish karungi.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon.\n\nKaise hain aap? Aaj mann mein kya chal raha hai, bataiye? Main aapki poori tarah madad karne ki koshish karungi."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ki chinta toh sabko hoti hai, aap pareshan mat hoiye.\n\nWaise, kya koi rishta ghar pe chal raha hai ya aap kisi se personally jude hain? Bataiye, phir main dekhti hoon ki sitare kya keh rahe hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ki chinta toh sabko hoti hai, aap pareshan mat hoiye.\n\nWaise, kya koi rishta ghar pe chal raha hai ya aap kisi se personally jude hain? Bataiye, phir main dekhti hoon ki sitare kya keh rahe hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale dekh rhe hain, ek rishta chal rha hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak hogi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ghar wale dekh rahe hain toh ye toh bahut achi baat hai.\n\nAapke chart mein March 2027 se September 2028 ke beech shaadi ke yog kaafi mazboot hain. Khaas taur par March 2027 ke end ya April 2027 ki shuruat mein baat final hone ke kaafi chances hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, ghar wale dekh rahe hain toh ye toh bahut achi baat hai.\n\nAapke chart mein March 2027 se September 2028 ke beech shaadi ke yog kaafi mazboot hain. Khaas taur par March 2027 ke end ya April 2027 ki shuruat mein baat final hone ke kaafi chances hain."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak banega?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, paison ki pareshani ka samay ab dhire-dhire nikal raha hai.\n\nMarch 2027 se aapke kaam aur income mein sudhaar dikh raha hai. Tensions kam hongi aur waqt aapke favour mein aane lagega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Hmm, paison ki pareshani ka samay ab dhire-dhire nikal raha hai.\n\nMarch 2027 se aapke kaam aur income mein sudhaar dikh raha hai. Tensions kam hongi aur waqt aapke favour mein aane lagega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Konse mahine se paisa aana start hoga?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi aapko badlav mehsoos hone lagega. Ussi mahine se kaam aur paison ke raste khulne lagenge. Bas tab tak thoda sabr rakhiye, waqt aapke favour mein aa raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se hi aapko badlav mehsoos hone lagega. Ussi mahine se kaam aur paison ke raste khulne lagenge. Bas tab tak thoda sabr rakhiye, waqt aapke favour mein aa raha hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, ghar ki tension ki wajah se aapka mann kaafi bhari rehta hoga, main samajh sakti hoon.\n\nJune 2027 ke baad se ghar ka mahaul badalne lagega. Tabhi ek aisi cheez hogi jisse ye sab tensions apne aap dheeli padne lagenge...",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, ghar ki tension ki wajah se aapka mann kaafi bhari rehta hoga, main samajh sakti hoon.\n\nJune 2027 ke baad se ghar ka mahaul badalne lagega. Tabhi ek aisi cheez hogi jisse ye sab tensions apne aap dheeli padne lagenge..."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 me exact konsi date?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Exact date toh kehna mushkil hai, kyunki ye badlav dhire-dhire aata hai. Par June 2027 ki shuruat mein jaise hi grahon ka asar badlega, ghar ke bade-buzurgon ka nazariya aapki taraf naram hone lagega aur mahol sudhar jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Exact date toh kehna mushkil hai, kyunki ye badlav dhire-dhire aata hai. Par June 2027 ki shuruat mein jaise hi grahon ka asar badlega, ghar ke bade-buzurgon ka nazariya aapki taraf naram hone lagega aur mahol sudhar jayega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 17
+  }
+]

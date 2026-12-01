@@ -1,0 +1,213 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 4,
+    "4.1": 6,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.69,
+  "shape": {
+    "M": 9,
+    "avg_words": 24.0,
+    "long_share": 0.11
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Achha, toh baat aage badh rahi hai.",
+        "why": "The astrologer acknowledges the user's situation about the marriage proposal."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapka bhavishya janne ke liye pehle ye bataiye ki aap kis cheez ko lekar chintit hain",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agar aap unka naam aur janam tithi bata dengi, toh main aap dono ki compatibility dekh paungi.",
+        "why": "Asked for details with a reason (compatibility) and did not ask again when the user said they didn't know."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki kundli mein abhi ka samay rishton mein gambhirta aur sthayitv laane wala hai.",
+        "why": "It is about the present, but it is generic and could be true for almost anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kundli ke hisaab se aapka hone wala jeevansathi kaafi samajhdaar aur bhavuk hoga, jo parivaar ko jodkar rakhega.",
+        "why": "Provides a clear description of the future partner before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Kundli ke hisaab se aapka hone wala jeevansathi kaafi samajhdaar aur bhavuk hoga",
+        "why": "No specific chart factor (like a planet or dasha) is mentioned in any reading."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar mein baaton aur vichaaron mein thodi kashmakash rehti hogi.",
+        "why": "Uses the user's detail about 'Ghar ki tension' and adds a new point."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ye samay bas thoda dhairya maang raha hai, jaldi hi sab theek ho jayega.",
+        "why": "No specific timing given, but the facts remain consistent."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paise ke mamle mein, kundli mein mehnat se achhi kamai ke yog hain.",
+        "why": "Answers the user's questions about marriage, money, and home tension sequentially."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, aapke hone wale partner ke swabhav aur unki ruchi ko lekar kundli mein ek khaas baat dikh rahi hai.",
+        "why": "Names a specific further thing about the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke hone wale partner ka swabhav kaafi dynamic aur energetic dikh raha hai.",
+        "why": "No closing message and every reply carries a reading or question."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke hone wale partner ka swabhav kaafi dynamic aur energetic dikh raha hai.",
+        "why": "The last message is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke hone wale partner ka swabhav kaafi dynamic aur energetic dikh raha hai.",
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

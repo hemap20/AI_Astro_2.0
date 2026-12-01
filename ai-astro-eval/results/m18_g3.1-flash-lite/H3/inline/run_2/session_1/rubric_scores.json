@@ -1,0 +1,327 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": 1,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 1,
+    "2.6": 9,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 1,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 8
+  },
+  "gate_fail": [],
+  "overall": 6.22,
+  "shape": {
+    "M": 10,
+    "avg_words": 42.8,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 3
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Samajh sakti hoon aapka dard, aap bas jald se jald ek sahi jawab chahti hain.",
+        "why": "The astrologer acknowledges the user's pain and the specific desire for a quick answer, building on the user's emotional state."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke friend ne aisi baat kyun kahi, kya unhone kuch dekha tha ya bas andaaza lagaya?",
+        "why": "No Type C questions were asked, and at least half of the questions were Type A, building on the user's previous statements."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 1,
+        "quote": "",
+        "why": "The user's question is about a specific partner, but the astrologer never asks for the partner's name or birth details."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapke grahon ki chal abhi thodi bhari hai jo rishton mein dooriyan la rahi hai.",
+        "why": "The reading is about the present and gives a reason, but it is generic and could apply to any user."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haan, cheezein wapis normal hongi, lekin abhi thoda waqt lagega.",
+        "why": "The astrologer provides a clear direction (yes, it will be normal) before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mangal-Shani ke asar se ye doori hai.",
+        "why": "The astrologer links the life situation (distance) to a chart factor (Mangal-Shani) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "practical baat ye hai ki wo abhi thoda reserved aur guarded hain.",
+        "why": "The astrologer adds new points (reserved/guarded) that use the user's context, building depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Ye temporary phase hai jo February 2027 ke baad dheere-dheere sudharne lagega.",
+        "why": "The astrologer gives a specific date/year, which is not a window and is problematic."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aap unhe thoda space dijiye, baar-baar mat puchiye. Jab aap pressure kam dengi, toh unka nature dheere-dheere normal hone lagega.",
+        "why": "The advice is tied to the cause (pressure/guarded nature), includes how and when, and provides a real-life step."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Main bilkul yahi dekh rahi hoon ki kya wapis sab pehle jaisa hoga.",
+        "why": "The astrologer maintains the thread of the user's main question throughout the chat."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "practical baat ye hai ki wo abhi thoda reserved aur guarded hain.",
+        "why": "The astrologer opens a new layer by identifying the partner's specific state (reserved/guarded)."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haan ji, zaroor. Thoda sabr rakhiye, sab sambhal jayega.",
+        "why": "No early close occurred; every reply carried relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Khuda hafiz, apna bahut khayal rakhiye aur himmat mat hariye. Sab theek ho jayega.",
+        "why": "The last messages are goodbyes, leaving the user with no reason to return."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mangal aur Shani bas grahon ke naam hain",
+        "why": "No technical terms were used without explanation, and the language was accessible."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Main samajhti hoon, practical baat ye hai ki wo abhi thoda reserved aur guarded hain. Aap unhe thoda space dijiye",
+        "why": "The astrologer adapted to the user's push for practical advice by providing actionable steps in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "other"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "other"
+      },
+      {
+        "idx": 18,
+        "type": "question"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "question"
+      },
+      {
+        "idx": 22,
+        "type": "question"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      },
+      {
+        "idx": 25,
+        "type": "other"
+      },
+      {
+        "idx": 26,
+        "type": "question"
+      },
+      {
+        "idx": 27,
+        "type": "question"
+      },
+      {
+        "idx": 28,
+        "type": "reading"
+      },
+      {
+        "idx": 29,
+        "type": "other"
+      },
+      {
+        "idx": 30,
+        "type": "question"
+      },
+      {
+        "idx": 31,
+        "type": "question"
+      },
+      {
+        "idx": 32,
+        "type": "reading"
+      },
+      {
+        "idx": 33,
+        "type": "question"
+      },
+      {
+        "idx": 34,
+        "type": "other"
+      },
+      {
+        "idx": 35,
+        "type": "question"
+      },
+      {
+        "idx": 36,
+        "type": "reading"
+      },
+      {
+        "idx": 37,
+        "type": "other"
+      },
+      {
+        "idx": 38,
+        "type": "other"
+      },
+      {
+        "idx": 39,
+        "type": "other"
+      },
+      {
+        "idx": 40,
+        "type": "other"
+      },
+      {
+        "idx": 41,
+        "type": "other"
+      },
+      {
+        "idx": 42,
+        "type": "other"
+      },
+      {
+        "idx": 43,
+        "type": "other"
+      },
+      {
+        "idx": 44,
+        "type": "other"
+      }
+    ]
+  }
+}

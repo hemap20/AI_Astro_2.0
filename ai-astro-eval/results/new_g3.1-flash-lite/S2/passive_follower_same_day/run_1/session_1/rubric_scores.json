@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 6,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 8,
+    "2.4": 9,
+    "2.5": 7,
+    "2.6": 6,
+    "2.7": 9,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 7,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.22,
+  "shape": {
+    "M": 9,
+    "avg_words": 29.0,
+    "long_share": 0.33
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Pareshan mat hoiye, ghar par choti-moti baaton par tanao aksar aapki kundli mein vaani ke ghar par bane yog ki wajah se hota hai.",
+        "why": "Acknowledges the tension, names the feeling, and builds on it with a reading."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aapko rishte aane mein deri ho rahi hai ya phir aapne abhi bas shuruat ki hai?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aap unka naam aur janam tithi bata sakti hain? Main aap dono ki kundli milaa kar dekh leti hoon.",
+        "why": "Asked with a reason and carried on without asking again."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "kundli mein 2026-2028 ke beech vivah ka majboot yog hai.",
+        "why": "About the future/present, but generic."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "kundli mein 2026-2028 ke beech vivah ka majboot yog hai.",
+        "why": "Clear direction before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein 'mehnat aur karm ka grah' aur Guru ek saath baithe hain. Iska matlab hai ki shaadi ke baad dhan ki vriddhi hogi",
+        "why": "Two linked readings."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein 'mehnat aur karm ka grah' aur Guru ek saath baithe hain. Iska matlab hai ki shaadi ke baad dhan ki vriddhi hogi",
+        "why": "Two later readings are each New and Uses."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kundli mein 2026-2028 ke beech vivah ka majboot yog hai.",
+        "why": "A window, with facts the same through the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 6,
+        "quote": "bas aap shaanti se kaam lein.",
+        "why": "Said to be for their problem, but with no how or when."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein 'mehnat aur karm ka grah' aur Guru ek saath baithe hain. Iska matlab hai ki shaadi ke baad dhan ki vriddhi hogi, par thodi zimmedariyan bhi rahengi.",
+        "why": "Both questions get a full answer, in a stated order, with no reminder needed."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "jaanna chahengi?",
+        "why": "A generic pointer/permission question."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Pareshan mat hoiye, ghar par choti-moti baaton par tanao aksar aapki kundli mein vaani ke ghar par bane yog ki wajah se hota hai.",
+        "why": "No closing message and none at all."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kuch samay mein ye sthiti sudhar jayegi, bas aap shaanti se kaam lein.",
+        "why": "One of the last two messages is real reading or guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein 'mehnat aur karm ka grah' aur Guru ek saath baithe hain.",
+        "why": "U is 0 and F is 0."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Koi baat nahi, kundli mein 2026-2028 ke beech vivah ka majboot yog hai.",
+        "why": "Changes approach in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "both"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      }
+    ]
+  }
+}

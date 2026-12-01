@@ -1,0 +1,185 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe ji. Shaadi ki baat abhi bhi chal rahi hai na? Aapki kundli mein shaadi ka yog October-November 2027 ke beech ka dikh raha hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe ji. Shaadi ki baat abhi bhi chal rahi hai na? Aapki kundli mein shaadi ka yog October-November 2027 ke beech ka dikh raha hai."
+    },
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Haan, ek rishta aaya hua hai.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Wahi fix hoga ya koi aur?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Us rishte ki sambhavna dekhne ke liye, aapka aur unka naam aur janam tithi bata dijiye. Main dono ki kundli milaa kar dekh leti hoon.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Us rishte ki sambhavna dekhne ke liye, aapka aur unka naam aur janam tithi bata dijiye. Main dono ki kundli milaa kar dekh leti hoon."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Rahul, 15 May 1992.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Is rishte ka kya hai, hoga ya nahi?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap dono ki kundli milaa rahi hoon. Grahon mein achha talmel aur samanjasya dikh raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aap dono ki kundli milaa rahi hoon. Grahon mein achha talmel aur samanjasya dikh raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Matlab hoga ya nahi?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke aur Rahul ke beech aage badhne ke acche yog dikh rahe hain. Grahon ki sthiti is rishte mein bandhan majboot hone ka ishara kar rahi hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapke aur Rahul ke beech aage badhne ke acche yog dikh rahe hain. Grahon ki sthiti is rishte mein bandhan majboot hone ka ishara kar rahi hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Spasht kijiye, haan ya na?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein is rishte ke liye strong yog dikh rahe hain. 2027 tak baat aage badhne ki puri sambhavna hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Kundli mein is rishte ke liye strong yog dikh rahe hain. 2027 tak baat aage badhne ki puri sambhavna hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Jo main puchh rahi hoon, wo batao.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Hoga ya nahi, ye rishta?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, kundli mein is rishte ke aage badhne ke mazboot yog dikh rahe hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, kundli mein is rishte ke aage badhne ke mazboot yog dikh rahe hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein career aur paison mein sthirta June 2026 ke baad se aani chahiye. Us samay se halat kaafi behtar hone lagenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki kundli mein career aur paison mein sthirta June 2026 ke baad se aani chahiye. Us samay se halat kaafi behtar hone lagenge."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "June 2026 mein kaun se mahine?",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2026 ke madhya ke baad se career mein stability aane ki sambhavna hai. Us samay se aapko kaam aur paise ko lekar kaafi rahat milegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "June 2026 ke madhya ke baad se career mein stability aane ki sambhavna hai. Us samay se aapko kaam aur paise ko lekar kaafi rahat milegi."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 240,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar mein shanti June 2026 ke baad se aani chahiye. Tab tak shanivaar ko tel ka deepak jalane wala upay jari rakhein.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ghar mein shanti June 2026 ke baad se aani chahiye. Tab tak shanivaar ko tel ka deepak jalane wala upay jari rakhein."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 25
+  }
+]

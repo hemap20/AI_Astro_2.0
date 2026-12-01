@@ -1,0 +1,239 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 8,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 4,
+    "1.3": 7,
+    "4.1": 6,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.0,
+  "shape": {
+    "M": 10,
+    "avg_words": 24.6,
+    "long_share": 0.1
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Arranged rishte ki baat chal rahi hai, ye toh bahut achhi baat hai.",
+        "why": "The astrologer acknowledges the user's specific situation (arranged marriage) in message 5."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "kya aap ladke ka naam aur janam tithi jaanti hain?",
+        "why": "The question about the boy's details is Type B (could be asked to anyone), and the question in message 3 is also Type B. No Type C questions, but no Type A questions either."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kya aap ladke ka naam aur janam tithi jaanti hain?",
+        "why": "The astrologer asks for the other person's details with a reason (to check the match), but the user doesn't know them, and the astrologer proceeds without asking again."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Paison ke mamle mein abhi ka samay career aur gains ke liye achha hai.",
+        "why": "The first reading is about the present, but it is generic and could apply to almost anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein 2026 se 2028 tak vivah ka bahut mazboot yog ban raha hai.",
+        "why": "The astrologer provides a clear direction and time window for the marriage question without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein family ke ghar mein thoda takraav ka yog hai, isliye tension hai.",
+        "why": "The astrologer links the life situation (tension) to a chart factor (takraav ka yog) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein 2026 se 2028 tak vivah ka bahut mazboot yog ban raha hai.",
+        "why": "The reading about marriage timing is new and uses the context of the marriage discussion."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein 2026 se 2028 tak vivah ka bahut mazboot yog ban raha hai.",
+        "why": "Provides a clear time window (2026-2028) without promising a specific date."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shanivar ki shaam ko til ke tel ka deepak jalaiye.",
+        "why": "The remedy is tied to the cause (tension/Saturn) and includes how and when to do it."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paison ke mamle mein abhi ka samay career aur gains ke liye achha hai.",
+        "why": "The astrologer answers the money question and then returns to the marriage topic later."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein aapke hone wale jeevansathi ka swabhav kaafi sensitive aur compassionate dikh raha hai.",
+        "why": "Opens a new layer about the partner's nature after the marriage timing is answered."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing message and no bare acknowledgements in the window."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein aapke hone wale jeevansathi ka swabhav kaafi sensitive aur compassionate dikh raha hai.",
+        "why": "The last message is a real reading about the partner's nature."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shanivar ki shaam ko til ke tel ka deepak jalaiye.",
+        "why": "Uses easy, everyday language with no technical terms or formal sentences."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Jeevan ke kis vishay ke baare mein aap jaanna chahti hain",
+        "why": "The user opened with 'Future' (Vague trigger). The astrologer asked a question instead of giving a reading first, failing to adapt immediately."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "both"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "both"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      }
+    ]
+  }
+}

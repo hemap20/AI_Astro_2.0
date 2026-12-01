@@ -1,0 +1,146 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par paisa tang chala, kya aisa hua tha? Kahiye, aaj kis baat se pareshan hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par paisa tang chala, kya aisa hua tha? Kahiye, aaj kis baat se pareshan hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan, paisa tang tha. Shaadi kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, rishta kisi pehchan ke zariye aayega. Kundli mein aapke aane wale partner ke bare mein ek khas baat aur dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, rishta kisi pehchan ke zariye aayega. Kundli mein aapke aane wale partner ke bare mein ek khas baat aur dikh rahi hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Kaunse month me zyada chance hai?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Partner lambe, shant aur padhe-likhe honge par thode reserved rahenge. Shaadi ki baat aage badhne ka sabse tej yog March ke aaspas banega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Partner lambe, shant aur padhe-likhe honge par thode reserved rahenge. Shaadi ki baat aage badhne ka sabse tej yog March ke aaspas banega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact date ya week?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe abhi rishta dekh rahe, wahi chalega?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Rishta abhi wale se baat aage badh sakti hai, pehchan se hi yog hai. Mahine ki shuruat mein baat pakki hone ki sambhavna zyada hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Rishta abhi wale se baat aage badh sakti hai, pehchan se hi yog hai. Mahine ki shuruat mein baat pakki hone ki sambhavna zyada hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab tak sahi hoga?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki tangi March 2027 se dheere dheere kam hone lagegi aur aamdani badhegi. Shukrawar se Om Shum Shukraya Namah ka jaap karein aur safed meethai baantein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ki tangi March 2027 se dheere dheere kam hone lagegi aur aamdani badhegi. Shukrawar se Om Shum Shukraya Namah ka jaap karein aur safed meethai baantein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h ye upaay?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Upaay lagatar saat Shukrawar tak kijiye. Ghar ka tanav aur gussa June 2027 ke baad shaant hone lagega jab grahon ka dabav hatega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Upaay lagatar saat Shukrawar tak kijiye. Ghar ka tanav aur gussa June 2027 ke baad shaant hone lagega jab grahon ka dabav hatega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 tak wait karna padega?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Kuch jaldi nahi ho sakta?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "February 2027 se hi thodi rahat milni shuru ho jayegi. Mangalwar se Hanuman Chalisa padhein, ghar mein bematlab ki behas aur gussa turant kam hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "February 2027 se hi thodi rahat milni shuru ho jayegi. Mangalwar se Hanuman Chalisa padhein, ghar mein bematlab ki behas aur gussa turant kam hoga."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Feb 2027 pakka hai?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Grah dasha badalne se February 2027 se mahaul halka hone ke poore yog hain. Is waqt bas ghar par gusse wali baaton se bachein.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Grah dasha badalne se February 2027 se mahaul halka hone ke poore yog hain. Is waqt bas ghar par gusse wali baaton se bachein."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 19
+  }
+]

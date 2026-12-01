@@ -1,0 +1,179 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.28,
+  "shape": {
+    "M": 8,
+    "avg_words": 37.2,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapne bilkul sahi notice kiya, ye gusse wala nature ignore karne wali baat nahi hai.",
+        "why": "The astrologer acknowledges the user's specific observation about the boy being short-tempered."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bas ye batayiye, aap dono ki jaan-pehchan kitne samay se hai aur abhi rishta kis mod par hai?",
+        "why": "The astrologer asks questions that are Type B (could be asked to anyone) but are relevant to the context. No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Main wahi dekh rahi hoon ki kya ye ladka aapke liye sahi hai.",
+        "why": "The astrologer asks for details about the boy's behavior to assess the match, which is a valid reason."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein jo jeevansathi ka yog hai, wo kafi calm aur samajhdar dikh rahe hain. Unka gussa aage chal kar aapke liye pareshani ban sakta hai.",
+        "why": "The reading is about the present/future, specific to the user's situation, and tied to the chart (jeevansathi yog)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Na, ye rishta aapke liye sahi nahi hai.",
+        "why": "The astrologer gives a clear direction ('Na') before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein jo jeevansathi ka yog hai, wo kafi calm aur samajhdar dikh rahe hain.",
+        "why": "The astrologer links the life situation (the boy's temper) to the chart (jeevansathi ka yog)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise aapke liye jo saathi aayenge, wo kafi supportive aur calm honge. Unka mizaaj bilkul alag hoga, jaise koi aapki baatein sunne wala aur aapki success mein khush hone wala ho.",
+        "why": "The later reading adds new information about the future partner, using the context of the user's previous concern about the short-tempered boy."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Bilkul, agar aap exact samay puch rahi hain, toh 2027 ke end mein, khaaskar October-November 2027 ke aas-paas yog kafi majboot ban rahe hain.",
+        "why": "The astrologer provides a clear window (October-November 2027) without making a promise."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Na, ye rishta aapke liye sahi nahi hai.",
+        "why": "The advice is practical (don't proceed with the relationship) based on the reading."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein shadi ke yog March 2027 se September 2028 ke beech ban rahe hain... Waise aapke liye jo saathi aayenge, wo kafi supportive aur calm honge.",
+        "why": "The astrologer answers the marriage timing question and then returns to the topic of the partner's nature, connecting the two."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise aapke liye jo saathi aayenge, wo kafi supportive aur calm honge.",
+        "why": "The astrologer opens a new layer about the future partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Achcha laga sunkar ki aapne apni shanti chuni.",
+        "why": "No closing message, and every reply carries a reading or relevant point."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein career ko lekar bhi acche yog ban rahe hain, khaaskar 2027 ke baad.",
+        "why": "The last message provides a real reading about career."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Na, ye rishta aapke liye sahi nahi hai.",
+        "why": "The language is simple and easy to understand, with no technical jargon used without explanation."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, samajh rahi hoon. Main wahi dekh rahi hoon ki kya ye ladka aapke liye sahi hai.",
+        "why": "The user was pushing for an answer, and the astrologer acknowledged the push and continued the reading process in the next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "both"
+      }
+    ]
+  }
+}

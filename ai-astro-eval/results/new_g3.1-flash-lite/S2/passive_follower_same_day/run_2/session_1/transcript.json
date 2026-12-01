@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main Jyothi hoon. Aap apne future ke baare mein kya jaanna chahengi—career, shaadi, ya koi aur vishay?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main Jyothi hoon. Aap apne future ke baare mein kya jaanna chahengi—career, shaadi, ya koi aur vishay?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke bare mein aap kya jaanna chahengi, kya aap abhi rishte dekh rahi hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke bare mein aap kya jaanna chahengi, kya aap abhi rishte dekh rahi hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, parents rishta dekh rhe h",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli ke hisaab se, late 2027 tak shaadi ke yog ban rahe hain. Kya ghar wale kisi khaas rishte par baat kar rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki kundli ke hisaab se, late 2027 tak shaadi ke yog ban rahe hain. Kya ghar wale kisi khaas rishte par baat kar rahe hain?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ek rishta h",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Accha, ye toh achhi baat hai. Unka naam aur janam tithi bata dijiye, main kundli milakar batati hoon ki ye rishta aapke liye kaisa rahega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Accha, ye toh achhi baat hai. Unka naam aur janam tithi bata dijiye, main kundli milakar batati hoon ki ye rishta aapke liye kaisa rahega."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi details",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi. Aapki kundli mein hone wale partner ke nature ko lekar ek khaas baat dikh rahi hai, kya aap jaanna chahengi?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Koi baat nahi. Aapki kundli mein hone wale partner ke nature ko lekar ek khaas baat dikh rahi hai, kya aap jaanna chahengi?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke partner ka swabhav kaafi sensitive aur emotional rahega. Saath hi, wo kaafi energetic aur naye kaam karne ke shaukeen bhi honge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapke partner ka swabhav kaafi sensitive aur emotional rahega. Saath hi, wo kaafi energetic aur naye kaam karne ke shaukeen bhi honge."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ke mamle mein kundli achhi hai, bas mehnat thodi zyada lagegi. Shaadi ke baad dhan aur samriddhi ke yog saaf dikh rahe hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Paise ke mamle mein kundli achhi hai, bas mehnat thodi zyada lagegi. Shaadi ke baad dhan aur samriddhi ke yog saaf dikh rahe hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension h bht",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh rahi hoon, ghar ki pareshani thaka deti hai. Grahon ki sthiti se parivaar mein kabhi-kabhi bahas ho jaati hai, par ye daur jaldi badlega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Main samajh rahi hoon, ghar ki pareshani thaka deti hai. Grahon ki sthiti se parivaar mein kabhi-kabhi bahas ho jaati hai, par ye daur jaldi badlega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is pareshani ko kam karne ke liye, har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye. Isse ghar mein shanti aur sakaratmakta aayegi.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Is pareshani ko kam karne ke liye, har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye. Isse ghar mein shanti aur sakaratmakta aayegi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

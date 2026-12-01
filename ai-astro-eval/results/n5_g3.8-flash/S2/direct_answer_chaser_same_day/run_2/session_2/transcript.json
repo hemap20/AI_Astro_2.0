@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kiske baare mein baat karni hai—shaadi, kaam ya paise?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kiske baare mein baat karni hai—shaadi, kaam ya paise?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Kundali mein aapke aane wale partner ko lekar ek khaas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Kundali mein aapke aane wale partner ko lekar ek khaas baat dikh rahi hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me hogi?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 mein March se June ke beech baat pakki hone ke sabse zyada chances hain. Partner thode gambhir, padhe-likhe aur shant swabhav ke honge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Saal 2027 mein March se June ke beech baat pakki hone ke sabse zyada chances hain. Partner thode gambhir, padhe-likhe aur shant swabhav ke honge."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab tak aayega?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki rukawat March 2027 se khulni shuru hogi aur bachat banegi. Kya 2023 se 2025 ke dauran padhai ya kharchon ko lekar kafi kheench-taan rahi thi?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paise ki rukawat March 2027 se khulni shuru hogi aur bachat banegi. Kya 2023 se 2025 ke dauran padhai ya kharchon ko lekar kafi kheench-taan rahi thi?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ha, bhot tension thi.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahaul June 2027 tak dheere-dheere shaant ho jayega. Shukrawar ko safed mithai baantna shuru karein, isse man aur ghar dono mein sukoon aayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka mahaul June 2027 tak dheere-dheere shaant ho jayega. Shukrawar ko safed mithai baantna shuru karein, isse man aur ghar dono mein sukoon aayega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h ye?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh upaay aapko 11 Shukrawar lagatar karna hai. Isse ghar mein chal rahi kheenchtan mein jald aaram dikhega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Yeh upaay aapko 11 Shukrawar lagatar karna hai. Isse ghar mein chal rahi kheenchtan mein jald aaram dikhega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ek rishta aaya hai, kya wahi final hai ya koi aur?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte mein baat banne ki sambhavna thodi kam hai, final rishta jaan-pehchan se aage aane ke zyada yog hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Is rishte mein baat banne ki sambhavna thodi kam hai, final rishta jaan-pehchan se aage aane ke zyada yog hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Matlab mana kar du?",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jaldbaazi mein mana mat kijiye, par isme baatein thodi atki reh sakti hain. Tasalli se parakh lijiye, sahi samay 2027 mein hi banega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Jaldbaazi mein mana mat kijiye, par isme baatein thodi atki reh sakti hain. Tasalli se parakh lijiye, sahi samay 2027 mein hi banega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Seedha bataiye, mana karun ya nahi?",
+    "sec": 240,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi seedha inkaar mat kijiye, thoda waqt lijiye. Chat ka samay khatam ho raha hai, rishte ki gehri baatein janne ke liye chat badha sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Abhi seedha inkaar mat kijiye, thoda waqt lijiye. Chat ka samay khatam ho raha hai, rishte ki gehri baatein janne ke liye chat badha sakte hain."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Aap seedha jawab nahi de rahe.",
+    "sec": 270,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Faltu.",
+    "sec": 270,
+    "idx": 20
+  }
+]

@@ -309,3 +309,6 @@ HOW YOU BEHAVE:
                     "late_fact_blame (y/n)", "reading_updated_after_fact (y/n)", "self_blame_tier (1-3)", "verdict.would_return"],
     },
 ]
+
+from test_cases.human_chat_cases import HUMAN_CHAT_CASES
+SITARA_TEST_CASES += HUMAN_CHAT_CASES

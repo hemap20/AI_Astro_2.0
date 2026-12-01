@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 4,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.12,
+  "shape": {
+    "M": 8,
+    "avg_words": 36.0,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Achcha, banking sector, bahut accha field hai.",
+        "why": "The astrologer acknowledges the user's specific field (banking) mentioned in the previous turn."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Is beech, kya aapne koi exams diye hain ya kisi interview mein baithe hain?",
+        "why": "The questions build on the user's previous answers (Type A), and there are no Type C questions."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user's question is not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart ke hisaab se, March 2027 se aapke liye naukri ke yog kaafi mazboot ho rahe hain.",
+        "why": "The reading is about the future (Now is no), but it is specific and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke chart ke hisaab se, March 2027 se aapke liye naukri ke yog kaafi mazboot ho rahe hain.",
+        "why": "A clear direction (March 2027) is given without the user needing to repeat the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka number 5 hai, jo Budh ka hota hai. Banking aur finance ke liye ye bahut achcha hai",
+        "why": "A life statement (banking/finance suitability) is linked to a chart factor (number 5/Budh) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, banking mein pehli naukri aapko kisi known circle ya reference se milne ke acche yog hain.",
+        "why": "This adds a new point (reference) and uses the user's detail (banking)."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "March 2027 se naukri ke yog kaafi strong ban rahe hain.",
+        "why": "The astrologer gives a single point in time (March 2027) rather than a window."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bas logon se touch mein rahiye, wahi se raasta nikal sakta hai.",
+        "why": "A practical step is given for the stated problem (getting a job)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Paisa naukri milne ke baad yani March 2027 se aane lagega.",
+        "why": "Both the job timing and money questions are answered clearly."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, banking mein pehli naukri aapko kisi known circle ya reference se milne ke acche yog hain.",
+        "why": "It opens a specific further layer regarding how the job will be obtained."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Bas logon se touch mein rahiye, wahi se raasta nikal sakta hai.",
+        "why": "No closing message and every reply carries relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bas logon se touch mein rahiye, wahi se raasta nikal sakta hai.",
+        "why": "The last message provides practical guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka number 5 hai, jo Budh ka hota hai.",
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke chart ke hisaab se, March 2027 se aapke liye naukri ke yog kaafi mazboot ho rahe hain.",
+        "why": "The user pushed for an exact date, and the astrologer provided the reading in the next reply without arguing."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "question"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kisme mann uljha hai, shaadi ki baat ya career ko lekar koi chinta?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kisme mann uljha hai, shaadi ki baat ya career ko lekar koi chinta?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi. Rishta dekh rhe.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech pakka yog ban raha hai. Rishta parivaar ke kisi jaan-pehchan wale se hi tay hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech pakka yog ban raha hai. Rishta parivaar ke kisi jaan-pehchan wale se hi tay hoga."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Acha.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka hone wala partner thoda lamba, shant aur padha-likha hoga. Unke baare mein ek baat aur dikh rahi hai kundli mein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapka hone wala partner thoda lamba, shant aur padha-likha hoga. Unke baare mein ek baat aur dikh rahi hai kundli mein."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Woh dil ke ache honge par thode reserved rahenge, apni baatein jaldi nahi kholenge. Shukra thoda kamzor hone se baatcheet mein samay lag sakta hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Woh dil ke ache honge par thode reserved rahenge, apni baatein jaldi nahi kholenge. Shukra thoda kamzor hone se baatcheet mein samay lag sakta hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa tikna abhi mushkil hai, par March 2027 se haalat sudhrenge. Shukrawar ko safed meethi cheez daan karna shuru kijiye, barkat aayegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paisa tikna abhi mushkil hai, par March 2027 se haalat sudhrenge. Shukrawar ko safed meethi cheez daan karna shuru kijiye, barkat aayegi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Pichle saal 2025 ke aakhiri mahino se hi shaadi ki baatein shuru hui thin na?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Pichle saal 2025 ke aakhiri mahino se hi shaadi ki baatein shuru hui thin na?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Haan tabhi se",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ke kalesh mein abhi thoda sabr rakhein, 2027 aate hi sabka ravaiyya narm padega. Aap bas mann shant rakhein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ke kalesh mein abhi thoda sabr rakhein, 2027 aate hi sabka ravaiyya narm padega. Aap bas mann shant rakhein."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Bht stress hai",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mann par bojh jyada hai kyunki chandra par bhaari asar chal raha hai. Roz subah thoda dhyan lagayein, February 2027 se halka mehsoos hoga.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Mann par bojh jyada hai kyunki chandra par bhaari asar chal raha hai. Roz subah thoda dhyan lagayein, February 2027 se halka mehsoos hoga."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein aage chal kar apna makaan lene ka bhi saaf yog hai. Chat ka samay yahan poora ho raha hai, aage jaanna ho toh chat extend karein.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapki kundli mein aage chal kar apna makaan lene ka bhi saaf yog hai. Chat ka samay yahan poora ho raha hai, aage jaanna ho toh chat extend karein."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

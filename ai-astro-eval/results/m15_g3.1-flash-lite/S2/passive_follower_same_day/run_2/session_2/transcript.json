@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kaise hain aap? \n\nPichli baar humne shaadi aur ghar ke dabav ke baare mein baat ki thi. Aaj batayiye, ab ghar pe kya chal raha hai? Kuch naya hua?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kaise hain aap? \n\nPichli baar humne shaadi aur ghar ke dabav ke baare mein baat ki thi. Aaj batayiye, ab ghar pe kya chal raha hai? Kuch naya hua?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan wahi rishta dekh rhe h",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi. Gharwalon ka dabav toh banta hi hai.\n\nYeh rishta abhi kis stage par hai? Kya ladke wale aapse mil chuke hain, ya abhi sirf dono gharwalon ke beech hi baat chal rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Samajh gayi. Gharwalon ka dabav toh banta hi hai.\n\nYeh rishta abhi kis stage par hai? Kya ladke wale aapse mil chuke hain, ya abhi sirf dono gharwalon ke beech hi baat chal rahi hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Sirf baat chal rhi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh gayi. Aise mein thoda waqt lagna toh swabhavik hai, aap pareshan mat hoiye.\n\nEk baat bataun? Abhi ke halat keh rahe hain ki cheezein abhi bas shuruati daur mein hain, isliye thoda dhire chal rahi hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Hmm, samajh gayi. Aise mein thoda waqt lagna toh swabhavik hai, aap pareshan mat hoiye.\n\nEk baat bataun? Abhi ke halat keh rahe hain ki cheezein abhi bas shuruati daur mein hain, isliye thoda dhire chal rahi hain."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi grahon ke asar se cheezein thodi dhire hain, par March 2027 ke baad halchal tez hogi.\n\nJo aapko milega, wo insaan kaafi samajhdaar aur thoda reserved hoga, par dil ka achha aur calm hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi grahon ke asar se cheezein thodi dhire hain, par March 2027 ke baad halchal tez hogi.\n\nJo aapko milega, wo insaan kaafi samajhdaar aur thoda reserved hoga, par dil ka achha aur calm hoga."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kya",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, abhi paison ki tangi hai, ye main samajh sakti hoon. \n\nPar March 2027 ke baad se sthiti sudharne lagegi aur aamdani ke raste khulenge. Thoda sabr rakhiye, achha samay aa raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, abhi paison ki tangi hai, ye main samajh sakti hoon. \n\nPar March 2027 ke baad se sthiti sudharne lagegi aur aamdani ke raste khulenge. Thoda sabr rakhiye, achha samay aa raha hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Or ghar ki tension?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension abhi thodi bani rahegi, kyunki samay hi aisa hai ki cheezein dheere chal rahi hain.\n\nPar June 2027 ke baad yeh dabav apne aap kam hone lagega. Aap bas tab tak sabr rakhein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ki tension abhi thodi bani rahegi, kyunki samay hi aisa hai ki cheezein dheere chal rahi hain.\n\nPar June 2027 ke baad yeh dabav apne aap kam hone lagega. Aap bas tab tak sabr rakhein."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Thik h",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap tension mat lijiye, waqt badlega.\n\nEk chhota sa kaam kar sakti hain – har shanivar ko 'Om Sham Shanaishcharaya Namah' ka jaap 108 baar kijiye aur thode kaale til daan kar dijiye. Isse mann ko shanti milegi aur dabav kam hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aap tension mat lijiye, waqt badlega.\n\nEk chhota sa kaam kar sakti hain – har shanivar ko 'Om Sham Shanaishcharaya Namah' ka jaap 108 baar kijiye aur thode kaale til daan kar dijiye. Isse mann ko shanti milegi aur dabav kam hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Kab se start kru",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap ise aane wale shanivar, 21 November se shuru kar sakti hain.\n\nBas poore mann se kijiye, cheezein dheere-dheere behtar hone lagengi. Aapke liye sab accha hoga, chinta mat kijiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aap ise aane wale shanivar, 21 November se shuru kar sakti hain.\n\nBas poore mann se kijiye, cheezein dheere-dheere behtar hone lagengi. Aapke liye sab accha hoga, chinta mat kijiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  }
+]

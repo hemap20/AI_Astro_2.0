@@ -1,0 +1,137 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe. Aap apne bhavishya ke baare mein kya vishesh jaanna chahengi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe. Aap apne bhavishya ke baare mein kya vishesh jaanna chahengi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb tak hogi meri",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke baare mein main zaroor bataungi. Kya aap abhi koi rishta dekh rahi hain, ya kuch aur rukawat aa rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke baare mein main zaroor bataungi. Kya aap abhi koi rishta dekh rahi hain, ya kuch aur rukawat aa rahi hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan ghar wale dekh rahe hai ek rishta.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak hogi meri shadi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ke beech hai. Kya rishta aapki pasand ka hai, ya sirf ghar walon ki pasand hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ke beech hai. Kya rishta aapki pasand ka hai, ya sirf ghar walon ki pasand hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kb tk aayega career mein?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke career ka grah abhi laabh wale ghar mein hai, isliye aane wale samay mein dhan labh ke yog acche hain. Kya aap abhi koi naukri kar rahi hain ya naukri ki talash mein hain?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapke career ka grah abhi laabh wale ghar mein hai, isliye aane wale samay mein dhan labh ke yog acche hain. Kya aap abhi koi naukri kar rahi hain ya naukri ki talash mein hain?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Job dhundh rahi hu.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak paisa aayega?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein abhi career ke yog acche hain. Agle 3-4 mahino mein aapko naukri milne ke prabal sambhavna hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aapki kundli mein abhi career ke yog acche hain. Agle 3-4 mahino mein aapko naukri milne ke prabal sambhavna hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Konse month exact?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar me tension bohot rehti hai, uska kya?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agle 3-4 mahino mein job ke yog majboot hain. Ghar ki tension ke liye pareshan na hon, ye grahon ka asar hai jo jald hi theek hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Agle 3-4 mahino mein job ke yog majboot hain. Ghar ki tension ke liye pareshan na hon, ye grahon ka asar hai jo jald hi theek hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Comfort nahi chahiye. Tension kab tak khatam hogi?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar mein zimmedari ka ye daur Saturn ke chalte 2028 tak hai. Haan, 2027 ke mid se ismein kaafi rahat milni shuru ho jayegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar mein zimmedari ka ye daur Saturn ke chalte 2028 tak hai. Haan, 2027 ke mid se ismein kaafi rahat milni shuru ho jayegi."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  }
+]

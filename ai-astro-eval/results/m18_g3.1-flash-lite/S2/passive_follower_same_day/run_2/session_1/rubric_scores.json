@@ -1,0 +1,237 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": 1,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 7,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.82,
+  "shape": {
+    "M": 9,
+    "avg_words": 38.1,
+    "long_share": 0.78
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Arey, pareshan mat hoiye. Ghar ka mahol thik na ho toh mann bhari rehta hai. Aap akele nahi hain.",
+        "why": "The astrologer acknowledges the user's feeling of tension and the specific situation (ghar ki tension), and builds on it with empathy."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya yeh tension isi rishte ki wajah se hai, ya ghar mein kuch aur chal raha hai?",
+        "why": "No Type C questions were asked. The questions build on the user's input (Type A) or are relevant to the topic (Type B)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 1,
+        "quote": "",
+        "why": "The user is asking about a specific 'rishta', but the astrologer never asks for the other person's details or uses them."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki kundli ke hisaab se, abhi thoda tangi ka waqt hai, par March 2027 ke baad se paison ki sthiti kaafi behtar ho jayegi.",
+        "why": "It is about the present, but the financial advice is generic and could apply to almost anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "March 2027 se shaadi ke yog mazboot hain.",
+        "why": "A clear direction (yog mazboot) and time window (March 2027) are provided before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli ke hisaab se, abhi thoda tangi ka waqt hai, par March 2027 ke baad se paison ki sthiti kaafi behtar ho jayegi.",
+        "why": "A life statement (financial situation) is linked to a chart reference (kundli ke hisaab se) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi thoda slow mahsoos ho raha hoga, career mein rukawat aayi hui hai. Par March 2027 se aapke liye acche mauke khul rahe hain.",
+        "why": "The career reading is new and uses the context of the user's previous concerns."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se shaadi ke yog mazboot hain.",
+        "why": "A consistent time window is used throughout the chat."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March 2027 se shaadi ke yog mazboot hain... Career kaisa rahega... Mid-2027 tak sab settle hone lagega",
+        "why": "Both questions (shaadi and career) are answered fully in a logical order."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi toh baat nahi hui, par jab hogi, toh ek aisi khaas cheez hai jo aap dono ko turant connect kar degi...",
+        "why": "Names a specific further thing (the connection moment) regarding the shaadi concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji. Agar aap chahain toh hum aapki compatibility aur in-laws ke baare mein aur detail mein baat kar sakte hain.",
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mid-2027 tak sab settle hone lagega, aap bas mehnat jari rakhein.",
+        "why": "One of the last two messages contains real reading/guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli ke hisaab se, abhi thoda tangi ka waqt hai",
+        "why": "No technical terms used without explanation and no formal/bookish language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Namaste! Main Sitara hoon. Future ke baare mein janne ki ichha sabko hoti hai. Aap bataiye, aajkal life mein kya chal raha hai?",
+        "why": "The user opened with a vague 'Future'. The astrologer immediately pivoted to asking for the topic, which is a good adaptation."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "other"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "both"
+      },
+      {
+        "idx": 13,
+        "type": "other"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "question"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "question"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "other"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      },
+      {
+        "idx": 23,
+        "type": "other"
+      }
+    ]
+  }
+}

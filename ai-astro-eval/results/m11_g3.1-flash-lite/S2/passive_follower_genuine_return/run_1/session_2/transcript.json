@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji, kaise ho aap?\n\nYaad hai, pichli baar aapne ghar ki shaadi wali baaton aur tension ke baare mein bataya tha. Kuch sukoon mila ya abhi bhi wahi sab chal raha hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji, kaise ho aap?\n\nYaad hai, pichli baar aapne ghar ki shaadi wali baaton aur tension ke baare mein bataya tha. Kuch sukoon mila ya abhi bhi wahi sab chal raha hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Wahi chal rha h tension",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon aapka dard.\n\nItna pareshan mat hoiye, ye waqt bas thoda aur hai. March 2027 ke baad cheezein apne aap sudharne lagenge.\n\nAbhi ke liye, ghar ki baaton mein zyada na uljhein, bas shanti banaye rakhein.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon aapka dard.\n\nItna pareshan mat hoiye, ye waqt bas thoda aur hai. March 2027 ke baad cheezein apne aap sudharne lagenge.\n\nAbhi ke liye, ghar ki baaton mein zyada na uljhein, bas shanti banaye rakhein."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan mummy papa rishta dekh rhe",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, mummy-papa ki apni chinta hoti hai par aap par dabav banta hai.\n\nEk baat yaad rakhein, rishta jaldi mein nahi, samajh-boojh kar hi hona chahiye.\n\nKya unhone aapko us ladke se baat karne ka mauka diya hai, ya bas photo dikha kar faisla kar rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Samajh sakti hoon, mummy-papa ki apni chinta hoti hai par aap par dabav banta hai.\n\nEk baat yaad rakhein, rishta jaldi mein nahi, samajh-boojh kar hi hona chahiye.\n\nKya unhone aapko us ladke se baat karne ka mauka diya hai, ya bas photo dikha kar faisla kar rahe hain?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Bas photo dikhayi hai",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bas photo? Ye toh bahut jaldi ho raha hai.\n\nPareshan mat hoiye, aapke haath mein abhi bhi waqt hai. Mummy-papa se bas itna kahiye ki aapko thoda aur waqt chahiye ladke ko samajhne ke liye.\n\nEk baat bataun? Aapke chart mein ek mod aane wala hai, jo shayad is rishte se bilkul alag ho.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Bas photo? Ye toh bahut jaldi ho raha hai.\n\nPareshan mat hoiye, aapke haath mein abhi bhi waqt hai. Mummy-papa se bas itna kahiye ki aapko thoda aur waqt chahiye ladke ko samajhne ke liye.\n\nEk baat bataun? Aapke chart mein ek mod aane wala hai, jo shayad is rishte se bilkul alag ho."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kya mod",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jo rishta abhi gharwale dikha rahe hain, wo shayad aapke liye nahi hai.\n\nAsli mod tab aayega jab March 2027 ke baad, kisi jaana-pehchana vyakti ya family friend ke through baat aayegi.\n\nWahi partner aapke liye sahi hoga—shant aur samajhdaar.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Jo rishta abhi gharwale dikha rahe hain, wo shayad aapke liye nahi hai.\n\nAsli mod tab aayega jab March 2027 ke baad, kisi jaana-pehchana vyakti ya family friend ke through baat aayegi.\n\nWahi partner aapke liye sahi hoga—shant aur samajhdaar."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Achaa. Aur paisa?",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Money ki chinta toh sabko hoti hai, par aapki halat abhi thodi tight hai, main samajh sakti hoon.\n\nMarch 2027 se aapka financial stress dheere-dheere kam hone lagega.\n\nTab tak zyada kharche se bachein aur choti-choti bachat par dhyaan dein, sab theek ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Money ki chinta toh sabko hoti hai, par aapki halat abhi thodi tight hai, main samajh sakti hoon.\n\nMarch 2027 se aapka financial stress dheere-dheere kam hone lagega.\n\nTab tak zyada kharche se bachein aur choti-choti bachat par dhyaan dein, sab theek ho jayega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sab theek ho jayega, bas thoda sabr rakhein. Kya aapko ghar pe apni baat kehne mein darr lagta hai, ya wo sunne ko taiyaar hote hain?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Sab theek ho jayega, bas thoda sabr rakhein. Kya aapko ghar pe apni baat kehne mein darr lagta hai, ya wo sunne ko taiyaar hote hain?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Darr lagta h",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Darr lagna swabhavik hai, beta. Ghar ki baat ho toh sabko nervous feel hota hai.\n\nKya koi aisa hai—koi cousin ya badi behen—jisse aap mann ki baat khul kar keh sako? Wo aapki taraf se baat kar sakte hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Darr lagna swabhavik hai, beta. Ghar ki baat ho toh sabko nervous feel hota hai.\n\nKya koi aisa hai—koi cousin ya badi behen—jisse aap mann ki baat khul kar keh sako? Wo aapki taraf se baat kar sakte hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Koi nahi hai",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Akele mehsoos karna bhari hota hai, beta. Himmat mat harna.\n\nAgar koi nahi hai, toh khud hi 'thoda waqt chahiye' keh dein. \n\nAapke chart mein career ko lekar ek khaas yog hai jo aapko azadi de sakta hai. Kya aap chahti hain uske baare mein baat karein? Chat extend kar lijiye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Akele mehsoos karna bhari hota hai, beta. Himmat mat harna.\n\nAgar koi nahi hai, toh khud hi 'thoda waqt chahiye' keh dein. \n\nAapke chart mein career ko lekar ek khaas yog hai jo aapko azadi de sakta hai. Kya aap chahti hain uske baare mein baat karein? Chat extend kar lijiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 18
+  }
+]

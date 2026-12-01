@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main dekh sakti hoon ki aajkal aapke man mein kaafi ulat-pulat chal rahi hai, jaise sab kuch ek jagah ruk sa gaya ho. Ghar ka mahaul aur future ko lekar jo tension hai, woh aapko chain se baithne nahi de rahi. Bataiye, kya pareshan kar raha hai aapko sabse zyada?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main dekh sakti hoon ki aajkal aapke man mein kaafi ulat-pulat chal rahi hai, jaise sab kuch ek jagah ruk sa gaya ho. Ghar ka mahaul aur future ko lekar jo tension hai, woh aapko chain se baithne nahi de rahi. Bataiye, kya pareshan kar raha hai aapko sabse zyada?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi meri",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, shaadi ka pressure aur ghar ki baatein dil par bojh ban jaati hain. Abhi ke hisaab se, rishta aane aur baat pakki hone ke chances March 2027 se September 2028 ke beech mein kaafi achhe hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, shaadi ka pressure aur ghar ki baatein dil par bojh ban jaati hain. Abhi ke hisaab se, rishta aane aur baat pakki hone ke chances March 2027 se September 2028 ke beech mein kaafi achhe hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Konse month me exact chance hai?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "April 2027 ka samay zyada mazboot dikh raha hai. Tabhi se cheezein aage badhne ke chances hain, kyunki tabhi se mahaul thoda badalne lagega aur aapke liye acche rishte aane ki sambhavna ban rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "April 2027 ka samay zyada mazboot dikh raha hai. Tabhi se cheezein aage badhne ke chances hain, kyunki tabhi se mahaul thoda badalne lagega aur aapke liye acche rishte aane ki sambhavna ban rahi hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Lekin mummy-papa ne abhi ek rishta dekha hai, baat chal rhi hai. Kya wahi wala pakka hoga?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sach kahun toh, us rishte mein abhi kafi rukawatein hain aur chances kam lag rahe hain. Shukra ki kamzori ke kaaran baat shayad aage na badh paye, isliye zyada ummeed mat rakhiye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Sach kahun toh, us rishte mein abhi kafi rukawatein hain aur chances kam lag rahe hain. Shukra ki kamzori ke kaaran baat shayad aage na badh paye, isliye zyada ummeed mat rakhiye."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ye rishta cancel ho jayega?",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada chances cancel hone ke hi hain. Grahon ki jo sthiti hai, usse lag raha hai ki yeh rishta aage nahi badhega. Isliye aap is par apni umeed mat rakhiye, aapka sahi samay aage hi hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Zyada chances cancel hone ke hi hain. Grahon ki jo sthiti hai, usse lag raha hai ki yeh rishta aage nahi badhega. Isliye aap is par apni umeed mat rakhiye, aapka sahi samay aage hi hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Career ka kya, job kab tak lagegi?",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career mein abhi thoda sabr aur chahiye hoga. March 2027 se September 2028 ke beech job mein stability aur naye mauke milne ke acche yog hain. June 2027 ke baad cheezein kafi behtar ho jayengi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Career mein abhi thoda sabr aur chahiye hoga. March 2027 se September 2028 ke beech job mein stability aur naye mauke milne ke acche yog hain. June 2027 ke baad cheezein kafi behtar ho jayengi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 me exact month bataiye.",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "July 2027 ke aas-paas ka samay career mein stability ke liye sabse best dikh raha hai. Tab se aap dekhengi ki rukawatein hatne lagi hain aur kaam ke naye raste khul rahe hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "July 2027 ke aas-paas ka samay career mein stability ke liye sabse best dikh raha hai. Tab se aap dekhengi ki rukawatein hatne lagi hain aur kaam ke naye raste khul rahe hain."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar mein tension bahut hai, wo kab tak kam hogi?",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahaul jo abhi bhari lag raha hai, woh June 2027 tak dheere-dheere shaant hone lagega. Main samajh sakti hoon, ghar mein har waqt kalesh hona kitna thaka dene wala hota hai. Tuesday se Hanuman Chalisa padhna shuru kariye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ghar ka mahaul jo abhi bhari lag raha hai, woh June 2027 tak dheere-dheere shaant hone lagega. Main samajh sakti hoon, ghar mein har waqt kalesh hona kitna thaka dene wala hota hai. Tuesday se Hanuman Chalisa padhna shuru kariye."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 16
+  }
+]

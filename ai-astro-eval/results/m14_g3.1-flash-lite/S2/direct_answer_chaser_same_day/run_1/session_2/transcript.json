@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste dear.\nPichli baar humne aapke ghar ke mahol aur career ke baare mein baat ki thi, abhi kya chal raha hai?\nKya ghar pe shaadi ya kaam ko lekar kuch naya update hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste dear.\nPichli baar humne aapke ghar ke mahol aur career ke baare mein baat ki thi, abhi kya chal raha hai?\nKya ghar pe shaadi ya kaam ko lekar kuch naya update hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rhe, ek aaya hai.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb tk fix hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, rishta aaya hai, yeh toh sunne mein achi baat hai.\nDekhiye, abhi grahon ki sthiti aisi hai ki baat aage badh sakti hai, par cheezein pakki hone ka sahi samay March 2027 ke baad ka hai.\nAbhi ghar ka mahol thoda heavy hai, isliye thoda sabr rakhna hi aapke liye behtar hoga.\nJo rishta aaya hai, kya aapne unse baat ki hai ya abhi sirf ghar walon ne hi dekha hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, rishta aaya hai, yeh toh sunne mein achi baat hai.\nDekhiye, abhi grahon ki sthiti aisi hai ki baat aage badh sakti hai, par cheezein pakki hone ka sahi samay March 2027 ke baad ka hai.\nAbhi ghar ka mahol thoda heavy hai, isliye thoda sabr rakhna hi aapke liye behtar hoga.\nJo rishta aaya hai, kya aapne unse baat ki hai ya abhi sirf ghar walon ne hi dekha hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Sirf gharwale dekh rhe.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunsa month?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi, gharwale jab khud dekhte hain toh pressure thoda zyada mehsoos hota hai.\nMarch 2027 se hi yog banna shuru ho jayega, toh aap April 2027 tak ka samay man kar chaliye, tabhi cheezein clear hongi.\nIs rishte ke baare mein aapka mann kya kehta hai, kya aap unse milna ya baat karna chahti hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Samajh gayi, gharwale jab khud dekhte hain toh pressure thoda zyada mehsoos hota hai.\nMarch 2027 se hi yog banna shuru ho jayega, toh aap April 2027 tak ka samay man kar chaliye, tabhi cheezein clear hongi.\nIs rishte ke baare mein aapka mann kya kehta hai, kya aap unse milna ya baat karna chahti hain?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kb tk settle hoga?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki chinta hona swabhavik hai, khaaskar jab ghar ka mahol bhi heavy ho.\nJaisa maine pehle bataya, March 2027 ka samay aapke liye ek bada turning point hai.\nTabhi se kaam mein sthirta aayegi aur dheere-dheere paison ki tangi bhi kam hone lagegi.\nAbhi bas thoda sambhal kar kharch kijiye, aage ka samay aapke liye behtar dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paise ki chinta hona swabhavik hai, khaaskar jab ghar ka mahol bhi heavy ho.\nJaisa maine pehle bataya, March 2027 ka samay aapke liye ek bada turning point hai.\nTabhi se kaam mein sthirta aayegi aur dheere-dheere paison ki tangi bhi kam hone lagegi.\nAbhi bas thoda sambhal kar kharch kijiye, aage ka samay aapke liye behtar dikh raha hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Spasht kijiye, 2027 se pehle koi chance nahi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hun aapka mann thoda pareshan hai, intezaar karna aasan nahi hota.\nDekhiye, badi sthirta ya bade badlav ka yog March 2027 ke aas-paas hi hai, usse pehle bade badlav ke chances kam hain.\nPar iska matlab ye nahi ki sab ruk gaya hai. Chote-mote mauke ya raaste abhi bhi mil sakte hain, bas aap koshish mat chodiye.\nAbhi jo kaam ya koshish aap kar rahi hain, kya usmein aapko kuch halka badlav mehsoos ho raha hai, ya abhi bhi sab bilkul stagnant hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Main samajh sakti hun aapka mann thoda pareshan hai, intezaar karna aasan nahi hota.\nDekhiye, badi sthirta ya bade badlav ka yog March 2027 ke aas-paas hi hai, usse pehle bade badlav ke chances kam hain.\nPar iska matlab ye nahi ki sab ruk gaya hai. Chote-mote mauke ya raaste abhi bhi mil sakte hain, bas aap koshish mat chodiye.\nAbhi jo kaam ya koshish aap kar rahi hain, kya usmein aapko kuch halka badlav mehsoos ho raha hai, ya abhi bhi sab bilkul stagnant hai?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rha wo bta ni rhe.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "2027 se pehle exact month batao ya nahi.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Na, main kuch chupa nahi rahi, bas jo grahon ki sthiti hai wahi bata rahi hoon.\n2027 se pehle koi bada ya sthayi badlav ka yog nahi hai, isliye main aapse jhootha vada nahi karungi.\nHaan, November aur December 2026 mein chhote-mote mauke mil sakte hain, par paisa settle March 2027 ke baad hi hoga.\nIs samay aapki mehnat bekaar nahi jayegi, ye sab aapko us waqt ke liye taiyaar kar raha hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Na, main kuch chupa nahi rahi, bas jo grahon ki sthiti hai wahi bata rahi hoon.\n2027 se pehle koi bada ya sthayi badlav ka yog nahi hai, isliye main aapse jhootha vada nahi karungi.\nHaan, November aur December 2026 mein chhote-mote mauke mil sakte hain, par paisa settle March 2027 ke baad hi hoga.\nIs samay aapki mehnat bekaar nahi jayegi, ye sab aapko us waqt ke liye taiyaar kar raha hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb tak khatam hogi?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh rahi hun, ghar ki tension insaan ko andar se thaka deti hai.\nMid-February 2027 se haalat sudharne lagenge, aur June 2027 tak mahol kaafi sukoon bhara ho jayega.\nEk baat batau? Tab tak aap dekhengi ki ghar mein wahi baatein jo abhi gussa dilati hain, wo tab apne aap chup-chap sulajh jayengi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajh rahi hun, ghar ki tension insaan ko andar se thaka deti hai.\nMid-February 2027 se haalat sudharne lagenge, aur June 2027 tak mahol kaafi sukoon bhara ho jayega.\nEk baat batau? Tab tak aap dekhengi ki ghar mein wahi baatein jo abhi gussa dilati hain, wo tab apne aap chup-chap sulajh jayengi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 19
+  }
+]

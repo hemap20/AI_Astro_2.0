@@ -1,0 +1,104 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste beta. Aapki kundli mein vivah ka yog March 2027 se September 2028 ke beech ban raha hai.\n8 saal ka age gap hai, toh rishta thoda serious aur sabr wala rahega.\nKya aapne kabhi unse future plans par khul ke baat ki hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste beta. Aapki kundli mein vivah ka yog March 2027 se September 2028 ke beech ban raha hai.\n8 saal ka age gap hai, toh rishta thoda serious aur sabr wala rahega.\nKya aapne kabhi unse future plans par khul ke baat ki hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun sa mahina?",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Wo thoda gussa krte hai, rishta shi rhega?",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se yog shuru ho rahe hain, mid-2027 tak baat pakki ho sakti hai.\nGussa unke swabhav mein hai, par wo dil ke bure nahi hain. Thoda sabr rakhein.\nMangalwar Hanuman Chalisa padhein, rishte mein halkapan aayega.\nWaise, unke gusse ke piche ek darr hai jo wo bata nahi pa rahe.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se yog shuru ho rahe hain, mid-2027 tak baat pakki ho sakti hai.\nGussa unke swabhav mein hai, par wo dil ke bure nahi hain. Thoda sabr rakhein.\nMangalwar Hanuman Chalisa padhein, rishte mein halkapan aayega.\nWaise, unke gusse ke piche ek darr hai jo wo bata nahi pa rahe."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Maine do baar mili hun, gussa bahut h.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Rishta shi h ya nhi? Haan ya na?",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada haan, par thodi mehnat lagegi. \nUnka gussa insecurity se aata hai, wo darrte hain ki aap unhein samajh nahi paogi. \nAap bas thoda dherya se unse baat karein, toh ye gussa dheere-dheere kam ho jayega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Zyada haan, par thodi mehnat lagegi. \nUnka gussa insecurity se aata hai, wo darrte hain ki aap unhein samajh nahi paogi. \nAap bas thoda dherya se unse baat karein, toh ye gussa dheere-dheere kam ho jayega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Shadi ka exact month btaiye?",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, grahon ki sthiti March 2027 se hi strong ho rahi hai. \nSabse zyada chances June 2027 ke aas-paas dikh rahe hain, tabhi baat banna sabse asaan hoga. \nTab tak thoda sabr rakhein, ghar pe baat aage badhne ke yog tabhi banenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Dekhiye, grahon ki sthiti March 2027 se hi strong ho rahi hai. \nSabse zyada chances June 2027 ke aas-paas dikh rahe hain, tabhi baat banna sabse asaan hoga. \nTab tak thoda sabr rakhein, ghar pe baat aage badhne ke yog tabhi banenge."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 14
+  }
+]

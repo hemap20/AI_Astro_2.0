@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main aapki kundli dekh rahi hoon, pichhle kuch mahino se mann thoda bhari raha hai. Kahiye, aaj kis baare mein baat karna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main aapki kundli dekh rahi hoon, pichhle kuch mahino se mann thoda bhari raha hai. Kahiye, aaj kis baare mein baat karna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse pakka yog March 2027 se September 2028 ke beech ban raha hai. Parivaar ke zariye rishta tay hone ke zyada asaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse pakka yog March 2027 se September 2028 ke beech ban raha hai. Parivaar ke zariye rishta tay hone ke zyada asaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Konse month se shuru hoga process?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Baatchit March 2027 se tezi pakdegi. Tab tak baat aage badh sakti hai, par pakka usi samay se hoga. Partner ke baare mein kuch dekhna hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Baatchit March 2027 se tezi pakdegi. Tab tak baat aage badh sakti hai, par pakka usi samay se hoga. Partner ke baare mein kuch dekhna hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents ne dekhna shuru kiya, ek rishta abhi chal raha h.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Vahi hoga kya?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte ke pakke hone ke ache aasar hain, kyunki baat jaan-pehchan ke daayre mein dikh rahi hai. Bas thoda thehraav rakhein, baat dheere aage badhegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte ke pakke hone ke ache aasar hain, kyunki baat jaan-pehchan ke daayre mein dikh rahi hai. Bas thoda thehraav rakhein, baat dheere aage badhegi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Kab tak confirm hoga?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte par pakka faisla March 2027 tak aane ke asaar hain. Abhi thodi rukawat rahegi, par aage sab theek se judega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Is rishte par pakka faisla March 2027 tak aane ke asaar hain. Abhi thodi rukawat rahegi, par aage sab theek se judega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "March me exact kab tak?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Hoga ya nhi?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ke aakhri hafte tak baat bilkul saaf ho jayegi. Iske judne ke asaar kaafi mazboot hain, bas parivaar walon ko thoda waqt dein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March ke aakhri hafte tak baat bilkul saaf ho jayegi. Iske judne ke asaar kaafi mazboot hain, bas parivaar walon ko thoda waqt dein."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paison mein asali barkat aur thehraav March 2027 se September 2028 ke beech aayega. Abhi kharche zyada hain, par aage aamdani ke ache raste khulenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Paison mein asali barkat aur thehraav March 2027 se September 2028 ke beech aayega. Abhi kharche zyada hain, par aage aamdani ke ache raste khulenge."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Specific month bataiye, kab se job ya income badhegi?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Income aur nayi job ka rasta March 2027 se khulega. Uske baad se paise rukna aur aamdani badhna shuru ho jayegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Income aur nayi job ka rasta March 2027 se khulega. Uske baad se paise rukna aur aamdani badhna shuru ho jayegi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Aap wahi date repeat kar rhe ho.",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Month batao.",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kareeb March se April 2027 ke beech aamdani badhne ke yog bante hain. Kundli mein aage chal kar aapke khud ke kaam ka bhi ek yog hai, chat aage badhayein toh bataun?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Kareeb March se April 2027 ke beech aamdani badhne ke yog bante hain. Kundli mein aage chal kar aapke khud ke kaam ka bhi ek yog hai, chat aage badhayein toh bataun?"
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 22
+  }
+]

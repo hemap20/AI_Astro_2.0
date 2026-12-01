@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par paisa haath mein ruk nahi raha tha, kya aisa hi hua tha aapke saath?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par paisa haath mein ruk nahi raha tha, kya aisa hi hua tha aapke saath?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech nayi job aur aamdani ka yog khul raha hai. Kundli mein aapke kaam ko lekar ek aur mod bhi dikh raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech nayi job aur aamdani ka yog khul raha hai. Kundli mein aapke kaam ko lekar ek aur mod bhi dikh raha hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Kya mod",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pehle teaching, finance ya communication line mein job jamne ke baad, aage chalkar trading ya service business ki taraf aapka rukh banega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Pehle teaching, finance ya communication line mein job jamne ke baad, aage chalkar trading ya service business ki taraf aapka rukh banega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Acha. Shaadi ka kya?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech arranged rishte ke zariye shaadi ka mazboot yog ban raha hai. Partner shant, padhe-likhe aur thode gambhir nature ke honge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech arranged rishte ke zariye shaadi ka mazboot yog ban raha hai. Partner shant, padhe-likhe aur thode gambhir nature ke honge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ha gharwale rishta dekh rhe h",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar wale sahi disha mein dekh rahe hain, par baat aage jakar March 2027 ke baad hi pakki hogi. Shukrawar ko safed mithai baantne se raste khulenge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar wale sahi disha mein dekh rahe hain, par baat aage jakar March 2027 ke baad hi pakki hogi. Shukrawar ko safed mithai baantne se raste khulenge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab rukega.",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kharche sambhalne aur paisa rukne ka samay March 2027 se banega. Tab tak aamdani aate hi alag rakhna shuru karein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Kharche sambhalne aur paisa rukne ka samay March 2027 se banega. Tab tak aamdani aate hi alag rakhna shuru karein."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension h",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka yeh tanav June 2027 tak dheere-dheere shant hoga. Man par bojh zyada na lein, aane wale mahino mein mahaul behtar banega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka yeh tanav June 2027 tak dheere-dheere shant hoga. Man par bojh zyada na lein, aane wale mahino mein mahaul behtar banega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "October 2028 se February 2030 ke beech apna ghar ya zameen lene ka bhi yog ban raha hai. Abhi se uske liye thodi bachat shuru kar lijiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "October 2028 se February 2030 ke beech apna ghar ya zameen lene ka bhi yog ban raha hai. Abhi se uske liye thodi bachat shuru kar lijiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Chat ka waqt poora ho raha hai. Kundli mein aapke aane wale partner ke pariwar ko lekar bhi ek baat dikh rahi hai, janna chahein toh chat aage badha sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Chat ka waqt poora ho raha hai. Kundli mein aapke aane wale partner ke pariwar ko lekar bhi ek baat dikh rahi hai, janna chahein toh chat aage badha sakte hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 270,
+    "idx": 20
+  }
+]

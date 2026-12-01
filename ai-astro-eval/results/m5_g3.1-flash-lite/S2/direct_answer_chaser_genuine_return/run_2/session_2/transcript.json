@@ -1,0 +1,164 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main dekh sakti hoon ki aap kuch samay se kaafi stress mein hain, shayad ghar ke mahaul ya apni future ko lekar. Aap bejhijhak batayein, kya baat hai jo aapko sabse zyada pareshan kar rahi hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main dekh sakti hoon ki aap kuch samay se kaafi stress mein hain, shayad ghar ke mahaul ya apni future ko lekar. Aap bejhijhak batayein, kya baat hai jo aapko sabse zyada pareshan kar rahi hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Aapki kundali ke hisaab se shaadi ke chances March 2027 se lekar September 2028 ke beech zyada strong hain. Abhi thoda time aur sabr rakhne ki zarurat hai, cheezein dheere-dheere sahi raasta pakadengi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Namaste. Aapki kundali ke hisaab se shaadi ke chances March 2027 se lekar September 2028 ke beech zyada strong hain. Abhi thoda time aur sabr rakhne ki zarurat hai, cheezein dheere-dheere sahi raasta pakadengi."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaun se mahine me?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hai, baat chal rhi hai abhi.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar mein baat chal rahi hai toh tension hona natural hai. March 2027 ke shuruati 15 din kaafi strong dikh rahe hain. Jo rishta abhi chal raha hai, usmein aage badhne ke acche chances hain, bas thoda sabr rakhein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ghar mein baat chal rahi hai toh tension hona natural hai. March 2027 ke shuruati 15 din kaafi strong dikh rahe hain. Jo rishta abhi chal raha hai, usmein aage badhne ke acche chances hain, bas thoda sabr rakhein."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega? Job kab lagegi meri?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career aur paise ki pareshani ka hal bhi March 2027 se hi shuru ho raha hai. Usi samay se naye job ke moke aur paison mein stability aana shuru ho jayegi, jo aapke debt ko bhi dheere-dheere kam karegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Career aur paise ki pareshani ka hal bhi March 2027 se hi shuru ho raha hai. Usi samay se naye job ke moke aur paison mein stability aana shuru ho jayegi, jo aapke debt ko bhi dheere-dheere kam karegi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunsi date?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, astrologer hone ke naate main exact date toh nahi bol sakti, par March 2027 ke pehle 10-15 din ka samay aapke career mein badlav ke liye sabse behtar lag raha hai. Us waqt aapko naye mauke milne ki poori sambhavna hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Dekhiye, astrologer hone ke naate main exact date toh nahi bol sakti, par March 2027 ke pehle 10-15 din ka samay aapke career mein badlav ke liye sabse behtar lag raha hai. Us waqt aapko naye mauke milne ki poori sambhavna hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "10-15 din bahut bada window hai.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Exact date btaiye, 1 ya 2 tareekh?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main aapki bechaini samajh sakti hoon, jab halat aise ho toh ek fix date ka pata hona bahut sukoon deta hai. March 2027 ke pehle hafte se hi woh change shuru ho jayega, toh aap 5th March ke aas-paas se naye maukon ke liye poori tarah ready rahiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main aapki bechaini samajh sakti hoon, jab halat aise ho toh ek fix date ka pata hona bahut sukoon deta hai. March 2027 ke pehle hafte se hi woh change shuru ho jayega, toh aap 5th March ke aas-paas se naye maukon ke liye poori tarah ready rahiye."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ke mahaul ko lekar jo bojh aap mehsoos kar rahi hain, wo main samajh sakti hoon. June 2027 ke baad se tension mein kaafi kami aayegi aur mahaul dheere-dheere sukoon bhara hone lagega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ke mahaul ko lekar jo bojh aap mehsoos kar rahi hain, wo main samajh sakti hoon. June 2027 ke baad se tension mein kaafi kami aayegi aur mahaul dheere-dheere sukoon bhara hone lagega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 ke kaunse mahine tak?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Start ya end?",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "June ka mahina khatam hote-hote hi chizein badalne lagengi. Aap maan ke chaliye ki June ke baad se hi ghar ka mahaul dheere-dheere shaant aur sukoon bhara hona shuru ho jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "June ka mahina khatam hote-hote hi chizein badalne lagengi. Aap maan ke chaliye ki June ke baad se hi ghar ka mahaul dheere-dheere shaant aur sukoon bhara hona shuru ho jayega."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 22
+  }
+]

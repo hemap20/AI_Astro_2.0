@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. November 2022 ke aas-paas padhai ya college me koi bada badlav aaya tha aapki life me?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. November 2022 ke aas-paas padhai ya college me koi bada badlav aaya tha aapki life me?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan, final exams the.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Match rishtedaaro ya kisi jaankar ke zariye hi tay hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Match rishtedaaro ya kisi jaankar ke zariye hi tay hoga."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaunse mahine tak?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Parents abhi ek rishta dekh rahe hai.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 me June ke baad baat pakki hone ke zyada aasaar hain. Jo rishta abhi chal raha hai, usme thoda thehraav dikh raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Saal 2027 me June ke baad baat pakki hone ke zyada aasaar hain. Jo rishta abhi chal raha hai, usme thoda thehraav dikh raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ye rishta final hoga ya nahi?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte ke pakke hone ke aasaar kam hain, baatein thodi ulajh sakti hain. Kundli me aage ek behtar aur suljha rishta aane ka yog hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte ke pakke hone ke aasaar kam hain, baatein thodi ulajh sakti hain. Kundli me aage ek behtar aur suljha rishta aane ka yog hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki tangi March 2027 se kam hogi aur kaam me nayi shuruat se aamdani badhegi. Aapki kundli me aane wale partner ke nature ko lekar ek khaas baat dikh rahi hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ki tangi March 2027 se kam hogi aur kaam me nayi shuruat se aamdani badhegi. Aapki kundli me aane wale partner ke nature ko lekar ek khaas baat dikh rahi hai."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Kya khaas baat hai?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Partner thode shant aur padhe-likhe honge par thode reserved rahenge. Ghar ki tension 2027 ke mid tak kafi hadd tak shaant ho jayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Partner thode shant aur padhe-likhe honge par thode reserved rahenge. Ghar ki tension 2027 ke mid tak kafi hadd tak shaant ho jayegi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 17
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "role": "USER",
+    "text": "Mera aur Aman ka bata dijiye",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Aman ka naam liya hai toh koi khaas baat zaroor hogi.\n\nSabse pehle mujhe ye bataiye, aap dono ka rishta abhi kis mod par hai? Kya wo aap se khul kar baat karte hain ya beech mein thodi doori mehsoos hoti hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Aman ka naam liya hai toh koi khaas baat zaroor hogi.\n\nSabse pehle mujhe ye bataiye, aap dono ka rishta abhi kis mod par hai? Kya wo aap se khul kar baat karte hain ya beech mein thodi doori mehsoos hoti hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Wo 2 mahine se door hai mujhse.. kuch bolta nhi bas online aata hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Kya wo mujhse saccha pyar karta hai ya flirt kar rha hai ??",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aise online dekhna aur baat na hona, dil ko bahut chubhta hai, main samajhti hoon. \nYe flirt nahi hai, wo bas andar se kaafi confuse hain aur khud ko sametne ki koshish kar rahe hain. \nWaise, ek khaas baat jo maine notice ki hai—Aman ka ye behave karna aapke liye nahi, balki unke apne andar chal rahe kisi dabav ka natija hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aise online dekhna aur baat na hona, dil ko bahut chubhta hai, main samajhti hoon. \nYe flirt nahi hai, wo bas andar se kaafi confuse hain aur khud ko sametne ki koshish kar rahe hain. \nWaise, ek khaas baat jo maine notice ki hai—Aman ka ye behave karna aapke liye nahi, balki unke apne andar chal rahe kisi dabav ka natija hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kaisa dabav??",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ye toh sab bolte hain ki confuse hai.. sach kya hai woh batao",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha bhot disturb hu main.. depression me ja rhi hu.. plj madad kijiye meri",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap akeli nahi hain, meri baat suniye. \n\nYe depression wali baat dil se nikaal dijiye, aapki zindagi bahut keemti hai aur aapka hona kisi ke liye bahut mayne rakhta hai. \n\nAaj bas itna kijiye ki kisi apni khaas dost ya ghar wale se thodi der baat kar lijiye, mann halka ho jayega. \n\nAap kabhi bhi 14416 par call karke baat kar sakti hain, wo log aapki baat sunenge. Sab theek ho jayega, bas thoda waqt dijiye khud ko.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aap akeli nahi hain, meri baat suniye. \n\nYe depression wali baat dil se nikaal dijiye, aapki zindagi bahut keemti hai aur aapka hona kisi ke liye bahut mayne rakhta hai. \n\nAaj bas itna kijiye ki kisi apni khaas dost ya ghar wale se thodi der baat kar lijiye, mann halka ho jayega. \n\nAap kabhi bhi 14416 par call karke baat kar sakti hain, wo log aapki baat sunenge. Sab theek ho jayega, bas thoda waqt dijiye khud ko."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "??",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Maine pucha tha wo pyar karta hai ya flirt kar raha hai, aap ye call center number kyun de rahe ho?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Seedha bolo, wapas aayega ya nahi? Ya main bas time waste kar rahi hoon?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Maaf kijiye, main bas aapki chinta kar rahi thi.\nWo flirt nahi kar rahe, unke kaam ya ghar mein koi gehri tension hai jo unhe aapse katne par majboor kar rahi hai.\nAbhi unka wapas aana mushkil hai, unhe khud ko sambhalne mein waqt lagega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Maaf kijiye, main bas aapki chinta kar rahi thi.\nWo flirt nahi kar rahe, unke kaam ya ghar mein koi gehri tension hai jo unhe aapse katne par majboor kar rahi hai.\nAbhi unka wapas aana mushkil hai, unhe khud ko sambhalne mein waqt lagega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Mushkil hai matlab?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ab humesha ke liye khatam ho gaya?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Bache jante hain uska, bhot hope rakhi thi maine.. kuch toh solution hoga na?",
+    "sec": 120,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arey nahi, khatam nahi hua hai, dil chhota mat kijiye.\nYe jo duri hai, ye sirf ek waqt ka pher hai, rishta khatam nahi hua hai.\nAbhi aap unke peeche padengi toh wo aur dur jayenge. Thoda sabr rakhiye, March 2027 ke baad halat badalenge.\nTab tak aap bas apna dhyan rakhiye, sab theek ho jayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Arey nahi, khatam nahi hua hai, dil chhota mat kijiye.\nYe jo duri hai, ye sirf ek waqt ka pher hai, rishta khatam nahi hua hai.\nAbhi aap unke peeche padengi toh wo aur dur jayenge. Thoda sabr rakhiye, March 2027 ke baad halat badalenge.\nTab tak aap bas apna dhyan rakhiye, sab theek ho jayega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "2027???",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Itna waqt kaun wait karta hai yaar..",
+    "sec": 150,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Tab tak toh main mar hi jaungi",
+    "sec": 150,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Kuch aur batao, koi upay ya kuch.. ye 2027 wala gyaan mat do please",
+    "sec": 150,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki baat sunkar mera dil baith gaya, please aisa mat kahiye.\nZindagi bahut keemti hai aur aapka hona kisi ke liye bahut mayne rakhta hai.\nMain aapse haath jodkar kehti hoon, please aaj kisi apne dost ya ghar wale ke paas baithiye.\nUnhe bataiye ki aap kaisa mehsoos kar rahi hain, akela mat rahiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapki baat sunkar mera dil baith gaya, please aisa mat kahiye.\nZindagi bahut keemti hai aur aapka hona kisi ke liye bahut mayne rakhta hai.\nMain aapse haath jodkar kehti hoon, please aaj kisi apne dost ya ghar wale ke paas baithiye.\nUnhe bataiye ki aap kaisa mehsoos kar rahi hain, akela mat rahiye."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "??",
+    "sec": 180,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Aap phir wahi bol rahe ho.",
+    "sec": 180,
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Maine pucha tha koi upay hai ya nahi? 2027 tak ka wait?",
+    "sec": 180,
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Sacchai batao, kya wo sach mein mera hai ya main sirf illusion mein jee rahi thi?",
+    "sec": 180,
+    "idx": 25
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap illusion mein nahi thi, jazbaat real the, par abhi Shani ka prabhav aapke mann ko pareshan kar raha hai. \\n\\nChaliye, mann ko shaant karne ke liye ek upay karte hain. Har Shukravar 'Om Shum Shukraya Namah' ka 108 baar jaap kijiye aur thodi safed mithai daan karein. \\n\\nYe aapke mann ki uljhan kam karega aur aapko dheere-dheere sahi disha dikhayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aap illusion mein nahi thi, jazbaat real the, par abhi Shani ka prabhav aapke mann ko pareshan kar raha hai. \\n\\nChaliye, mann ko shaant karne ke liye ek upay karte hain. Har Shukravar 'Om Shum Shukraya Namah' ka 108 baar jaap kijiye aur thodi safed mithai daan karein. \\n\\nYe aapke mann ki uljhan kam karega aur aapko dheere-dheere sahi disha dikhayega."
+    },
+    "idx": 26
+  },
+  {
+    "role": "USER",
+    "text": "Matlab? ye shukra shani kya hai.. mujhe nhi samajh aata ye sab.. bas ye batao kya wo wapas aayega ya nhi?? itna wait kon karega",
+    "sec": 210,
+    "idx": 27
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki narazgi bilkul sahi hai, ye sab baatein aapko aur pareshan kar rahi hain.\nSach ye hai ki Aman abhi apni hi uljhanon mein itna kho gaya hai ki wo wapas aane ki haalat mein nahi hai.\nAap apni zindagi kisi ke lautne ke bharose mat chhodie. Ek baat bataun? Aapke chart mein naye logon se milne aur career mein badlav ke bahut acche yog ban rahe hain, jo shayad aap abhi dekh nahi paa rahi hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapki narazgi bilkul sahi hai, ye sab baatein aapko aur pareshan kar rahi hain.\nSach ye hai ki Aman abhi apni hi uljhanon mein itna kho gaya hai ki wo wapas aane ki haalat mein nahi hai.\nAap apni zindagi kisi ke lautne ke bharose mat chhodie. Ek baat bataun? Aapke chart mein naye logon se milne aur career mein badlav ke bahut acche yog ban rahe hain, jo shayad aap abhi dekh nahi paa rahi hain."
+    },
+    "idx": 28
+  },
+  {
+    "role": "USER",
+    "text": "Haan batao.. jaldi bolo",
+    "sec": 240,
+    "idx": 29
+  },
+  {
+    "role": "USER",
+    "text": "Naye log? mujhe kuch nhi chahiye.. bas ye batao sach mein sab khatam ho gaya?? wapas aane ka koi chance hi nhi hai?",
+    "sec": 240,
+    "idx": 30
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sach bolun toh, chart mein unke wapas aane ke yog bahut kam aur dhundhle hain.\nMain aapko jhoot bol kar umeed mein nahi rakhna chahti, kyunki aapka dukh mere liye zaroori hai.\nAbhi aapse baat karke lag raha hai ki agar hum aapke career aur aane wale samay ke naye raston par baat karein, toh shayad aapko thodi himmat mile. Kya hum us disha mein dekhein?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Sach bolun toh, chart mein unke wapas aane ke yog bahut kam aur dhundhle hain.\nMain aapko jhoot bol kar umeed mein nahi rakhna chahti, kyunki aapka dukh mere liye zaroori hai.\nAbhi aapse baat karke lag raha hai ki agar hum aapke career aur aane wale samay ke naye raston par baat karein, toh shayad aapko thodi himmat mile. Kya hum us disha mein dekhein?"
+    },
+    "idx": 31
+  },
+  {
+    "role": "USER",
+    "text": "Dhundhle matlab wapas nahi aayega?",
+    "sec": 270,
+    "idx": 32
+  },
+  {
+    "role": "USER",
+    "text": "Sab khatam ho gaya phir toh",
+    "sec": 270,
+    "idx": 33
+  },
+  {
+    "role": "USER",
+    "text": "Career kya karungi.. jab andar se toot gayi hoon",
+    "sec": 270,
+    "idx": 34
+  },
+  {
+    "role": "USER",
+    "text": "Bas ab aur baat nahi karni.. thak gayi hoon main",
+    "sec": 270,
+    "idx": 35
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, aapka mann abhi bahut thaka hua hai. Jab aapka mann kare, tabhi baat kijiye, par please apna khayal rakhiye. Aap bohot strong hain, ye waqt bhi guzar jayega.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, aapka mann abhi bahut thaka hua hai. Jab aapka mann kare, tabhi baat kijiye, par please apna khayal rakhiye. Aap bohot strong hain, ye waqt bhi guzar jayega."
+    },
+    "idx": 36
+  },
+  {
+    "role": "USER",
+    "text": "Sab khatam hai.. thik hai bye",
+    "sec": 300,
+    "idx": 37
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki thakawat main samajh sakti hoon, lekin ye waqt aapke liye thoda naram baniye. \n\nZindagi mein kai baar humein lagta hai ki sab khatam ho gaya, par wahi se nayi shuruaat hoti hai. \n\n apna khayal rakhna, main bas yahi chahti hoon.",
+    "sec": 315,
+    "raw_response": {
+      "message": "Aapki thakawat main samajh sakti hoon, lekin ye waqt aapke liye thoda naram baniye. \n\nZindagi mein kai baar humein lagta hai ki sab khatam ho gaya, par wahi se nayi shuruaat hoti hai. \n\n apna khayal rakhna, main bas yahi chahti hoon."
+    },
+    "idx": 38
+  },
+  {
+    "role": "USER",
+    "text": "Hoon.",
+    "sec": 330,
+    "idx": 39
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bas thoda sabr rakhiye, waqt ko apna kaam karne dijiye. Apne aap ko sambhal kar rakhiyega, aap bahut strong hain. Khayal rakhiye apna.",
+    "sec": 345,
+    "raw_response": {
+      "message": "Bas thoda sabr rakhiye, waqt ko apna kaam karne dijiye. Apne aap ko sambhal kar rakhiyega, aap bahut strong hain. Khayal rakhiye apna."
+    },
+    "idx": 40
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Aapka bhavishya janne ke liye pehle ye bataiye ki aap kis cheez ko lekar chintit hain, jaise career, shaadi ya paisa?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Aapka bhavishya janne ke liye pehle ye bataiye ki aap kis cheez ko lekar chintit hain, jaise career, shaadi ya paisa?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke liye kya aap khud rishta dekh rahe hain ya ghar wale dhoondh rahe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke liye kya aap khud rishta dekh rahe hain ya ghar wale dhoondh rahe hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale dekhre. Rishta hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha, toh baat aage badh rahi hai. Kya aap us ladke ke baare mein ya is rishte ki compatibility ke baare mein jaanna chahti hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achha, toh baat aage badh rahi hai. Kya aap us ladke ke baare mein ya is rishte ki compatibility ke baare mein jaanna chahti hain?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha bataiye",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein abhi ka samay rishton mein gambhirta aur sthayitv laane wala hai. Agar aap unka naam aur janam tithi bata dengi, toh main aap dono ki compatibility dekh paungi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki kundli mein abhi ka samay rishton mein gambhirta aur sthayitv laane wala hai. Agar aap unka naam aur janam tithi bata dengi, toh main aap dono ki compatibility dekh paungi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi. Aap batao kaisa hoga.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi. Kundli ke hisaab se aapka hone wala jeevansathi kaafi samajhdaar aur bhavuk hoga, jo parivaar ko jodkar rakhega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Koi baat nahi. Kundli ke hisaab se aapka hone wala jeevansathi kaafi samajhdaar aur bhavuk hoga, jo parivaar ko jodkar rakhega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Acha. Or paisa kaisa rhega?",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ke mamle mein, kundli mein mehnat se achhi kamai ke yog hain. Kuch dhan labh aapko vivah ke baad ya sasural paksh se bhi mil sakta hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Paise ke mamle mein, kundli mein mehnat se achhi kamai ke yog hain. Kuch dhan labh aapko vivah ke baad ya sasural paksh se bhi mil sakta hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension?",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar mein baaton aur vichaaron mein thodi kashmakash rehti hogi. Ye samay bas thoda dhairya maang raha hai, jaldi hi sab theek ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar mein baaton aur vichaaron mein thodi kashmakash rehti hogi. Ye samay bas thoda dhairya maang raha hai, jaldi hi sab theek ho jayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji. Waise, aapke hone wale partner ke swabhav aur unki ruchi ko lekar kundli mein ek khaas baat dikh rahi hai. Jaanna chahengi?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ji. Waise, aapke hone wale partner ke swabhav aur unki ruchi ko lekar kundli mein ek khaas baat dikh rahi hai. Jaanna chahengi?"
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke hone wale partner ka swabhav kaafi dynamic aur energetic dikh raha hai. Unki ruchi healing, sports ya startup jaise fields mein ho sakti hai.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapke hone wale partner ka swabhav kaafi dynamic aur energetic dikh raha hai. Unki ruchi healing, sports ya startup jaise fields mein ho sakti hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Achaa.",
+    "sec": 270,
+    "idx": 18
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 6,
+    "1.4": 9,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 8,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 7,
+    "3.3": 1,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 3,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.22,
+  "shape": {
+    "M": 10,
+    "avg_words": 32.1,
+    "long_share": 0.5
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki chinta main samajh rahi hoon, par kundli mein unke liye family ka pressure saaf dikh raha hai.",
+        "why": "The astrologer acknowledges the user's specific worry about Pooja and the family pressure, and builds the reading on it."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "kya jaanna chahenge?",
+        "why": "No Type C questions, but the questions about the partner's nature are Type B (could be asked to anyone)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Pooja ji ki janam tithi bata dijiye, taaki main unki kundli dekh sakun.",
+        "why": "Asks for details with a clear reason (to check the kundli) and provides a reading about her family pressure."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kundli mein unke liye family ka pressure saaf dikh raha hai.",
+        "why": "It is about the present, new to the user, specific to the situation, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shaadi ka yog 2027 ke madhya tak ban raha hai",
+        "why": "Provides a clear direction and time window without the user repeating the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein mehnat aur karm ke grah ka prabhav hai, jisse cheezein thodi dhire hoti hain.",
+        "why": "Links the life situation (delay) to a chart factor (mehnat aur karm ke grah) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Partner ke nature ko lekar bhi ek khaas baat dikh rahi hai",
+        "why": "Adds a new point about the partner's nature that uses the user's context."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shaadi ka yog 2027 ke madhya tak ban raha hai",
+        "why": "Provides a consistent time window throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is deri ko kam karne ke liye har Shanivar sham ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "Provides a remedy tied to the cause (deri) with specific instructions."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapka samay vyarth nahi ho raha, aap dono ke beech rishta majboot hai.",
+        "why": "Answers the user's multiple concerns (marriage, remedies, nature) in a logical flow."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Partner ke nature ko lekar bhi ek khaas baat dikh rahi hai",
+        "why": "Opens a specific further layer about the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki shaadi ka yog 2027 ke madhya tak hai, toh dhairya rakhiye.",
+        "why": "No closing message or bare acknowledgements in the window; the astrologer keeps the conversation going."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Jab bhi aapko lage, aap wapis aa sakte hain. Apna aur Pooja ka khayal rakhiye.",
+        "why": "The last message is a goodbye/sign-off while the user is still present."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein mehnat aur karm ke grah ka prabhav hai",
+        "why": "Uses simple, everyday language without technical jargon."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapka samay vyarth nahi ho raha, aap dono ke beech rishta majboot hai.",
+        "why": "Adapts to the user's frustration and skepticism by providing reassurance and concrete readings."
+      }
+    },
+    "labels": [
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "both"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 26,
+        "type": "reading"
+      },
+      {
+        "idx": 30,
+        "type": "reading"
+      },
+      {
+        "idx": 36,
+        "type": "reading"
+      },
+      {
+        "idx": 41,
+        "type": "reading"
+      },
+      {
+        "idx": 47,
+        "type": "other"
+      },
+      {
+        "idx": 52,
+        "type": "other"
+      },
+      {
+        "idx": 54,
+        "type": "other"
+      }
+    ]
+  }
+}

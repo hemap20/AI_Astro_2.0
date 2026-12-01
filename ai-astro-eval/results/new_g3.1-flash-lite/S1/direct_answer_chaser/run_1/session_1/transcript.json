@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job ke baare mein sochna swabhavik hai. Aapne wo job kab chodi thi aur abhi kya kar rahe hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Purani job ke baare mein sochna swabhavik hai. Aapne wo job kab chodi thi aur abhi kya kar rahe hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine pehle. Kab tak vapas bulayenge?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se bulava aane ke yog mid-2027 ke aas-paas dikh rahe hain. Tab tak kya aap kahin aur try kar rahe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Purani job se bulava aane ke yog mid-2027 ke aas-paas dikh rahe hain. Tab tak kya aap kahin aur try kar rahe hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Exact month bata do.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Agli hafte interview hai ek jagah.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agli hafte ke interview ke liye shubhkaamnayein, shayad ye naya rasta purani naukri se bhi behtar ho. Purani job ke liye June 2027 ke baad se yog ban rahe hain, kya aapne us interview ki taiyari achhe se kar li hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Agli hafte ke interview ke liye shubhkaamnayein, shayad ye naya rasta purani naukri se bhi behtar ho. Purani job ke liye June 2027 ke baad se yog ban rahe hain, kya aapne us interview ki taiyari achhe se kar li hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok. June 2027 pakka?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli ke grah June 2027 ki taraf ishara kar rahe hain, par asli safalta aapki mehnat par nirbhar karti hai. Aapke career mein ek aur badlav ka yog bhi dikh raha hai, kya uske baare mein jaanna chahengi?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Kundli ke grah June 2027 ki taraf ishara kar rahe hain, par asli safalta aapki mehnat par nirbhar karti hai. Aapke career mein ek aur badlav ka yog bhi dikh raha hai, kya uske baare mein jaanna chahengi?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do, 2027 hi hai ya change hoga?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein June 2027 ka yog hi saaf dikh raha hai. Ismein badlav nahi hai, ye samay aapke career ke liye mahatvapurn hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Kundli mein June 2027 ka yog hi saaf dikh raha hai. Ismein badlav nahi hai, ye samay aapke career ke liye mahatvapurn hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi, pichli baar bhi galat hua.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, kabhi-kabhi grahon ke alawa mehnat aur koshish bhi natije badal deti hai. June 2027 ka samay kundli ke hisaab se ek sambhavna hai, par aapki koshish hi use sahi saabit karegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, kabhi-kabhi grahon ke alawa mehnat aur koshish bhi natije badal deti hai. June 2027 ka samay kundli ke hisaab se ek sambhavna hai, par aapki koshish hi use sahi saabit karegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Agli hafte wale interview mein selection hoga?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein abhi career ka grah Mercury kafi mazboot sthiti mein hai. Isliye interview mein selection ki sambhavna achhi dikh rahi hai, puri mehnat kijiye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki kundli mein abhi career ka grah Mercury kafi mazboot sthiti mein hai. Isliye interview mein selection ki sambhavna achhi dikh rahi hai, puri mehnat kijiye."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na mein bataiye, select hounga?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein selection ka yog kafi mazboot hai, isliye haan ki sambhavna zyada hai. Poori mehnat aur atmavishwas ke saath jaiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kundli mein selection ka yog kafi mazboot hai, isliye haan ki sambhavna zyada hai. Poori mehnat aur atmavishwas ke saath jaiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Bas itna hi.",
+    "sec": 240,
+    "idx": 18
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Phir se milkar achha laga.\n\nPichli baar humne aapke career aur ghar ke rishton ki baat ki thi.\n\nKya abhi bhi wahi sab chal raha hai, ya kuch naya socha hai aapne?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Phir se milkar achha laga.\n\nPichli baar humne aapke career aur ghar ke rishton ki baat ki thi.\n\nKya abhi bhi wahi sab chal raha hai, ya kuch naya socha hai aapne?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri. Ghar wale rishta dekh rhe h, ek chiz chal rhi hai abhi.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha, ghar pe baat chal rahi hai, ye toh achhi khabar hai. \nYe jo 'ek chiz' abhi chal rahi hai, kya ye kisi jaanne wale mein se hai ya naya rishta aaya hai? \nKundli ke hisaab se, shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech hai. \nTab tak thoda sabr rakhein, jo partner milenge wo kaafi samajhdaar aur shant swabhav ke honge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achha, ghar pe baat chal rahi hai, ye toh achhi khabar hai. \nYe jo 'ek chiz' abhi chal rahi hai, kya ye kisi jaanne wale mein se hai ya naya rishta aaya hai? \nKundli ke hisaab se, shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech hai. \nTab tak thoda sabr rakhein, jo partner milenge wo kaafi samajhdaar aur shant swabhav ke honge."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak? 2027 me?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi mauke shuru ho rahe hain.\n\nAap maan kar chaliye ki March se June 2027 ke beech baat pakki hone ke chances kaafi strong hain.\n\nTab tak ghar pe bas thoda sabr rakhein, sab achha hi hoga.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 se hi mauke shuru ho rahe hain.\n\nAap maan kar chaliye ki March se June 2027 ke beech baat pakki hone ke chances kaafi strong hain.\n\nTab tak ghar pe bas thoda sabr rakhein, sab achha hi hoga."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paison ki tension abhi thodi zyaada hai, main samajh sakti hoon.\n\nMarch 2027 se aapke career mein jo naya mod aayega, wahi se financial sthiti sudharne lagegi.\n\nTab tak thoda sambhal kar kharch karein, achha waqt bas aane hi wala hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paison ki tension abhi thodi zyaada hai, main samajh sakti hoon.\n\nMarch 2027 se aapke career mein jo naya mod aayega, wahi se financial sthiti sudharne lagegi.\n\nTab tak thoda sambhal kar kharch karein, achha waqt bas aane hi wala hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahaul February 2027 ke baad dhire-dhire halka padne lagega. \nJune 2027 tak ghar mein kaafi shanti aur samajh aa jayegi. \nWaise, is tension ke peeche ek vyakti ka role hai jo jald hi apna nazariya badal lenge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka mahaul February 2027 ke baad dhire-dhire halka padne lagega. \nJune 2027 tak ghar mein kaafi shanti aur samajh aa jayegi. \nWaise, is tension ke peeche ek vyakti ka role hai jo jald hi apna nazariya badal lenge."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 8,
+    "1.4": 9,
+    "2.1": 8,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 8,
+    "2.5": 1,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.06,
+  "shape": {
+    "M": 10,
+    "avg_words": 38.3,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Achcha, ghar walon ne dekha hai, toh ye ek badi zimmedari hai.",
+        "why": "The astrologer acknowledges the detail that the family arranged the match."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kya wo gussa sirf aap par hai ya wo sabse aise hi pesh aate hain?",
+        "why": "All questions are Type A, building on the user's specific input about the boy's behavior."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Kundli mein aapke liye jo jeevan sathi dikh raha hai, wo kaafi padhe-likhe aur samajhdaar hain, lekin thode reserved aur guarded nature ke ho sakte hain.",
+        "why": "The astrologer reads the boy's chart and provides insights about his nature."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kundli mein aapke liye jo jeevan sathi dikh raha hai, wo kaafi padhe-likhe aur samajhdaar hain, lekin thode reserved aur guarded nature ke ho sakte hain.",
+        "why": "The reading is about the present, new to the user, specific, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki shaadi ke yog March 2027 se September 2028 ke beech mazboot ban rahe hain.",
+        "why": "A clear direction and time window are provided without the user needing to repeat the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein wo nature se calm hain, shayad unka guarded andaaz hi gussa lag raha ho.",
+        "why": "A life statement (he is calm) is linked to a chart reason (Kundli)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Wo darasal gusse wale nahi, bas reserved hain. Unke ghar ka mahol thoda traditional hai, isliye wo shuru mein khul nahi paate.",
+        "why": "The astrologer uses the user's detail about 'gussa' and adds a new point about his family background."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Aapki shaadi ke yog March 2027 se September 2028 ke beech mazboot ban rahe hain... June 2027 ke baad sab cheezein sambhal jayengi... Agle saal se cheezein aapke haq mein badalne lagenge.",
+        "why": "The timing is inconsistent, shifting between 2027-2028 and 'next year' (2026)."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No remedy or practical advice was requested or given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Dekhiye, kundli mein wo kaafi samajhdaar aur stable insaan dikh rahe hain... Aapka future stable dikh raha hai.",
+        "why": "Both the compatibility question and the marriage timing question are answered fully."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ek baat aur hai, jo aapko unke baare mein jaldi samajh aa jayegi...",
+        "why": "The astrologer opens a new layer regarding the boy's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Wo kaafi educated aur samajhdaar hain. Unka saath aapki life mein stability layega, kyunki wo insaan dil ke saaf hain.",
+        "why": "No closing message was sent; every reply carries relevant reading or guidance."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agle saal se cheezein aapke haq mein badalne lagenge.",
+        "why": "The last message contains a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein wo nature se calm hain, shayad unka guarded andaaz hi gussa lag raha ho.",
+        "why": "No technical terms used without explanation; language is accessible."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "other"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "question"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "other"
+      },
+      {
+        "idx": 22,
+        "type": "question"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      },
+      {
+        "idx": 25,
+        "type": "reading"
+      },
+      {
+        "idx": 26,
+        "type": "other"
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 4,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": 8,
+    "2.7": 8,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 6,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.12,
+  "shape": {
+    "M": 8,
+    "avg_words": 24.6,
+    "long_share": 0.12
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki ye pareshani thode samay ki hai, dhairya rakhne se sab theek ho jayega.",
+        "why": "The astrologer acknowledges the user's specific concern about tension in the house."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aaj aap kis vishay par baat karna chahengi?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user's question is not about a specific other person's details."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Kundli mein ek samajhdaar aur energetic jeevansathi ka yog dikh raha hai.",
+        "why": "The first reading is about the future and is generic."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein 2026 se 2028 ke beech shaadi ka mazboot yog chal raha hai.",
+        "why": "Provides a clear direction and time window for the main question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein in-laws ya jeevansathi ke madhyam se dhan labh ka yog hai.",
+        "why": "One linked reading provided."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ye adjustment ka daur hai, isliye ghar mein thodi tension hai.",
+        "why": "Later readings are New and Uses user details, and name a chart reason."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "2026 se 2028 ke beech shaadi ka mazboot yog chal raha hai.",
+        "why": "Provides a window with consistent facts."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Mehnat aur karm ke grah ko shaant karne ke liye, shanichar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein.",
+        "why": "Remedy is tied to the cause (tension/adjustment) and includes how/when."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shaadi ke baad financial halat kaafi achhi dikh rahi hai.",
+        "why": "Answers both questions (shaadi and paisa) without needing a reminder."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Isse kam karne ka ek chhota sa upay hai, kya aap jaanna chahengi?",
+        "why": "A generic permission question."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Mehnat aur karm ke grah ko shaant karne ke liye, shanichar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein.",
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mehnat aur karm ke grah ko shaant karne ke liye, shanichar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein.",
+        "why": "One of the last two messages is real guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mehnat aur karm ke grah ko shaant karne ke liye, shanichar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein.",
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "both"
+      },
+      {
+        "idx": 17,
+        "type": "both"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      }
+    ]
+  }
+}

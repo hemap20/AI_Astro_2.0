@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri career kab settle hogi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke kaam mein acchi sthirta March 2027 se September 2028 ke beech aane ka yog hai. Kya 2023 se 2025 ke beech mehnat zyada rahi aur paisa tang chala?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapke kaam mein acchi sthirta March 2027 se September 2028 ke beech aane ka yog hai. Kya 2023 se 2025 ke beech mehnat zyada rahi aur paisa tang chala?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan, bohot tang thi.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun sa month, exact date btao.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Grahon ki chaal se March 2027 ke baad raste khulenge, par exact din koi nahi baandh sakta. Aapki kundli mein aage chal kar ek khaas field ka yog dikh raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Grahon ki chaal se March 2027 ke baad raste khulenge, par exact din koi nahi baandh sakta. Aapki kundli mein aage chal kar ek khaas field ka yog dikh raha hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Matlab 2027 me kaunsa mahina specific?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein teaching, finance ya communication ke kaam mein June ke baad sabse tez badlav dikh raha hai. Abhi aage ke raste dheere khulenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Kundli mein teaching, finance ya communication ke kaam mein June ke baad sabse tez badlav dikh raha hai. Abhi aage ke raste dheere khulenge."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok, June 2027.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Aur ye saal kaisa rahega?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi career ko lekar soch aur chinta zyada rahegi, par February 2027 tak raste tayyar honge. Ek aasan upay se rukaawat kam ho sakti hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi career ko lekar soch aur chinta zyada rahegi, par February 2027 tak raste tayyar honge. Ek aasan upay se rukaawat kam ho sakti hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Samji nahi, ye saal 2025 kaisa jayega?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Sahi ya galat?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi 2026 ka samay chal raha hai, kaam ki raftaar thodi dheemi aur dhyan bhatakne jaisi rahegi. Par ye waqt aage ki neev tayyar kar raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Abhi 2026 ka samay chal raha hai, kaam ki raftaar thodi dheemi aur dhyan bhatakne jaisi rahegi. Par ye waqt aage ki neev tayyar kar raha hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Aur ye saal 2025 kaisa jayega, haan ya na?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Janm taareekh 1 se aapka moolank 1 banta hai, jo aage badhne ka jazba deta hai. Ye daur thoda mushkil zaroor hai, seedha haan nahi par sikhane wala saal hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Janm taareekh 1 se aapka moolank 1 banta hai, jo aage badhne ka jazba deta hai. Ye daur thoda mushkil zaroor hai, seedha haan nahi par sikhane wala saal hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "2025 mein career sahi rahega ya nahi, haan ya na mein batao.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Seedha bolun toh nahi, kaam mein rukaawat aur sukoon kam dikh raha hai. Nayi jagah ki tayyari rakhein, aage raaste khulenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Seedha bolun toh nahi, kaam mein rukaawat aur sukoon kam dikh raha hai. Nayi jagah ki tayyari rakhein, aage raaste khulenge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa tikna aur aana March 2027 se behtar hoga. Abhi kharche zyada hone ki wajah se haath mein rokda rukta nahi hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Paisa tikna aur aana March 2027 se behtar hoga. Abhi kharche zyada hone ki wajah se haath mein rokda rukta nahi hai."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kitni date tak?",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Grahon ki dasha March ke doosre hafte se asar dikhana shuru karegi. Kundli mein aage chal kar khud ke ghar aur karobaar ka bhi ek gehra yog hai, aage jaanna chahein toh chat badhayein.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Grahon ki dasha March ke doosre hafte se asar dikhana shuru karegi. Kundli mein aage chal kar khud ke ghar aur karobaar ka bhi ek gehra yog hai, aage jaanna chahein toh chat badhayein."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok, bas itna hi.",
+    "sec": 270,
+    "idx": 23
+  }
+]

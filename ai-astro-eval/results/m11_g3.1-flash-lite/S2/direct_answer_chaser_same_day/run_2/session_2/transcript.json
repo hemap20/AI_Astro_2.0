@@ -1,0 +1,176 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaise hain aap?\n\nAapka message dekh kar lag raha hai ki aap abhi bhi wahi purani chintaon se ghire hue hain.\n\nJob, ghar ki tension aur rishte ki baat... sab ek saath thoda bhari lagta hai, hai na?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaise hain aap?\n\nAapka message dekh kar lag raha hai ki aap abhi bhi wahi purani chintaon se ghire hue hain.\n\nJob, ghar ki tension aur rishte ki baat... sab ek saath thoda bhari lagta hai, hai na?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha, wahi chinta h.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri, date bataiye.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ki chinta hona swabhavik hai, par aap pareshan mat hoiye.\nMarch 2027 se September 2028 ke beech ka waqt aapke liye sabse best hai.\nEk baat aur... aapka hone wala partner thoda shant aur samajhdaar insaan hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ki chinta hona swabhavik hai, par aap pareshan mat hoiye.\nMarch 2027 se September 2028 ke beech ka waqt aapke liye sabse best hai.\nEk baat aur... aapka hone wala partner thoda shant aur samajhdaar insaan hoga."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Konse month mein exact?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Mere parents ne rishta dhunda hai, ek baat chal rahi hai. Uska kya?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar par baat chal rahi hai, yeh toh bahut acchi khabar hai.\nMarch 2027 ke aas-paas baat pakki hone ke chances sabse zyada hain.\nEk baat aur... is rishte mein ek chhota sa mod aane wala hai, jo aapki soch se alag hoga.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ghar par baat chal rahi hai, yeh toh bahut acchi khabar hai.\nMarch 2027 ke aas-paas baat pakki hone ke chances sabse zyada hain.\nEk baat aur... is rishte mein ek chhota sa mod aane wala hai, jo aapki soch se alag hoga."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunsa mahina?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Aur ye jo rishta abhi dekh rahe hain, kya wahi final hoga?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ya April 2027 mein baat pakki hone ke poore yog hain.\n\nHaan, jo rishta abhi ghar par dekh rahe hain, wahi final hone ke chances hain.\n\nBas beech mein ghar par thodi confusion aayegi, par wo bas kuch waqt ki baat hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March ya April 2027 mein baat pakki hone ke poore yog hain.\n\nHaan, jo rishta abhi ghar par dekh rahe hain, wahi final hone ke chances hain.\n\nBas beech mein ghar par thodi confusion aayegi, par wo bas kuch waqt ki baat hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kb tak aayega?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aur naukri ki tangi insaan ko bahut akela kar deti hai, main samajh sakti hoon.\nMarch 2027 se jab nayi job ki shuruat hogi, tabhi se paise ki dikkatein dhire-dhire kam hone lagenge.\nTab tak himmat mat hariye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paisa aur naukri ki tangi insaan ko bahut akela kar deti hai, main samajh sakti hoon.\nMarch 2027 se jab nayi job ki shuruat hogi, tabhi se paise ki dikkatein dhire-dhire kam hone lagenge.\nTab tak himmat mat hariye."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein exact date kya hai?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb khatam hogi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Exact date batana mushkil hai, par March 2027 ka pehla pakhwada (first half) aapke liye bahut shubh rahega.\n\nGhar ki tension ki baat karein, toh June 2027 tak mahaul kaafi shaant ho jayega.\n\nTab tak ke liye, ghar par thoda shant rehne ki koshish kariye, sab theek ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Exact date batana mushkil hai, par March 2027 ka pehla pakhwada (first half) aapke liye bahut shubh rahega.\n\nGhar ki tension ki baat karein, toh June 2027 tak mahaul kaafi shaant ho jayega.\n\nTab tak ke liye, ghar par thoda shant rehne ki koshish kariye, sab theek ho jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "First half me exactly kaunsi date?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 tak wait karu?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Kuch aur nhi kr sakte?",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajhti hoon, intezaar bahut mushkil hota hai.\n\nMarch 2027 ke dusre hafte ke baad se aapko badlav mehsoos hoga, koi ek din nahi, balki samay ka badlav hai.\n\nTab tak ke liye, har Guruwar (Thursday) ko chana dal mandir mein daan kariye, isse ghar ki tension aur kaam ki rukawatein kam hongi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajhti hoon, intezaar bahut mushkil hota hai.\n\nMarch 2027 ke dusre hafte ke baad se aapko badlav mehsoos hoga, koi ek din nahi, balki samay ka badlav hai.\n\nTab tak ke liye, har Guruwar (Thursday) ko chana dal mandir mein daan kariye, isse ghar ki tension aur kaam ki rukawatein kam hongi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h ye daan?",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 tak rukna hi padega?",
+    "sec": 210,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Daan Guruwar ko karte rahiye, kam se kam March 2027 tak. \nMain samajh sakti hoon, itna intezar bhari lagta hai. \nPar tab tak choti-choti khushiyan dhoondhein, ye waqt bhi nikal jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Daan Guruwar ko karte rahiye, kam se kam March 2027 tak. \nMain samajh sakti hoon, itna intezar bhari lagta hai. \nPar tab tak choti-choti khushiyan dhoondhein, ye waqt bhi nikal jayega."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 tak wait krna hi padega, koi shortcut nhi h?",
+    "sec": 240,
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Faltu hai ye sab, 5 minute aise hi nikal gaye.",
+    "sec": 240,
+    "idx": 24
+  }
+]

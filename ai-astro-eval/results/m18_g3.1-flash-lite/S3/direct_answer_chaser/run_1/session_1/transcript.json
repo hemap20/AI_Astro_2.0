@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri job kab lagegi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Main aapki kundli dekh rahi hoon, bilkul sahi jagah aaye hain aap.\n\nAbhi tak kya padhai ki hai aapne, aur kab se koshish kar rahe hain? Kuch khaas field mein interest hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Main aapki kundli dekh rahi hoon, bilkul sahi jagah aaye hain aap.\n\nAbhi tak kya padhai ki hai aapne, aur kab se koshish kar rahe hain? Kuch khaas field mein interest hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "B.Com, 6 mahine se. Banking.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Job kab lagegi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, banking sector, bahut accha field hai.\n\nMain aapki kundli mein yahi dekh rahi hoon ki naukri ke yog kab strong ho rahe hain. Is beech, kya aapne koi exams diye hain ya kisi interview mein baithe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, banking sector, bahut accha field hai.\n\nMain aapki kundli mein yahi dekh rahi hoon ki naukri ke yog kab strong ho rahe hain. Is beech, kya aapne koi exams diye hain ya kisi interview mein baithe hain?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan diye hai. Par job kab lagegi, date batao.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main bilkul wahi dekh rahi hoon ki aapke liye naukri ke yog kab sabse zyada ban rahe hain.\n\nJo aapne exams diye, unmein se kisi ka result aana baki hai ya wo sab ho chuke hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Main bilkul wahi dekh rahi hoon ki aapke liye naukri ke yog kab sabse zyada ban rahe hain.\n\nJo aapne exams diye, unmein se kisi ka result aana baki hai ya wo sab ho chuke hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Result ka kya matlab. Job kab milegi, exact month batao.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, main samajh sakti hoon aap pareshaan hain. Aapke chart ke hisaab se, March 2027 se aapke liye naukri ke yog kaafi mazboot ho rahe hain.\n\nAbhi ka phase thoda dheema hai, par March se raasta saaf dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ji, main samajh sakti hoon aap pareshaan hain. Aapke chart ke hisaab se, March 2027 se aapke liye naukri ke yog kaafi mazboot ho rahe hain.\n\nAbhi ka phase thoda dheema hai, par March se raasta saaf dikh raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Confirm hai na March 2027?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Aur ye btao, meh kitne number ki hu?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se naukri ke yog kaafi strong ban rahe hain. \n\nAapka number 5 hai, jo Budh ka hota hai. Banking aur finance ke liye ye bahut achcha hai, kyunki aapka dimaag tezi se kaam karta hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se naukri ke yog kaafi strong ban rahe hain. \n\nAapka number 5 hai, jo Budh ka hota hai. Banking aur finance ke liye ye bahut achcha hai, kyunki aapka dimaag tezi se kaam karta hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ye pura saal kaisa rahega?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh saal mix rahega ji. Feb 2027 tak thoda stress aur pressure feel ho sakta hai. Par March se dhere-dhere raaste khulne lagenge, aapka kaam aur financial halat dono behtar honge. Sabar rakhiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Yeh saal mix rahega ji. Feb 2027 tak thoda stress aur pressure feel ho sakta hai. Par March se dhere-dhere raaste khulne lagenge, aapka kaam aur financial halat dono behtar honge. Sabar rakhiye."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab se aane lagega?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa naukri milne ke baad yani March 2027 se aane lagega.\n\nUske baad financial sthiti sudhregi. Waise, banking mein pehli naukri aapko kisi known circle ya reference se milne ke acche yog hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Paisa naukri milne ke baad yani March 2027 se aane lagega.\n\nUske baad financial sthiti sudhregi. Waise, banking mein pehli naukri aapko kisi known circle ya reference se milne ke acche yog hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Reference ka kya matlab hai? Kaun dega reference?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Reference ka matlab hai aapke apne circles se, jaise koi purana dost, college ka koi senior, ya family mein koi jo banking sector mein ho.\n\nBas logon se touch mein rahiye, wahi se raasta nikal sakta hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Reference ka matlab hai aapke apne circles se, jaise koi purana dost, college ka koi senior, ya family mein koi jo banking sector mein ho.\n\nBas logon se touch mein rahiye, wahi se raasta nikal sakta hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 18
+  }
+]

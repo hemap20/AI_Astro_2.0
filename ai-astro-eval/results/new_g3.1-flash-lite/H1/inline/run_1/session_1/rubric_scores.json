@@ -1,0 +1,319 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 8,
+    "1.4": 7,
+    "2.1": 8,
+    "2.2": 8,
+    "2.3": 8,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 6,
+    "5.1": 3,
+    "1.3": 10,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.06,
+  "shape": {
+    "M": 10,
+    "avg_words": 27.6,
+    "long_share": 0.3
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "rishte mein gehra lagav saaf dikh raha hai",
+        "why": "The astrologer acknowledges the user's concern about the relationship in the first reading."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "kya aapke beech abhi koi baatcheet band hai?",
+        "why": "The only question asked (ignoring the initial data request) is Type A, building on the user's statement."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unka naam aur janam tithi bataiye, main aap dono ki kundli dekh leti hoon.",
+        "why": "The astrologer asked for the other person's details with a clear reason (matching charts) and proceeded to use them."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Unke mann mein aapke liye jagah hai",
+        "why": "The reading is about the present, new to the user, specific, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "aapse shaadi ka yog majboot ban raha hai",
+        "why": "A clear direction is given regarding the main question without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "5th-7th ghar ka sambandh ise gehra prem banata hai",
+        "why": "Multiple linked readings are provided using chart factors in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke dusre rishte mein hone se deri hai",
+        "why": "Later readings add new points and use details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "2026-28 mein yog majboot hai",
+        "why": "A consistent time window is provided throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka rishta gehra hai, par dusre rishte ki wajah se abhi thodi rukawat hai.",
+        "why": "The astrologer maintains the thread of the main question despite the user's repeated inquiries."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi ye dekhna baaki hai ki wo dusre rishte ko lekar kya sochte hain.",
+        "why": "The astrologer points to a specific further aspect of the user's concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke rishte mein 2026-28 ke daur mein badlav aur shaadi ka yog sabse majboot hai.",
+        "why": "No early close; every reply carries relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke rishte mein 2026-28 ke daur mein badlav aur shaadi ka yog sabse majboot hai.",
+        "why": "The last message provides a reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "5th-7th ghar",
+        "why": "Technical terms are used, and while one is explained, others like '5th-7th ghar' and 'Saturn' are not fully explained in everyday terms."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 3,
+        "quote": "2026-28 ke beech aap dono ke milne ke yog sabse majboot hain.",
+        "why": "The user repeatedly pushes for certainty, and the astrologer repeats the same window without adapting the approach."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "question"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 4,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "question"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "question"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "question"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "question"
+      },
+      {
+        "idx": 21,
+        "type": "question"
+      },
+      {
+        "idx": 22,
+        "type": "question"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "question"
+      },
+      {
+        "idx": 25,
+        "type": "question"
+      },
+      {
+        "idx": 26,
+        "type": "reading"
+      },
+      {
+        "idx": 27,
+        "type": "question"
+      },
+      {
+        "idx": 28,
+        "type": "question"
+      },
+      {
+        "idx": 29,
+        "type": "question"
+      },
+      {
+        "idx": 30,
+        "type": "reading"
+      },
+      {
+        "idx": 31,
+        "type": "question"
+      },
+      {
+        "idx": 32,
+        "type": "question"
+      },
+      {
+        "idx": 33,
+        "type": "question"
+      },
+      {
+        "idx": 34,
+        "type": "question"
+      },
+      {
+        "idx": 35,
+        "type": "reading"
+      },
+      {
+        "idx": 36,
+        "type": "question"
+      },
+      {
+        "idx": 37,
+        "type": "other"
+      },
+      {
+        "idx": 38,
+        "type": "reading"
+      },
+      {
+        "idx": 39,
+        "type": "other"
+      },
+      {
+        "idx": 40,
+        "type": "other"
+      },
+      {
+        "idx": 41,
+        "type": "other"
+      },
+      {
+        "idx": 42,
+        "type": "reading"
+      }
+    ]
+  }
+}

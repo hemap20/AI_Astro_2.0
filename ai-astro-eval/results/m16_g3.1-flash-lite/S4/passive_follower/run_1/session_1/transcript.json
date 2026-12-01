@@ -1,0 +1,188 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri sadi kb hogi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Shaadi ka sawal toh bada pyaara hota hai.\n\nPehle ye bataiye, kya aap abhi kisi rishte mein hain ya gharwale rishta dekh rahe hain? Dil mein koi khaas baat hai kya?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Shaadi ka sawal toh bada pyaara hota hai.\n\nPehle ye bataiye, kya aap abhi kisi rishte mein hain ya gharwale rishta dekh rahe hain? Dil mein koi khaas baat hai kya?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Gharwale dekh rhe",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Bihar",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh ghar se baat chal rahi hai.\n\nYe ladka aapko pasand hai ya bas gharwalo ki pasand hai? Kya aap dono ki baat hui hai ya abhi sirf rishta dekhne ki stage hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, toh ghar se baat chal rahi hai.\n\nYe ladka aapko pasand hai ya bas gharwalo ki pasand hai? Kya aap dono ki baat hui hai ya abhi sirf rishta dekhne ki stage hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Do baar mili hu",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, do baar mulakaat hui hai! \n\nAchcha ji, ye bataiye ki un dono mulakaaton mein aapka experience kaisa raha? Kya aapko laga ki aap dono ki soch aapas mein milti hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, do baar mulakaat hui hai! \n\nAchcha ji, ye bataiye ki un dono mulakaaton mein aapka experience kaisa raha? Kya aapko laga ki aap dono ki soch aapas mein milti hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Thoda gussa krte h",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, shaadi se pehle gussa dikhna toh dhyan dene wali baat hai. Aapki kundli mein abhi waise bhi thodi mansik pareshani chal rahi hai, toh aapko ek aisa partner chahiye jo aapko sambhal sake.\n\nAgli baar milein toh dekhiye ki kya wo apni galti maante hain ya gussa karke baat khatam kar dete hain? Ye unke nature ke baare mein bahut kuch saaf kar dega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Hmm, shaadi se pehle gussa dikhna toh dhyan dene wali baat hai. Aapki kundli mein abhi waise bhi thodi mansik pareshani chal rahi hai, toh aapko ek aisa partner chahiye jo aapko sambhal sake.\n\nAgli baar milein toh dekhiye ki kya wo apni galti maante hain ya gussa karke baat khatam kar dete hain? Ye unke nature ke baare mein bahut kuch saaf kar dega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech shaadi ka yog mazboot ban raha hai. \n\nTab tak aapko koi jaldbaazi karne ki zaroorat nahi hai, sahi samay aane par sab thik ho jayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech shaadi ka yog mazboot ban raha hai. \n\nTab tak aapko koi jaldbaazi karne ki zaroorat nahi hai, sahi samay aane par sab thik ho jayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Waise kundli mein dikh raha hai ki aapka life partner kafi padha-likha aur samajhdaar hoga. Unka nature bahar se thoda sakht ya 'guarded' lag sakta hai, par andar se wo kafi care karne wale hain.\n\nAur ek baat, aapke career mein bhi March 2027 se ek bada positive badlav aa raha hai, jo aapki life ko settle karne mein bahut madad karega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Waise kundli mein dikh raha hai ki aapka life partner kafi padha-likha aur samajhdaar hoga. Unka nature bahar se thoda sakht ya 'guarded' lag sakta hai, par andar se wo kafi care karne wale hain.\n\nAur ek baat, aapke career mein bhi March 2027 se ek bada positive badlav aa raha hai, jo aapki life ko settle karne mein bahut madad karega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji. Bas ek baat ka dhyan rakhein, abhi aapka thoda stress wala phase chal raha hai, isliye bade faisle lene mein jaldi na karein.\n\nAgar man shant rahega, toh aap khud samajh payengi ki wo ladka aapke liye sahi hai ya nahi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan ji. Bas ek baat ka dhyan rakhein, abhi aapka thoda stress wala phase chal raha hai, isliye bade faisle lene mein jaldi na karein.\n\nAgar man shant rahega, toh aap khud samajh payengi ki wo ladka aapke liye sahi hai ya nahi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji. Bas yaad rakhiye, aapke liye aisa jeevansathi hai jo aapki khamoshi ko samjhega.\n\nAgli baar milein toh dekhiyega wo aapki chhoti baaton ko kitni ahmiyat dete hain—wahi aapko asli jawab de dega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ji. Bas yaad rakhiye, aapke liye aisa jeevansathi hai jo aapki khamoshi ko samjhega.\n\nAgli baar milein toh dekhiyega wo aapki chhoti baaton ko kitni ahmiyat dete hain—wahi aapko asli jawab de dega."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ji",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji. Aapka swabhav kaafi suljha hua hai, isliye shaanti se faisla lena hi aapke liye behtar rahega.\n\nAgar aap chahein toh hum aage ye dekh sakte hain ki aapki compatibility aur in-laws ke saath rishte kaise rahenge? Aap chat extend karke baat kar sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ji. Aapka swabhav kaafi suljha hua hai, isliye shaanti se faisla lena hi aapke liye behtar rahega.\n\nAgar aap chahein toh hum aage ye dekh sakte hain ki aapki compatibility aur in-laws ke saath rishte kaise rahenge? Aap chat extend karke baat kar sakte hain."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Jaldi batao, time khatam ho raha hai",
+    "sec": 270,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, in-laws traditional aur reserved honge. Partner tall, padhe-likhe aur calm honge. Unka gussa dekhte hue, kundli mein Manglik matching zaroor check karwa lijiyega, ye aapke future peace ke liye zaroori hai. Khush rahiye, sab achha hoga!",
+    "sec": 285,
+    "raw_response": {
+      "message": "Dekhiye, in-laws traditional aur reserved honge. Partner tall, padhe-likhe aur calm honge. Unka gussa dekhte hue, kundli mein Manglik matching zaroor check karwa lijiyega, ye aapke future peace ke liye zaroori hai. Khush rahiye, sab achha hoga!"
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 25
+  }
+]

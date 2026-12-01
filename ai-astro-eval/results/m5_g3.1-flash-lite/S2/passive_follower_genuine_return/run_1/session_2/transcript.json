@@ -1,0 +1,164 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon. Dekh rahi hoon ki aap thoda pareshan hain, kya hua? Shaadi ke rishte ya ghar ki tension—kya baat sabse zyada aapko pareshan kar rahi hai aaj?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon. Dekh rahi hoon ki aap thoda pareshan hain, kya hua? Shaadi ke rishte ya ghar ki tension—kya baat sabse zyada aapko pareshan kar rahi hai aaj?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe rishta",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ek baat ho rhi",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, jab ghar pe shaadi ki baat chalti hai toh mind mein bahut kuch chalta hai. Ye jo baat ho rahi hai, kya ye aapke janne wale mein se hai ya bilkul naya rishta hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Samajh sakti hoon, jab ghar pe shaadi ki baat chalti hai toh mind mein bahut kuch chalta hai. Ye jo baat ho rahi hai, kya ye aapke janne wale mein se hai ya bilkul naya rishta hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Naya hai",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Parents ko pasand",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Parents ko pasand hai toh pressure hona toh common hai. Chart mein jo rishta dikh raha hai, wo kaafi calm aur educated partner ka hai, jo shuruat mein thode reserved reh sakte hain. Aapko unse baat karke kya laga, kya wo waise hi hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Parents ko pasand hai toh pressure hona toh common hai. Chart mein jo rishta dikh raha hai, wo kaafi calm aur educated partner ka hai, jo shuruat mein thode reserved reh sakte hain. Aapko unse baat karke kya laga, kya wo waise hi hain?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Haan",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Thode silent hai",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Silent log aksar samajhdaar hote hain, unhe samajhne mein thoda waqt lagta hai. Paiso ki baat karein toh abhi thoda tight samay hai, par March 2027 ke baad dheere-dheere sab settle hone lagega aur debt ka burden kam hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Silent log aksar samajhdaar hote hain, unhe samajhne mein thoda waqt lagta hai. Paiso ki baat karein toh abhi thoda tight samay hai, par March 2027 ke baad dheere-dheere sab settle hone lagega aur debt ka burden kam hoga."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Bohot door hai",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe tension h",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, jab halat mushkil ho toh ek-ek din kaatna bhari padta hai. Ghar ki shanti ke liye aap ek chhota sa kaam karein—is Mangalwar se Hanuman Chalisa padhna shuru kariye, isse mahaul mein thodi shanti aane lagegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, jab halat mushkil ho toh ek-ek din kaatna bhari padta hai. Ghar ki shanti ke liye aap ek chhota sa kaam karein—is Mangalwar se Hanuman Chalisa padhna shuru kariye, isse mahaul mein thodi shanti aane lagegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha, ye jo wo silent hain, ye sirf unka swabhav nahi hai. Unka chart batata hai ki wo andar se kaafi warm hain, bas unhe trust banne mein waqt lagta hai. Thoda sabr rakhein, wo jald hi aapke liye open up honge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Achha, ye jo wo silent hain, ye sirf unka swabhav nahi hai. Unka chart batata hai ki wo andar se kaafi warm hain, bas unhe trust banne mein waqt lagta hai. Thoda sabr rakhein, wo jald hi aapke liye open up honge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ek aur choti si baat, jo aapke rishte ke future ke liye important hai—chart mein dikh raha hai ki unke ghar ka mahaul kaafi traditional aur reserved hoga. Kya aapne baaton se aisa kuch feel kiya hai?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ek aur choti si baat, jo aapke rishte ke future ke liye important hai—chart mein dikh raha hai ki unke ghar ka mahaul kaafi traditional aur reserved hoga. Kya aapne baaton se aisa kuch feel kiya hai?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Haan, thoda traditional hai",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapne bilkul sahi kaha. Unka traditional hona mere chart mein bhi saaf dikh raha tha. Isliye ghar par thoda pressure feel ho raha hoga, kyunki wo log cheezon ko zyada discipline se dekhte hain. Bas thoda sabr rakhein, March 2027 tak aapke career aur financial halat mein bhi achha badlav aayega, tab tak ke liye bas khud ko calm rakhein.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapne bilkul sahi kaha. Unka traditional hona mere chart mein bhi saaf dikh raha tha. Isliye ghar par thoda pressure feel ho raha hoga, kyunki wo log cheezon ko zyada discipline se dekhte hain. Bas thoda sabr rakhein, March 2027 tak aapke career aur financial halat mein bhi achha badlav aayega, tab tak ke liye bas khud ko calm rakhein."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 22
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon. Nandyal se baat karke bahut khushi hui. Bataiye, aaj aapke mann mein kya hai? Main aapki kis tarah se madad kar sakti hoon?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon. Nandyal se baat karke bahut khushi hui. Bataiye, aaj aapke mann mein kya hai? Main aapki kis tarah se madad kar sakti hoon?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, mujhe yaad hai. Aapke chart ke hisaab se, March 2027 se aapke career aur financial situation mein kaafi badlaav aane ke yog hain. Tabhi se shaadi ke liye bhi acche rishte aane shuru ho sakte hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, mujhe yaad hai. Aapke chart ke hisaab se, March 2027 se aapke career aur financial situation mein kaafi badlaav aane ke yog hain. Tabhi se shaadi ke liye bhi acche rishte aane shuru ho sakte hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa rishta dekh rhe",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ek baat chal rhi",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh toh bahut achi baat hai. Guru ki dasha ke karan abhi settling down ki baatein hona natural hai. Shukra ki thodi kamzori ke kaaran shayad cheezein thodi dhire ya unclear lagein, par aap calm rahiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Yeh toh bahut achi baat hai. Guru ki dasha ke karan abhi settling down ki baatein hona natural hai. Shukra ki thodi kamzori ke kaaran shayad cheezein thodi dhire ya unclear lagein, par aap calm rahiye."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi paise ki thodi tangi mehsoos ho sakti hai, main samajh sakti hoon. Lekin chinta mat kariye, March 2027 se aapki financial sthiti dheere-dheere sudharni shuru ho jayegi. Tab tak bas thoda dhairya rakhein.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi paise ki thodi tangi mehsoos ho sakti hai, main samajh sakti hoon. Lekin chinta mat kariye, March 2027 se aapki financial sthiti dheere-dheere sudharni shuru ho jayegi. Tab tak bas thoda dhairya rakhein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe bohot tension hai",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, ghar ka mahaul heavy hona bahut pareshan karta hai. Mangal aur Shani ke prabhav se ghar mein thodi tension bani hui hai, lekin achi khabar ye hai ki June 2027 tak ye sthiti kaafi shaant ho jayegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, ghar ka mahaul heavy hona bahut pareshan karta hai. Mangal aur Shani ke prabhav se ghar mein thodi tension bani hui hai, lekin achi khabar ye hai ki June 2027 tak ye sthiti kaafi shaant ho jayegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is beech aap ek chota sa upaay karein? Shukra ki shanti ke liye har Shukravaar 'Om Shum Shukraya Namah' ka 108 baar jaap karein. Isse ghar mein aur rishto mein thoda sukoon aane lagega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Is beech aap ek chota sa upaay karein? Shukra ki shanti ke liye har Shukravaar 'Om Shum Shukraya Namah' ka 108 baar jaap karein. Isse ghar mein aur rishto mein thoda sukoon aane lagega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok kab",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is Shukravaar, 20 November se shuru kijiye. Har Shukravaar ko 108 baar jaap karein. Saath mein thodi safed mithai ka daan karein, sab dheere-dheere theek hone lagega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Is Shukravaar, 20 November se shuru kijiye. Har Shukravaar ko 108 baar jaap karein. Saath mein thodi safed mithai ka daan karein, sab dheere-dheere theek hone lagega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bahut accha laga aapne baat maani. Waise, kya aap jaanna chahengi ki kaunsa career field aapke liye best rahega? 2027 se pehle thodi rukawat hai, par sahi disha mein mehnat se sab badal sakta hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Bahut accha laga aapne baat maani. Waise, kya aap jaanna chahengi ki kaunsa career field aapke liye best rahega? 2027 se pehle thodi rukawat hai, par sahi disha mein mehnat se sab badal sakta hai."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke liye teaching, finance, ya communication fields bahut shubh hain. Guru aur Budh ka prabhav hai, toh in fields mein 2027 ke baad aapko achi growth aur stability milne ke poore yog hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapke liye teaching, finance, ya communication fields bahut shubh hain. Guru aur Budh ka prabhav hai, toh in fields mein 2027 ke baad aapko achi growth aur stability milne ke poore yog hain."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 270,
+    "idx": 23
+  }
+]

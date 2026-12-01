@@ -1,0 +1,179 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 4,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 9,
+    "2.5": 9,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.0,
+  "shape": {
+    "M": 7,
+    "avg_words": 34.1,
+    "long_share": 0.71
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Haan ji, yaad hai mujhe. Aap ghar ki tension aur shaadi ke yog ko lekar chintit the.",
+        "why": "The astrologer acknowledges the specific concerns (home tension and marriage) from the previous session."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Jo rishta abhi ghar par chal raha hai, uske baare mein kya lagta hai aapko? Aapki usse baat hui ya abhi sirf gharwale hi dekh rahe hain?",
+        "why": "The question builds directly on the user's statement about the ongoing rishta. No Type C questions."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No specific other person's name or birth details were requested."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "March 2027 se aapke liye rishte aur financial halat, dono mein kafi sudhar dikh raha hai.",
+        "why": "The first reading is entirely about the future, not the present or past."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Zyada chances hain ki usi samay baat aage badhe. March ke aas-paas yog bahut strong ban rahe hain.",
+        "why": "Provides a clear direction and time window without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Grah badalte hi gharwale bhi aapse baat karne ke liye kahenge.",
+        "why": "Mentions 'grah' but does not link it to a specific chart factor or provide a meaningful explanation of the reading."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March-April 2027 se hi financial flow aur career mein sudhar dikh raha hai.",
+        "why": "Later readings add new points (money, home tension) and use details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "April ka mahina zyada strong dikh raha hai.",
+        "why": "Provides a clear window (April) based on the chart, with no promises."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March-April 2027 se hi financial flow aur career mein sudhar dikh raha hai.",
+        "why": "The astrologer addresses marriage, money, and home tension sequentially and fully."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "",
+        "why": "No further layer or specific pointer is opened after the main questions are answered."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "",
+        "why": "No closing message, and every reply carries a reading or relevant question."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "February 2027 se mahaul dhire-dhire shant hone lagega aur June tak aapko puri tarah se rahat mil jayegi.",
+        "why": "The last message is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Grah-nakshatra aise hain ki rishte mein baat pakki hone ke yog sabse zyada banenge.",
+        "why": "Uses simple, everyday language with no formal or bookish tone."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "reading"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

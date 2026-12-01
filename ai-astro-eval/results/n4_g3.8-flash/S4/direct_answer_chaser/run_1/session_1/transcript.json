@@ -1,0 +1,206 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kab hogi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai wo.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Is rishte mein thoda teekhaapan aur khichav dikh raha hai, toh baat sambhalkar aage badhayein.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Is rishte mein thoda teekhaapan aur khichav dikh raha hai, toh baat sambhalkar aage badhayein."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan, wo short-tempered lag raha hai mujhe.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "To ye rishta krna shi h ya nhi?",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Iska answer yes ya no me do.",
+    "sec": 30,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Filhal No ki taraf jhukav zyada hai. Gusse ki wajah se aage talmel baithna mushkil hoga, isliye abhi jaldbaazi mein haan mat boliye.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Filhal No ki taraf jhukav zyada hai. Gusse ki wajah se aage talmel baithna mushkil hoga, isliye abhi jaldbaazi mein haan mat boliye."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 60,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao 2027 me.",
+    "sec": 60,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 ke aas-paas rishta pakka hone ke sabse majboot aasaar hain. Kundli mein aane wale saathi ke baare mein ek aur baat dikh rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 ke aas-paas rishta pakka hone ke sabse majboot aasaar hain. Kundli mein aane wale saathi ke baare mein ek aur baat dikh rahi hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do.",
+    "sec": 90,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "March hi final month hai?",
+    "sec": 90,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "March se shuruwat hone ke sabse zyada aasaar hain, par ye rishta aage parivaar ki madad se hi tay hoga. Aapka aane wala saathi shaant aur padha-likha hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March se shuruwat hone ke sabse zyada aasaar hain, par ye rishta aage parivaar ki madad se hi tay hoga. Aapka aane wala saathi shaant aur padha-likha hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Agla ladka jo aayega wo bhi gusse wala hoga kya?",
+    "sec": 120,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nahi, wo gusse wala nahi balki shaant, samajhdaar aur thoda lambe kad ka hoga. Kya 2025 ke aakhiri mahino mein ghar par achanak rishte ki baat chhid gayi thi?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Nahi, wo gusse wala nahi balki shaant, samajhdaar aur thoda lambe kad ka hoga. Kya 2025 ke aakhiri mahino mein ghar par achanak rishte ki baat chhid gayi thi?"
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Haan, chidi thi.",
+    "sec": 150,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Wo shaant ladka kab tak milega?",
+    "sec": 150,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Wo rishta aapko saal 2027 ke shuruati mahino mein hi aage badhta dikhega. Ghar ke bade ya kisi jaan-pehchan ke zariye hi ye baat tay hogi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Wo rishta aapko saal 2027 ke shuruati mahino mein hi aage badhta dikhega. Ghar ke bade ya kisi jaan-pehchan ke zariye hi ye baat tay hogi."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak?",
+    "sec": 180,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Jan ya Feb?",
+    "sec": 180,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jan-Feb nahi, March 2027 se hi baat pakki hone ka yog khul raha hai. Tab tak khud ko taiyar rakhein aur ghar walo se khulkar baat karein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Jan-Feb nahi, March 2027 se hi baat pakki hone ka yog khul raha hai. Tab tak khud ko taiyar rakhein aur ghar walo se khulkar baat karein."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 fix hai na?",
+    "sec": 210,
+    "idx": 26
+  },
+  {
+    "role": "USER",
+    "text": "Koi aur date to nahi?",
+    "sec": 210,
+    "idx": 27
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein March se aage September tak ka samay khula hai, is dauran rishta pakka ho jayega. Shukrawar ko safed meethi cheez daan karna shuru kijiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kundli mein March se aage September tak ka samay khula hai, is dauran rishta pakka ho jayega. Shukrawar ko safed meethi cheez daan karna shuru kijiye."
+    },
+    "idx": 28
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 29
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kahiye, aaj kismat aur mann mein kaun si baat chal rahi hai? Kis baare mein janna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kahiye, aaj kismat aur mann mein kaun si baat chal rahi hai? Kis baare mein janna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi aur career ko lekar chart mein ek naya mod dikh raha hai. March 2027 ke baad kaam mein bada badlav aane ke ache aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi aur career ko lekar chart mein ek naya mod dikh raha hai. March 2027 ke baad kaam mein bada badlav aane ke ache aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Achaa shaadi kab hogi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ya jaan-pehchan ke zariye aane ke zyada aasaar hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ya jaan-pehchan ke zariye aane ke zyada aasaar hain."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha rishta dekh rhe parents",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar wale sahi disha mein dekh rahe hain. Partner samajhdar, thode shaant aur padhe-likhe honge, par baat pakki hone mein thoda waqt lag sakta hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ghar wale sahi disha mein dekh rahe hain. Partner samajhdar, thode shaant aur padhe-likhe honge, par baat pakki hone mein thoda waqt lag sakta hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi paisa rukta nahi, par June 2027 ke baad halat sudharne lagenge. March 2027 ke baad purana karz ya kharcha bhi dheere-dheere kam hone lagega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Abhi paisa rukta nahi, par June 2027 ke baad halat sudharne lagenge. March 2027 ke baad purana karz ya kharcha bhi dheere-dheere kam hone lagega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad kam hone lagega. Shanti ke liye har Shukrawar safed mithai baantna shuru kijiye, parivaar mein thandak aayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad kam hone lagega. Shanti ke liye har Shukrawar safed mithai baantna shuru kijiye, parivaar mein thandak aayegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Aur kuch bataye",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "October 2028 se February 2030 ke beech aapke khud ke makaan ka yog ban raha hai. Kya 2023 se 2025 ke beech paise aur kaam ko lekar kaafi kheenchatani rahi thi?",
+    "sec": 195,
+    "raw_response": {
+      "message": "October 2028 se February 2030 ke beech aapke khud ke makaan ka yog ban raha hai. Kya 2023 se 2025 ke beech paise aur kaam ko lekar kaafi kheenchatani rahi thi?"
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Haan, bahot tension tha.",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Uss daur ne aapko mazboot banaya hai. Abhi thoda tehraav hai, par March 2027 se aapke kaam aur aamdani dono mein acchi raftar pakad aayegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Uss daur ne aapko mazboot banaya hai. Abhi thoda tehraav hai, par March 2027 se aapke kaam aur aamdani dono mein acchi raftar pakad aayegi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Sab thik hoga na",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, sab dheere-dheere theek hoga. Shaadi ke baad aapke bache aur aage ki grahasthi ka yog bhi chart mein hai, chat aage badhayein toh batati hoon.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan, sab dheere-dheere theek hoga. Shaadi ke baad aapke bache aur aage ki grahasthi ka yog bhi chart mein hai, chat aage badhayein toh batati hoon."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

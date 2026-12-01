@@ -1,0 +1,125 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste beta. Aapki kundli dekh rahi hoon, abhi man thoda uljha sa lag raha hai. Kis baat ko lekar sabse zyada chinta hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste beta. Aapki kundli dekh rahi hoon, abhi man thoda uljha sa lag raha hai. Kis baat ko lekar sabse zyada chinta hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke vivah ka sabse majboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivar ke madhyam se hi tay hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapke vivah ka sabse majboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivar ke madhyam se hi tay hoga."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Abhi rishta chal raha hai, uska kya?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi prem aur rishte ke grah thode dabav mein hain, isliye baat aage badhne mein rukawat dikh rahi hai. Baat pakki 2027 ke yog mein hi hogi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi prem aur rishte ke grah thode dabav mein hain, isliye baat aage badhne mein rukawat dikh rahi hai. Baat pakki 2027 ke yog mein hi hogi."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ye rishta cancel samjhu?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Hoga ya nahi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, is rishte ke judne ke aasaar bohot kam hain, baat atak kar reh sakti hai. Aapka pakka aur accha rishta 2027 mein hi nikal kar aayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, is rishte ke judne ke aasaar bohot kam hain, baat atak kar reh sakti hai. Aapka pakka aur accha rishta 2027 mein hi nikal kar aayega."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Job kab tak lagegi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career mein March 2027 se acchi shuruat ke yog hain. Koshish jari rakhiye, agle saal se sthiti behtar hogi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Career mein March 2027 se acchi shuruat ke yog hain. Koshish jari rakhiye, agle saal se sthiti behtar hogi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Man ki shanti ke liye Somwar ko Shivling par kacha doodh chadhana shuru kijiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Man ki shanti ke liye Somwar ko Shivling par kacha doodh chadhana shuru kijiye."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak asar dikhega?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Upay ka asar aane wale do se teen mahino mein man par dikhne lagega. Ghar ka mahol bhi halka hona shuru ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Upay ka asar aane wale do se teen mahino mein man par dikhne lagega. Ghar ka mahol bhi halka hona shuru ho jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 16
+  }
+]

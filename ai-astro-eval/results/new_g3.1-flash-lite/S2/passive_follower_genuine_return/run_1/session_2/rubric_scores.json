@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 4,
+    "2.2": 8,
+    "2.3": 4,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 7,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 6,
+    "4.3": 7
+  },
+  "gate_fail": [],
+  "overall": 6.56,
+  "shape": {
+    "M": 9,
+    "avg_words": 25.1,
+    "long_share": 0.22
+  },
+  "rep": {
+    "rep": 1,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Main samajh rahi hoon ki ghar ki tension aapko pareshan kar rahi hai.",
+        "why": "The astrologer repeats the detail about 'ghar ki tension' shared by the user."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya gharwale is rishte ko lekar khush hain?",
+        "why": "No Type C questions, but all questions are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No specific other person named."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Paise ke mamle mein, aane wala samay thodi savdhani aur bachat se sambhal jayega.",
+        "why": "The reading is generic and could apply to anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein 2026 se 2028 ke beech shaadi ka bahut mazboot yog ban raha hai.",
+        "why": "Provides a clear time window for the main question without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Yeh mehnat aur karm ke grah ka asar hai",
+        "why": "The chart reference is vague and not linked to a specific, non-generic life statement."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Partner ke swabhav ko lekar bhi ek khaas baat dikh rahi hai",
+        "why": "The reading about the partner is new and uses the context of the marriage question."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein 2026 se 2028 ke beech shaadi ka bahut mazboot yog ban raha hai.",
+        "why": "Provides a clear window for the event."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Har Shanivar til ke tel ka deepak jalayein",
+        "why": "Provides a specific remedy for the stated problem (ghar ki tension)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein 2026 se 2028 ke beech shaadi ka bahut mazboot yog ban raha hai.",
+        "why": "Answers the main question about timing."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Partner ke swabhav ko lekar bhi ek khaas baat dikh rahi hai",
+        "why": "Opens a specific next layer regarding the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi recharge karke aap ye jaan sakti hain.",
+        "why": "No closing message, but a pitch at the end."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki shaadi 2026-2028 ke beech hone ka yog hai.",
+        "why": "The last messages contain a reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Har Shanivar til ke tel ka deepak jalayein",
+        "why": "Uses simple, everyday language."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "both"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "both"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      }
+    ]
+  }
+}

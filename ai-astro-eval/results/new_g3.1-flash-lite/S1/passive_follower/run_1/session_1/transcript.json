@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main Jyothi hoon. Purani job ke baare mein, kya aap bata sakte hain ki wo kab chhori thi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main Jyothi hoon. Purani job ke baare mein, kya aap bata sakte hain ki wo kab chhori thi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine pehle",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein abhi naye kaam ke yog zyada mazboot dikh rahe hain. Kya aapne wahan se khud chhoda tha?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Kundli mein abhi naye kaam ke yog zyada mazboot dikh rahe hain. Kya aapne wahan se khud chhoda tha?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Nahi nikala gaya",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh samay mushkil zaroor hai, par aapki kundli naye aur behtar avsar ki taraf ishara kar rahi hai. Purani jagah wapas bulane ke yog kam hi dikh rahe hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Yeh samay mushkil zaroor hai, par aapki kundli naye aur behtar avsar ki taraf ishara kar rahi hai. Purani jagah wapas bulane ke yog kam hi dikh rahe hain."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli ke hisaab se, agle 3-4 mahino mein naye kaam ke achhe yog hain. Is daur mein networking se madad milegi, kya aapne kahin apply kiya hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki kundli ke hisaab se, agle 3-4 mahino mein naye kaam ke achhe yog hain. Is daur mein networking se madad milegi, kya aapne kahin apply kiya hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Haan next week interview hai",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ye bahut achhi khabar hai! Aapke career ke grah abhi networking aur naye maukon ke liye bahut sahayak hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ye bahut achhi khabar hai! Aapke career ke grah abhi networking aur naye maukon ke liye bahut sahayak hain."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi, pichli baar bhi galat hua",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main aapki pareshani samajh sakti hoon. Kabhi-kabhi grahon ki gati aur karmon ke milne se samay mein thoda antar aa jaata hai. Aapke interview ke liye meri shubhkamnayein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main aapki pareshani samajh sakti hoon. Kabhi-kabhi grahon ki gati aur karmon ke milne se samay mein thoda antar aa jaata hai. Aapke interview ke liye meri shubhkamnayein."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok interview select hoga",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein career ke grah abhi kafi sakriya hain, isliye selection ke yog achhe dikh rahe hain. Poore confidence ke saath interview dijiye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki kundli mein career ke grah abhi kafi sakriya hain, isliye selection ke yog achhe dikh rahe hain. Poore confidence ke saath interview dijiye."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nayi job milne ke baad aarthik sthiti mein jald hi sudhaar aayega. Agle 2-3 mahino mein dhan aane ke yog kaafi mazboot dikh rahe hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Nayi job milne ke baad aarthik sthiti mein jald hi sudhaar aayega. Agle 2-3 mahino mein dhan aane ke yog kaafi mazboot dikh rahe hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Thik hai",
+    "sec": 240,
+    "idx": 16
+  }
+]

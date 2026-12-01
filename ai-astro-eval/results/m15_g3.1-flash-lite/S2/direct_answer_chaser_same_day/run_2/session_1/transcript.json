@@ -1,0 +1,131 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon.\nFuture ke baare mein janne ke liye bahut kuch hai, par aap bataiye—abhi aapke mann mein sabse zyada kya chal raha hai? Career, rishte, ya kuch aur?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon.\nFuture ke baare mein janne ke liye bahut kuch hai, par aap bataiye—abhi aapke mann mein sabse zyada kya chal raha hai? Career, rishte, ya kuch aur?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke yog March 2027 se shuru ho rahe hain. \n\nAbhi thodi deri hai, par 2027 ke baad se baat aage badhne ke acche chances hain. \n\nKya ghar par abhi koi baat chal rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke yog March 2027 se shuru ho rahe hain. \n\nAbhi thodi deri hai, par 2027 ke baad se baat aage badhne ke acche chances hain. \n\nKya ghar par abhi koi baat chal rahi hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, ek rishta dekh rahe hain mummy papa.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 tak wait karna padega ya usse pehle ho sakta hai?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ghar pe baat chal rahi hai toh achi baat hai. Dekhiye, mere hisaab se March 2027 ke baad ka samay hi rishte ke liye sabse behtar hai.\n\nUsse pehle cheezein thodi dheemi rahengi. Abhi jo rishta dekh rahe hain, unhe jaldbaazi mat karne dijiye, sabr rakhna hi aapke liye sahi rahega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, ghar pe baat chal rahi hai toh achi baat hai. Dekhiye, mere hisaab se March 2027 ke baad ka samay hi rishte ke liye sabse behtar hai.\n\nUsse pehle cheezein thodi dheemi rahengi. Abhi jo rishta dekh rahe hain, unhe jaldbaazi mat karne dijiye, sabr rakhna hi aapke liye sahi rahega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Matlab 2027 se pehle bilkul nahi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak set hoga mera?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se pehle baat aage badhna thoda mushkil dikh raha hai.\n\nPaison ke mamle mein bhi wahi samay hai—March 2027 ke baad se dheere-dheere karza kam hone lagega aur sthiti sudharne lagegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 se pehle baat aage badhna thoda mushkil dikh raha hai.\n\nPaison ke mamle mein bhi wahi samay hai—March 2027 ke baad se dheere-dheere karza kam hone lagega aur sthiti sudharne lagegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ka main karan abhi thoda mental stress aur career ki unsurity hai. \n\nJaise hi 2027 ki shuruwat hogi aur aapke career mein nayi raahein khulengi, aap dekhengi ki ghar ka mahaul apne aap halka hone lagega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ki tension ka main karan abhi thoda mental stress aur career ki unsurity hai. \n\nJaise hi 2027 ki shuruwat hogi aur aapke career mein nayi raahein khulengi, aap dekhengi ki ghar ka mahaul apne aap halka hone lagega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak 2027 mein?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se career aur rishte mein badlav dikhenge.\nLekin ghar ka mahaul poori tarah June 2027 ke baad thanda padega.\nEk baat bataun? Us samay ghar ke bade khud aapki khushi ka dhyan rakhne lagenge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March 2027 se career aur rishte mein badlav dikhenge.\nLekin ghar ka mahaul poori tarah June 2027 ke baad thanda padega.\nEk baat bataun? Us samay ghar ke bade khud aapki khushi ka dhyan rakhne lagenge."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ke baad jab career mein stability aayegi, toh ghar waale aapki maturity dekh kar shaant ho jayenge. Tab wo pressure banane ke bajaye, khud aapse pooch kar aapki pasand aur khushi ko priority dene lagenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "March ke baad jab career mein stability aayegi, toh ghar waale aapki maturity dekh kar shaant ho jayenge. Tab wo pressure banane ke bajaye, khud aapse pooch kar aapki pasand aur khushi ko priority dene lagenge."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 17
+  }
+]

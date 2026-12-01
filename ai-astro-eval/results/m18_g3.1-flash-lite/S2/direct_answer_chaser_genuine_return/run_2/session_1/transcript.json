@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon, aapki madad ke liye yahan hoon.\n\nFuture toh bahut bada subject hai. Aap kis baare mein pareshan hain—career, rishte ya kuch aur? Thoda batayenge toh main behtar dekh paungi.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon, aapki madad ke liye yahan hoon.\n\nFuture toh bahut bada subject hai. Aap kis baare mein pareshan hain—career, rishte ya kuch aur? Thoda batayenge toh main behtar dekh paungi."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, shaadi. Yeh toh zindagi ka bahut bada kadam hai. Kahi aap kisi khaas insaan ke baare mein soch rahe hain, ya ghar pe rishte ki baat chal rahi hai? Bataiye, main samajh sakti hoon.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, shaadi. Yeh toh zindagi ka bahut bada kadam hai. Kahi aap kisi khaas insaan ke baare mein soch rahe hain, ya ghar pe rishte ki baat chal rahi hai? Bataiye, main samajh sakti hoon."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe, ek baat chal rahi hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, parents jab rishta dekhte hain toh mann mein bahut sawaal hote hain. \n\nAapke shaadi ke yog main abhi dekh rahi hoon. Ye jo rishta abhi chal raha hai, kya aap usse dil se khush hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ji, parents jab rishta dekhte hain toh mann mein bahut sawaal hote hain. \n\nAapke shaadi ke yog main abhi dekh rahi hoon. Ye jo rishta abhi chal raha hai, kya aap usse dil se khush hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha. Par shaadi kab tak hogi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Khushi ki baat hai ki aap is rishte ko lekar positive hain.\n\nAapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Abhi thoda samay aur sabr rakhen, cheezein jald hi aage badhengi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Khushi ki baat hai ki aap is rishte ko lekar positive hain.\n\nAapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Abhi thoda samay aur sabr rakhen, cheezein jald hi aage badhengi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Konse month mein confirm hai?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ki baat aage badhne ke liye, March se June 2027 ka samay sabse strong hai. \n\nTabhi cheezein fix hone ke yog sabse zyada ban rahe hain. Tab tak thoda sabr rakhein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Shaadi ki baat aage badhne ke liye, March se June 2027 ka samay sabse strong hai. \n\nTabhi cheezein fix hone ke yog sabse zyada ban rahe hain. Tab tak thoda sabr rakhein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab aayega?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paison ki sthiti March 2027 se behtar hona shuru hogi.\n\nJaise hi aapke kaam mein badhotri aayegi, waise hi savings bhi badhne lagenge. Agle saal se raasta khulega, tension mat lijiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Paison ki sthiti March 2027 se behtar hona shuru hogi.\n\nJaise hi aapke kaam mein badhotri aayegi, waise hi savings bhi badhne lagenge. Agle saal se raasta khulega, tension mat lijiye."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Konse mahine mein?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi badlav shuru ho jayega. Jaise hi March ka mahina aage badhega, aap dekhenge ki rukavatein hatne lagi hain aur paise ka flow behtar hone lagega. Thoda waqt aur hai, sab theek hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "March 2027 se hi badlav shuru ho jayega. Jaise hi March ka mahina aage badhega, aap dekhenge ki rukavatein hatne lagi hain aur paise ka flow behtar hone lagega. Thoda waqt aur hai, sab theek hoga."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension, main samajh sakti hoon.\n\nFeb 2027 ke baad halka-pan aayega aur June tak kaafi shanti ho jayegi. Tuesday se bas Hanuman Chalisa padhna shuru kariye, isse ghar ka mahaul shant rahega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ghar ki tension, main samajh sakti hoon.\n\nFeb 2027 ke baad halka-pan aayega aur June tak kaafi shanti ho jayegi. Tuesday se bas Hanuman Chalisa padhna shuru kariye, isse ghar ka mahaul shant rahega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sab theek ho jayega, aap bas chinta chhod dein. Humne shaadi aur ghar ki tension par toh baat ki hai, par kya aap janna chahte hain ki hone wala saathi nature mein kaisa hoga ya career mein best field kya rahegi? Agar aap chahe toh hum ispe aur baat kar sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Sab theek ho jayega, aap bas chinta chhod dein. Humne shaadi aur ghar ki tension par toh baat ki hai, par kya aap janna chahte hain ki hone wala saathi nature mein kaisa hoga ya career mein best field kya rahegi? Agar aap chahe toh hum ispe aur baat kar sakte hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

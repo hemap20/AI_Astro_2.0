@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future. Paisa aur career ka batao, puri saal kaisa hoga?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Khushi hui aapse baat karke. \n\nCareer aur paison ki chinta sabko hoti hai, par aap abhi kya kar rahe hain? Padhai ya koi job? \n\nThoda batayiye, taaki main aapke liye achhe se dekh sakun.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Khushi hui aapse baat karke. \n\nCareer aur paison ki chinta sabko hoti hai, par aap abhi kya kar rahe hain? Padhai ya koi job? \n\nThoda batayiye, taaki main aapke liye achhe se dekh sakun."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Padhai kar rhi hu. Ye saal kaisa rahega?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha, padhai kar rahi hain, ye toh bahut achi baat hai.\n\nKya padh rahi hain aap? Aur is saal se kya ummeed hai, koi khaas exam ya career plans jiske liye aap thoda pareshan hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achha, padhai kar rahi hain, ye toh bahut achi baat hai.\n\nKya padh rahi hain aap? Aur is saal se kya ummeed hai, koi khaas exam ya career plans jiske liye aap thoda pareshan hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Engineering.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ye saal kaisa jayega, btaiye na.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Engineering! Wah, kafi mehnat ka kaam hai.\n\nAbhi kaunsa semester chal raha hai aapka? Placement ki tayari shuru hui ya abhi exam ka pressure zyada hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Engineering! Wah, kafi mehnat ka kaam hai.\n\nAbhi kaunsa semester chal raha hai aapka? Placement ki tayari shuru hui ya abhi exam ka pressure zyada hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "6th sem.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ye saal kaisa rahega, bas ye btaiye.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "6th semester toh kafi pressure wala time hota hai, placement ki chinta bhi hogi. \n\nSach kahu toh, abhi agle kuch mahine thode slow lagenge, shayad stress ya focus ki kami mehsoos ho. \n\nPar ghabraiye mat, March 2027 se aapke liye career ke raste khulne lagenge aur cheezein tezi se behtar hongi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "6th semester toh kafi pressure wala time hota hai, placement ki chinta bhi hogi. \n\nSach kahu toh, abhi agle kuch mahine thode slow lagenge, shayad stress ya focus ki kami mehsoos ho. \n\nPar ghabraiye mat, March 2027 se aapke liye career ke raste khulne lagenge aur cheezein tezi se behtar hongi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaun se mahine se?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ke middle se hi aapko badlav mehsoos hone lagega.\n\nFebruary nikalte hi padhai aur career ka stress kam hoga. Aap bas abhi focus banaye rakhiye, acche mauke aapke samne aane wale hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March ke middle se hi aapko badlav mehsoos hone lagega.\n\nFebruary nikalte hi padhai aur career ka stress kam hoga. Aap bas abhi focus banaye rakhiye, acche mauke aapke samne aane wale hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka janm 1 August ka hai, toh aapka moolank 1 banta hai, jo Surya dev ka ank hai. \n\nIska matlab aapke andar leadership aur aage badhne ki kaafi himmat hai, bas thoda gussa ya jaldi baazi par control rakhein toh sab sambhal jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapka janm 1 August ka hai, toh aapka moolank 1 banta hai, jo Surya dev ka ank hai. \n\nIska matlab aapke andar leadership aur aage badhne ki kaafi himmat hai, bas thoda gussa ya jaldi baazi par control rakhein toh sab sambhal jayega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Job confirm mil jayegi 2027 me?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yog toh bahut strong ban raha hai.\n\nMarch 2027 se September 2028 ke beech job milne ke chances bahut zyada hain. Engineering mein aapki mehnat zaya nahi jayegi, bas apni tayari jaari rakhiye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan, yog toh bahut strong ban raha hai.\n\nMarch 2027 se September 2028 ke beech job milne ke chances bahut zyada hain. Engineering mein aapki mehnat zaya nahi jayegi, bas apni tayari jaari rakhiye."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month bataiye.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, career mein koi ek din fixed nahi hota, par March 2027 se aapke liye raste khulne lagenge. June 2027 tak thoda struggle rahega, par uske baad cheezein kaafi smooth aur positive ho jayengi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Dekhiye, career mein koi ek din fixed nahi hota, par March 2027 se aapke liye raste khulne lagenge. June 2027 tak thoda struggle rahega, par uske baad cheezein kaafi smooth aur positive ho jayengi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 me job mil jayegi ya sirf raste khulenge?",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 ke baad aapki mehnat rang laane lagegi, toh aap us samay tak job offer haath mein hone ki umeed rakh sakti hain. Bas usse pehle wale samay mein thoda dhairya aur mehnat banaye rakhna, kyunki wahi base aapka job confirm karega.",
+    "sec": 255,
+    "raw_response": {
+      "message": "June 2027 ke baad aapki mehnat rang laane lagegi, toh aap us samay tak job offer haath mein hone ki umeed rakh sakti hain. Bas usse pehle wale samay mein thoda dhairya aur mehnat banaye rakhna, kyunki wahi base aapka job confirm karega."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 22
+  }
+]

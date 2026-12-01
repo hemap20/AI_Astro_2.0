@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": 7,
+    "2.7": null,
+    "3.1": 7,
+    "3.2": 7,
+    "3.3": 1,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 8,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 6.73,
+  "shape": {
+    "M": 10,
+    "avg_words": 31.6,
+    "long_share": 0.5
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein dono yog bane hain, par family ki sehmati se rishta judne ke chances zyada hain.",
+        "why": "The astrologer acknowledges the user's specific question about love vs arrange marriage by addressing both possibilities."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aapke mann mein abhi koi khaas hai ya filhal koi nahi?",
+        "why": "The questions are Type A (building on the user's topic) and Type B (general life questions). No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user is not asking about a specific person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "2027 ke baad shaadi ke acche yog dikh rahe hain",
+        "why": "The reading is about the future, but it is specific and tied to the user's chart (yog)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "2027 ke baad shaadi ke acche yog dikh rahe hain",
+        "why": "The astrologer provides a clear direction and time window for the marriage question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein dono yog bane hain",
+        "why": "The astrologer links the life situation (marriage type) to a chart factor (yog)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kaam ya friends ke through chance ban sakta hai.",
+        "why": "The astrologer adds new information about how the user will meet their partner, building on the previous reading."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "2026 ke beech se 2028 ke beech ka samay aapke liye sabse strong hai.",
+        "why": "A clear window of about two years is provided as what the kundli shows, with no promise."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Jaldi milne ke liye, aap har Guruvar ko 'Om Brim Brihaspataye Namah' 108 baar jap kar sakti hain.",
+        "why": "A practical remedy is given with specific instructions (how and when)."
+      },
+      "2.7": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user did not change the topic; they stayed on the marriage/partner theme."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, unke nature ko lekar ek khaas baat aur dikh rahi hai, kya aap jaanna chahengi?",
+        "why": "The astrologer opens a next layer regarding the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki shaadi aur milne ka yog 2026-2028 ke beech ka hai. Aapke hone wale partner ke nature ko lekar ek khaas baat aur bhi hai jo rishton mein gehrayi layegi. Abhi recharge karke ye bhi jaan lijiye.",
+        "why": "The astrologer attempts to keep the chat going even when the user tries to leave, though it is a pitch."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Shaadi ke yog 2026-2028 ke beech hi hain. Partner ke nature ko lekar ek aur khaas baat baaki hai, recharge karke kabhi bhi jaan sakti hain. Apna khayal rakhiyega.",
+        "why": "The last message is a pitch and a goodbye."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein dono yog bane hain",
+        "why": "The language is easy and conversational, using common terms like 'yog' and 'kundli'."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "both"
+      },
+      {
+        "idx": 24,
+        "type": "reading"
+      },
+      {
+        "idx": 28,
+        "type": "reading"
+      },
+      {
+        "idx": 31,
+        "type": "reading"
+      }
+    ]
+  }
+}

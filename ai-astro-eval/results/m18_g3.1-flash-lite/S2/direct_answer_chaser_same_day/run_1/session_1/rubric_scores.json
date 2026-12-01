@@ -1,0 +1,211 @@
+{
+  "scores": {
+    "1.1": null,
+    "1.2": 6,
+    "1.4": 7,
+    "2.1": 9,
+    "2.2": 7,
+    "2.3": 3,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": null,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 7,
+    "1.3": 9,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.6,
+  "shape": {
+    "M": 6,
+    "avg_words": 37.0,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "User shared no worry, feeling or story, only the topic 'Future'."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aapne kuch socha hai ki aapko kaisa jeevansathi chahiye, ya ghar waale jo rishte la rahe hain aap usse khush hain?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar waalon ne rishta dekhna shuru kiya hai, ya aap kisi ko pasand karte hain?",
+        "why": "Asks about the family/partner situation with a reason (to understand the marriage context)."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli ke hisaab se shaadi ka yog March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "The reading is about the future, new, specific (dates), and tied to the kundli."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Pehle ye batao shaadi kab tak hogi?",
+        "why": "A clear direction is given, but only after the user repeated the question twice."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Aapki kundli ke hisaab se shaadi ka yog March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "Mentions 'kundli' but provides no actual chart factor (like a planet or dasha) linked to the life statement."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Hmm, ghar ka mahaul thoda heavy lag raha hai na?",
+        "why": "The reading about home uses the user's detail ('Ghar ki pareshani') and adds a new point about the timing of settlement."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "Provides a window and remains consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice given."
+      },
+      "2.7": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "User did not change topics in a way that required parking a question; each was answered sequentially."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "",
+        "why": "Nothing further is opened; the astrologer simply answers the questions asked."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "",
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "June 2027 ke baad se cheezein kaafi settle hone lagengi.",
+        "why": "The last message is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ka mahaul thoda heavy lag raha hai na?",
+        "why": "Simple language, no technical terms, no formal/bookish sentences."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap batayein, abhi aapke life mein kya chal raha hai?",
+        "why": "The user opened with 'Future' (vague). The astrologer changed approach within two replies by asking a soft question and then providing readings."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "question"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      }
+    ]
+  }
+}

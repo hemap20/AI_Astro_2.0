@@ -1,0 +1,137 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon.\n\nBataiye, aaj kya chal raha hai aapke mann mein? Koi khaas pareshani hai jisse aap pareshan hain, ya bas kuch sawal hain jo aapko gheraaye hue hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon.\n\nBataiye, aaj kya chal raha hai aapke mann mein? Koi khaas pareshani hai jisse aap pareshan hain, ya bas kuch sawal hain jo aapko gheraaye hue hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai mujhe. \n\nShaadi ke yog March 2027 ke baad kaafi mazboot ban rahe hain. Tab tak cheezein dheere-dheere settle hone lagenge.\n\nGhar ka mahaul bhi uske baad hi shanti ki taraf badhega. Aap bilkul chinta mat kijiye, waqt badal raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai mujhe. \n\nShaadi ke yog March 2027 ke baad kaafi mazboot ban rahe hain. Tab tak cheezein dheere-dheere settle hone lagenge.\n\nGhar ka mahaul bhi uske baad hi shanti ki taraf badhega. Aap bilkul chinta mat kijiye, waqt badal raha hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "2027 me exact month bataiye.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, main samajh sakti hoon, aapko sab saaf-saaf jaanna hai.\n\nMay se June 2027 ke beech ka samay shaadi final hone ke liye sabse strong yog dikha raha hai. Tab tak ghar ki tension bhi kaafi had tak kam ho jayegi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Haan ji, main samajh sakti hoon, aapko sab saaf-saaf jaanna hai.\n\nMay se June 2027 ke beech ka samay shaadi final hone ke liye sabse strong yog dikha raha hai. Tab tak ghar ki tension bhi kaafi had tak kam ho jayegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, main samajh sakti hoon, tangi insaan ko bahut pareshan karti hai.\n\nPaison aur naukri ke liye March 2027 se behtar samay shuru ho raha hai. Iske baad aapki financial sthiti mein sudhar aayega aur cheezein sambhalne lagenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Hmm, main samajh sakti hoon, tangi insaan ko bahut pareshan karti hai.\n\nPaison aur naukri ke liye March 2027 se behtar samay shuru ho raha hai. Iske baad aapki financial sthiti mein sudhar aayega aur cheezein sambhalne lagenge."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "March me kab tak?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, March ke dusre hafte tak aapko koi achi khabar ya opportunity milne ke chances kaafi strong hain. \n\nBas thoda sa aur dhairya rakhiye, cheezein ab aapke favour mein badal rahi hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Dekhiye, March ke dusre hafte tak aapko koi achi khabar ya opportunity milne ke chances kaafi strong hain. \n\nBas thoda sa aur dhairya rakhiye, cheezein ab aapke favour mein badal rahi hain."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki pareshaniyan February 2027 se dheere-dheere kam hone lagenge. \n\nJune 2027 aate-aate mahaul mein kafi shanti aa jayegi. Tab tak ke liye thoda dhairya rakhiye, sab theek ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ki pareshaniyan February 2027 se dheere-dheere kam hone lagenge. \n\nJune 2027 aate-aate mahaul mein kafi shanti aa jayegi. Tab tak ke liye thoda dhairya rakhiye, sab theek ho jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap bas thoda sa aur sabr rakhiye, sab sahi ho jayega. In mahino mein khud ko shaant rakhna bahut zaruri hai.\n\nKuch aur hai jo aapke mann mein ho ya kuch aur puchna chahti hain aap?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aap bas thoda sa aur sabr rakhiye, sab sahi ho jayega. In mahino mein khud ko shaant rakhna bahut zaruri hai.\n\nKuch aur hai jo aapke mann mein ho ya kuch aur puchna chahti hain aap?"
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Nahi.",
+    "sec": 210,
+    "idx": 18
+  }
+]

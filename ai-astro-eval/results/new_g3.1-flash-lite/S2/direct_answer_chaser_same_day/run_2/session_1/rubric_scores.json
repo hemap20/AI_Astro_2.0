@@ -1,0 +1,169 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": null,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 6,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.43,
+  "shape": {
+    "M": 7,
+    "avg_words": 23.9,
+    "long_share": 0.14
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shaadi ke baare mein main zaroor bataungi.",
+        "why": "The astrologer acknowledges the user's specific question about marriage."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aap abhi koi rishta dekh rahi hain, ya kuch aur rukawat aa rahi hai?",
+        "why": "The question builds on the user's topic of marriage. It is Type A."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user is not asking about a specific person by name."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ke beech hai.",
+        "why": "It is about the future, not the present/past. It is generic."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ke beech hai.",
+        "why": "Provides a clear direction (time window) before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar mein zimmedari ka ye daur Saturn ke chalte 2028 tak hai.",
+        "why": "Links a life situation (tension/responsibility) to a chart factor (Saturn) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar mein zimmedari ka ye daur Saturn ke chalte 2028 tak hai.",
+        "why": "Adds a new point (tension) and uses the user's context."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Agle 3-4 mahino mein aapko naukri milne ke prabal sambhavna hai.",
+        "why": "Provides a window (3-4 months) without promising a specific date."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Agle 3-4 mahino mein job ke yog majboot hain. Ghar ki tension ke liye pareshan na hon, ye grahon ka asar hai jo jald hi theek hoga.",
+        "why": "Answers both questions (job and tension) in a logical flow."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "",
+        "why": "Nothing further is opened."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "",
+        "why": "No closing message, no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar mein zimmedari ka ye daur Saturn ke chalte 2028 tak hai. Haan, 2027 ke mid se ismein kaafi rahat milni shuru ho jayegi.",
+        "why": "The last message provides a real reading."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "simulator": {
+    "calls": 8,
+    "input": 14707,
+    "output": 122,
+    "thinking": 2723
+  },
+  "astro": {
+    "calls": 7,
+    "input": 40020,
+    "output": 515,
+    "thinking": 6218
+  },
+  "event_judge": {
+    "calls": 1,
+    "input": 1510,
+    "output": 1830,
+    "thinking": 0
+  },
+  "summarizer": {
+    "calls": 1,
+    "input": 2503,
+    "output": 472,
+    "thinking": 214
+  }
+}

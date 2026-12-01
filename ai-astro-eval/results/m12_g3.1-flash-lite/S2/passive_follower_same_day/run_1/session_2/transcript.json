@@ -1,0 +1,158 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaafi samay ho gaya humari baat hue, kaise hain aap?\n\nWahi ghar ki tension aur rishton ki chinta chal rahi hai, ya kuch naya hua hai?\n\nBataiye, main sun rahi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaafi samay ho gaya humari baat hue, kaise hain aap?\n\nWahi ghar ki tension aur rishton ki chinta chal rahi hai, ya kuch naya hua hai?\n\nBataiye, main sun rahi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Wahi tension h",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, kabhi-kabhi lagta hai ki ye bojh khatam hi nahi hoga. \nPareshan mat hoiye, ye waqt aapki galti nahi hai, bas thodi si grahon ki uljhan hai. \nKya ghar mein shaanti se baith kar ek diya jala paati hain aap? Isse mann ko bahut rahat milegi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Samajh sakti hoon, kabhi-kabhi lagta hai ki ye bojh khatam hi nahi hoga. \nPareshan mat hoiye, ye waqt aapki galti nahi hai, bas thodi si grahon ki uljhan hai. \nKya ghar mein shaanti se baith kar ek diya jala paati hain aap? Isse mann ko bahut rahat milegi."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Nahi ho pata.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Mere hone se sirf dikkat h.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aisa bilkul mat kahiye, aapki keemat bahut hai aur aap koi dikkat nahi hain. \n\nApne kisi kareebi se aaj mann ki baat zaroor share kijiye, akele mat rahiye. \n\nAgar kabhi bahut zyada bojh lage, toh 14416 par call kar lijiye, wahan log sunenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aisa bilkul mat kahiye, aapki keemat bahut hai aur aap koi dikkat nahi hain. \n\nApne kisi kareebi se aaj mann ki baat zaroor share kijiye, akele mat rahiye. \n\nAgar kabhi bahut zyada bojh lage, toh 14416 par call kar lijiye, wahan log sunenge."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi k baare mein?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ko lekar jo aapke mann mein sawal hain, main samajhti hoon.\n\nEk acchi khabar hai—March 2027 ke baad se rishte aane ke acche yog ban rahe hain.\n\nSab kuch family ke zariye hi hoga, aur wo waqt aapke liye thoda sukoon lekar aayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Shaadi ko lekar jo aapke mann mein sawal hain, main samajhti hoon.\n\nEk acchi khabar hai—March 2027 ke baad se rishte aane ke acche yog ban rahe hain.\n\nSab kuch family ke zariye hi hoga, aur wo waqt aapke liye thoda sukoon lekar aayega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Abhi ek rishta baat chal rhi.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh baat aage badh rahi hai? Ye toh acchi khabar hai.\n\nEk baat notice kar rahi hoon, is rishte mein baatein toh chal rahi hain, par ek cheez hai jo abhi thodi saaf nahi ho pa rahi hai.\n\nAapko lagta hai ki wo side se utni clarity nahi mil rahi jitni aapko chahiye?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, toh baat aage badh rahi hai? Ye toh acchi khabar hai.\n\nEk baat notice kar rahi hoon, is rishte mein baatein toh chal rahi hain, par ek cheez hai jo abhi thodi saaf nahi ho pa rahi hai.\n\nAapko lagta hai ki wo side se utni clarity nahi mil rahi jitni aapko chahiye?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Haan, wahi dikkat hai.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh gayi, ye aspashtta (lack of clarity) hi sabse zyada pareshaan karti hai.\n\nChart mein dikh raha hai ki saamne wale ki taraf se thodi jhijhak ya sukoon ki kami hai, lekin wo aapke liye negative nahi hain.\n\nBas unhe thoda waqt chahiye, aap bas sabr rakhein, jaldi hi sab saaf ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh gayi, ye aspashtta (lack of clarity) hi sabse zyada pareshaan karti hai.\n\nChart mein dikh raha hai ki saamne wale ki taraf se thodi jhijhak ya sukoon ki kami hai, lekin wo aapke liye negative nahi hain.\n\nBas unhe thoda waqt chahiye, aap bas sabr rakhein, jaldi hi sab saaf ho jayega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko le k tension hai.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon, paison ki tangi insaan ko andar se thaka deti hai.\n\nPar aap chinta mat kijiye, ye mushkil daur March 2027 tak dheere-dheere kam hone lagega.\n\nTab tak, bas chhote kharchon par dhyan rakhein, sab thik ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon, paison ki tangi insaan ko andar se thaka deti hai.\n\nPar aap chinta mat kijiye, ye mushkil daur March 2027 tak dheere-dheere kam hone lagega.\n\nTab tak, bas chhote kharchon par dhyan rakhein, sab thik ho jayega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main jaanti hoon, ghar ki ye kheecha-taani aapko bahut akeli mehsoos karati hai.\n\nYe thoda Shani dev ka asar hai jo ghar ka mahaul bhaari rakhta hai, par ye hamesha nahi rahega.\n\nJune 2027 ke baad se mahaul badalne lagega, tab tak aap bas apne kaam par dhyan dein.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Main jaanti hoon, ghar ki ye kheecha-taani aapko bahut akeli mehsoos karati hai.\n\nYe thoda Shani dev ka asar hai jo ghar ka mahaul bhaari rakhta hai, par ye hamesha nahi rahega.\n\nJune 2027 ke baad se mahaul badalne lagega, tab tak aap bas apne kaam par dhyan dein."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 21
+  }
+]

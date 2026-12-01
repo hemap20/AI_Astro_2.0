@@ -1,0 +1,185 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli dekh rahi hoon. 2022 ke aaspas padhai ya college me bada badlaav aaya tha, kya aisa hua tha?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki kundli dekh rahi hoon. 2022 ke aaspas padhai ya college me bada badlaav aaya tha, kya aisa hua tha?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha, college shuru hua",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi career ko lekar thoda dabav chal raha hai, par March 2027 se acchi job aur tarakki ka rasta khulega. Kaam me aage badhne ka yog mazboot hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Abhi career ko lekar thoda dabav chal raha hai, par March 2027 se acchi job aur tarakki ka rasta khulega. Kaam me aage badhne ka yog mazboot hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko le k kya hai",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aayega zaroor, par rukta kam hai. March 2027 ke baad purana tanaav ya udhari dheere-dheere kam hogi aur aamdani badhegi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Paisa aayega zaroor, par rukta kam hai. March 2027 ke baad purana tanaav ya udhari dheere-dheere kam hogi aur aamdani badhegi."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aage chalkar October 2028 se February 2030 ke beech aapka apna ghar ya badi property banne ka bahut sundar yog dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aage chalkar October 2028 se February 2030 ke beech aapka apna ghar ya badi property banne ka bahut sundar yog dikh raha hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Janm taareekh ke hisaab se aapka moolank 1 banta hai, jiska asar aapki himmat aur aage chalkar azaad kaam karne par rehta hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Janm taareekh ke hisaab se aapka moolank 1 banta hai, jiska asar aapki himmat aur aage chalkar azaad kaam karne par rehta hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kisse hogi",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi arranged rishte se hone ke zyada aasaar hain. Partner lambe, padhe-likhe, shaant nature ke aur parivaar ke jaane-pehchane logon ke zariye milenge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Shaadi arranged rishte se hone ke zyada aasaar hain. Partner lambe, padhe-likhe, shaant nature ke aur parivaar ke jaane-pehchane logon ke zariye milenge."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Puri saal kaisa hoga",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agla saal mila-jula rahega. Feb 2027 ke baad kaam ka bojh thoda ghatega, aur Jun 2027 ke baad se dimaag aur career dono me badi rahat milegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Agla saal mila-jula rahega. Feb 2027 ke baad kaam ka bojh thoda ghatega, aur Jun 2027 ke baad se dimaag aur career dono me badi rahat milegi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, jisme parivaar ki poori sehmati rahegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, jisme parivaar ki poori sehmati rahegi."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Health kaisa rahega",
+    "sec": 240,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pet, neend aur thoda tanaav mid-2027 tak pareshan kar sakta hai, phir sudhar aayega. Chat ka samay khatam ho raha hai, aage shaadi ke baad ki kismat aur saathi ke baare me jaan-ne ke liye chat badha sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Pet, neend aur thoda tanaav mid-2027 tak pareshan kar sakta hai, phir sudhar aayega. Chat ka samay khatam ho raha hai, aage shaadi ke baad ki kismat aur saathi ke baare me jaan-ne ke liye chat badha sakte hain."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 25
+  }
+]

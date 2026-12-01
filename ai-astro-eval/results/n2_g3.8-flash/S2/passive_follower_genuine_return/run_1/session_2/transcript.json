@@ -1,0 +1,161 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main aapki kundali dekh rahi hoon, bataiye kis baare mein jaan na chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main aapki kundali dekh rahi hoon, bataiye kis baare mein jaan na chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke yog March 2027 se September 2028 ke beech mazboot hain. Rishta arranged aur jaan-pehchan se aayega. 2025 ke aakhiri mahino mein rishte ki baat chali thi?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke yog March 2027 se September 2028 ke beech mazboot hain. Rishta arranged aur jaan-pehchan se aayega. 2025 ke aakhiri mahino mein rishte ki baat chali thi?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan chali thi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke jeevansathi acche padhe-likhe, shaant aur thode lambe honge. Rishte ke grah kamzor hain, isliye shukrawar ko safed mithai baatiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapke jeevansathi acche padhe-likhe, shaant aur thode lambe honge. Rishte ke grah kamzor hain, isliye shukrawar ko safed mithai baatiye."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kaisa hoga",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki aamad theek rahegi par hath mein tikna mushkil hota hai. March 2027 ke baad aamdani badhegi aur kharche sambhalne lagenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paise ki aamad theek rahegi par hath mein tikna mushkil hota hai. March 2027 ke baad aamdani badhegi aur kharche sambhalne lagenge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension hai thodi.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 tak dheere-dheere shaant ho jayega. Man thoda bhari rehta hai, har mangalwar Hanuman Chalisa padha kijiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 tak dheere-dheere shaant ho jayega. Man thoda bhari rehta hai, har mangalwar Hanuman Chalisa padha kijiye."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataiye",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "October 2028 se February 2030 ke beech aapke khud ke ghar ya zameen lene ke acche yog ban rahe hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "October 2028 se February 2030 ke beech aapke khud ke ghar ya zameen lene ke acche yog ban rahe hain."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Aur kuch?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Naukri mein tarakki ya nayi post March 2027 ke baad milegi. Finance ya communication se juda kaam aapko khoob faayda dega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Naukri mein tarakki ya nayi post March 2027 ke baad milegi. Finance ya communication se juda kaam aapko khoob faayda dega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Health kaisi rahegi?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pet aur neend mein thodi takleef reh sakti hai, par mid-2027 se health mein accha sudhar dikh raha hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Pet aur neend mein thodi takleef reh sakti hai, par mid-2027 se health mein accha sudhar dikh raha hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Thik hai",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 se 2028 ke dauran bahar ya videsh jane ka yog bhi hai. Chat ka time khatam ho raha hai, shaadi ki matching janne ke liye chat badhaiye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "2027 se 2028 ke dauran bahar ya videsh jane ka yog bhi hai. Chat ka time khatam ho raha hai, shaadi ki matching janne ke liye chat badhaiye."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 21
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Future ke baare mein sochna toh natural hai.\n\nAaj kal kya chal raha hai aapki life mein? Koi khaas pareshani hai jo aapko sochne par majboor kar rahi hai, ya bas curiosity hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Future ke baare mein sochna toh natural hai.\n\nAaj kal kya chal raha hai aapki life mein? Koi khaas pareshani hai jo aapko sochne par majboor kar rahi hai, ya bas curiosity hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bas curiosity hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ye bhi sahi hai. Kabhi-kabhi bina wajah bhi mann karta hai jaanne ka ki aage kya hai.\n\nWaise, abhi aap kya kar rahe hain? Studies mein hain ya kaam shuru kar diya hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, ye bhi sahi hai. Kabhi-kabhi bina wajah bhi mann karta hai jaanne ka ki aage kya hai.\n\nWaise, abhi aap kya kar rahe hain? Studies mein hain ya kaam shuru kar diya hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Studies khtm ho gayi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, achcha! Toh ek padav toh paar ho gaya, congrats.\n\nAb career ya job ko lekar kya plan hai aapka? Kahin apply karna shuru kiya hai ya abhi thoda break lene ka mann hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, achcha! Toh ek padav toh paar ho gaya, congrats.\n\nAb career ya job ko lekar kya plan hai aapka? Kahin apply karna shuru kiya hai ya abhi thoda break lene ka mann hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kaisa hoga",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sahi hai, thoda time lena theek hai. Shaadi ki baat karein toh arrange marriage ka yog hai, family ya jaan-pehchan ke through rishta aayega.\n\nPartner kaafi calm, educated aur warm-hearted honge, thode reserved. Agle saal March 2027 se is baare mein cheezein saaf hone lagengi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Sahi hai, thoda time lena theek hai. Shaadi ki baat karein toh arrange marriage ka yog hai, family ya jaan-pehchan ke through rishta aayega.\n\nPartner kaafi calm, educated aur warm-hearted honge, thode reserved. Agle saal March 2027 se is baare mein cheezein saaf hone lagengi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ha rishta aa rha hai",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh baat aage badh rahi hai! Ye toh achi news hai.\n\nKaise lag rahe hain aapko wo? Baat-cheet shuru hui hai ya abhi bas family ne bataya hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, toh baat aage badh rahi hai! Ye toh achi news hai.\n\nKaise lag rahe hain aapko wo? Baat-cheet shuru hui hai ya abhi bas family ne bataya hai?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Abhi kuch khaas nhi",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kya hoga",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, abhi toh shuruat hai, waqt lene mein hi samajhdari hai.\n\nPaison ko lekar abhi thoda utaar-chadhaav rahega, par March 2027 se sthiti behtar hone lagegi. Mehnat ka phal milega, bas thoda sabr rakhein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Koi baat nahi, abhi toh shuruat hai, waqt lene mein hi samajhdari hai.\n\nPaison ko lekar abhi thoda utaar-chadhaav rahega, par March 2027 se sthiti behtar hone lagegi. Mehnat ka phal milega, bas thoda sabr rakhein."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bahut hai",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, pareshan mat hoiye. Ghar ki tension ka asar toh sabse zyada mann par hi padta hai.\n\nKya ye tension rishte ko lekar hai, ya phir career aur paison ki wajah se ghar par thoda pressure ban raha hai?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Arre, pareshan mat hoiye. Ghar ki tension ka asar toh sabse zyada mann par hi padta hai.\n\nKya ye tension rishte ko lekar hai, ya phir career aur paison ki wajah se ghar par thoda pressure ban raha hai?"
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Sb cheez ka hai",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh sakti hoon. Jab sab kuch ek saath hota hai, toh bojh lagna bilkul normal hai.\n\nAapki kundli mein abhi thoda heavy phase hai, isliye sab mushkil lag raha hai. Par ye hamesha nahi rahega.\n\nMarch 2027 se cheezein settle hone lagengi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Hmm, samajh sakti hoon. Jab sab kuch ek saath hota hai, toh bojh lagna bilkul normal hai.\n\nAapki kundli mein abhi thoda heavy phase hai, isliye sab mushkil lag raha hai. Par ye hamesha nahi rahega.\n\nMarch 2027 se cheezein settle hone lagengi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji. March 2027 se career mein naye mauke aayenge, jo ghar ki tension ko dheere-dheere kam kar denge.\n\nKya aap chahenge ki main aapke hone wale partner ke saath compatibility aur future par thodi aur baat karein?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan ji. March 2027 se career mein naye mauke aayenge, jo ghar ki tension ko dheere-dheere kam kar denge.\n\nKya aap chahenge ki main aapke hone wale partner ke saath compatibility aur future par thodi aur baat karein?"
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 270,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, zaroor. Aapke partner calm aur samajhdaar honge. Wo reserved hain par aapko poora support karenge.\n\nPatience rakhen, rishta sundar chalega. Kya hum career growth par detail mein baat karein? Aap chat extend kar sakti hain.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Ji, zaroor. Aapke partner calm aur samajhdaar honge. Wo reserved hain par aapko poora support karenge.\n\nPatience rakhen, rishta sundar chalega. Kya hum career growth par detail mein baat karein? Aap chat extend kar sakti hain."
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 24
+  }
+]

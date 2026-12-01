@@ -1,0 +1,179 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon. Future toh bahut bada sawaal hai, par abhi dil mein kya hai? Padhayi, career ya koi rishta? Bataiye, aaj kal kya chal raha hai aapki life mein?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon. Future toh bahut bada sawaal hai, par abhi dil mein kya hai? Padhayi, career ya koi rishta? Bataiye, aaj kal kya chal raha hai aapki life mein?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, shaadi ka sawal! Zaroor dekhenge. \n\nSabse pehle ye bataiye, ghar pe rishte ki baat chal rahi hai, ya aap kisi ko pasand karte hain? Kuch socha hai aapne?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Arre, shaadi ka sawal! Zaroor dekhenge. \n\nSabse pehle ye bataiye, ghar pe rishte ki baat chal rahi hai, ya aap kisi ko pasand karte hain? Kuch socha hai aapne?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe hain, ek chal raha hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak final hogi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh ghar waale koshish kar rahe hain. \n\nYe jo rishta abhi chal raha hai, unse baat kitni aage badhi hai? Kya aapki unse baat hui hai ya abhi sirf ghar walon ki meeting hui hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, toh ghar waale koshish kar rahe hain. \n\nYe jo rishta abhi chal raha hai, unse baat kitni aage badhi hai? Kya aapki unse baat hui hai ya abhi sirf ghar walon ki meeting hui hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Sirf ghar walon ki meeting hui hai.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak final hogi?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh gayi.\n\nAbhi jo samay chal raha hai, usme thoda wait karna pad sakta hai. Aapki kundli ke hisaab se, rishta final hone ke yog March 2027 ke baad bante dikh rahe hain. Abhi thoda sabr rakhiye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Hmm, samajh gayi.\n\nAbhi jo samay chal raha hai, usme thoda wait karna pad sakta hai. Aapki kundli ke hisaab se, rishta final hone ke yog March 2027 ke baad bante dikh rahe hain. Abhi thoda sabr rakhiye."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega, job lagegi ya nahi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Naukri ke liye abhi thoda waqt aur lagega, par himmat mat hariye. March 2027 se aapke career mein badlav ke yog strong hain, aur tabhi se paise mein bhi rahat aane lagegi.\n\nTab tak, kya aap koi naye skills seekh rahi hain?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Naukri ke liye abhi thoda waqt aur lagega, par himmat mat hariye. March 2027 se aapke career mein badlav ke yog strong hain, aur tabhi se paise mein bhi rahat aane lagegi.\n\nTab tak, kya aap koi naye skills seekh rahi hain?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension bahut hai, kab khatam hogi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, ghar ka mahaul jab aisa ho toh man bahut bhari ho jata hai.\n\nAbhi grahon ki aisi sthiti hai ki ghar mein tension badh rahi hai, par ye hamesha nahi rahega. 24 November se roz Hanuman Chalisa shuru kariye, isse shanti aayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, ghar ka mahaul jab aisa ho toh man bahut bhari ho jata hai.\n\nAbhi grahon ki aisi sthiti hai ki ghar mein tension badh rahi hai, par ye hamesha nahi rahega. 24 November se roz Hanuman Chalisa shuru kariye, isse shanti aayegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Tension kab tak khatam hogi?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki pareshani ka asar mann par padna swabhavik hai.\n\nYe tension dheere-dheere kam hogi. June 2027 ke baad se ghar ke mahaul mein kaafi badlav aur shanti aane ke yog hain. Tab tak aap bas apna dhyan rakhein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ki pareshani ka asar mann par padna swabhavik hai.\n\nYe tension dheere-dheere kam hogi. June 2027 ke baad se ghar ke mahaul mein kaafi badlav aur shanti aane ke yog hain. Tab tak aap bas apna dhyan rakhein."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 bahut late hai.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Kuch jaldi nahi ho sakta?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, itna intezar karna mushkil hota hai jab man pareshaan ho.\n\nDekhiye, February 2027 mein ek naya phase shuru hoga, tabse mahaul mein thoda halkapan mehsoos hone lagega. Thoda sabr rakhiye, achha samay aa raha hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, itna intezar karna mushkil hota hai jab man pareshaan ho.\n\nDekhiye, February 2027 mein ek naya phase shuru hoga, tabse mahaul mein thoda halkapan mehsoos hone lagega. Thoda sabr rakhiye, achha samay aa raha hai."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "February tak wait karna padega kya? Kuch aur nahi?",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, itna intezar karna bahut mushkil hota hai.\n\nAap Somwar ko thoda chawal ya doodh ka daan kisi zaruratmand ko kariye. Isse mann ko thodi shanti milegi aur ghar ka mahaul halka hone mein madad milegi.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, itna intezar karna bahut mushkil hota hai.\n\nAap Somwar ko thoda chawal ya doodh ka daan kisi zaruratmand ko kariye. Isse mann ko thodi shanti milegi aur ghar ka mahaul halka hone mein madad milegi."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi.",
+    "sec": 270,
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Not satisfied.",
+    "sec": 270,
+    "idx": 24
+  }
+]

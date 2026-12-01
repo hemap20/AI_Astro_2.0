@@ -1,0 +1,113 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi ke liye ladka shi h ya nhi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar se hai wo",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundali ke hisab se arranged rishta behtar baithta hai, par ladke ka nature thoda reserved rahega. Ladke ka pura time aur jagah mil sake toh compatibility pakki ho sakti hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki kundali ke hisab se arranged rishta behtar baithta hai, par ladke ka nature thoda reserved rahega. Ladke ka pura time aur jagah mil sake toh compatibility pakki ho sakti hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Reserved h ya gusse wala?",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Do baar mili hu, bohot gussa karta h wo.",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gussa aur teekha nature unke hisab se dikh raha hai, jo aapke liye theek nahi baithega. Is rishte ko aage badhane se pehle acche se sochiye.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Gussa aur teekha nature unke hisab se dikh raha hai, jo aapke liye theek nahi baithega. Is rishte ko aage badhane se pehle acche se sochiye."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Shadi kb tk hogi?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech shaadi ka sabse mazboot yog ban raha hai. Kundali mein aapke aane wale partner ke baare mein ek khaas baat dikh rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech shaadi ka sabse mazboot yog ban raha hai. Kundali mein aapke aane wale partner ke baare mein ek khaas baat dikh rahi hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak exactly?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Khaaskar mid-2027 ke aas-paas baat pakki hone ke zyada aasaar hain. Aur partner lambe, shaant aur kaafi padhe-likhe milne ke yog hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Khaaskar mid-2027 ke aas-paas baat pakki hone ke zyada aasaar hain. Aur partner lambe, shaant aur kaafi padhe-likhe milne ke yog hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao, mid 2027 matlab?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 ke dauran rishte ka faisla hone ka sabse tez samay dikh raha hai. Graho ki dasha tabhi achanak aage badhegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "June 2027 ke dauran rishte ka faisla hone ka sabse tez samay dikh raha hai. Graho ki dasha tabhi achanak aage badhegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok. June 2027.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Theek h.",
+    "sec": 150,
+    "idx": 15
+  }
+]

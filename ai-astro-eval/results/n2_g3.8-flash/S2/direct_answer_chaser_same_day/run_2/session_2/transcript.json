@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. 2022 ke aaspas aapki padhai ya daily life me koi bada badlaav aaya tha kya? Kahiye, aaj kisme madad karu?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. 2022 ke aaspas aapki padhai ya daily life me koi bada badlaav aaya tha kya? Kahiye, aaj kisme madad karu?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Woh chhodo. Shaadi kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Shukra thoda daba hua hai, isliye thodi deri dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Shukra thoda daba hua hai, isliye thodi deri dikh rahi hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2027 me kaun se mahine? Parents ne rishta dekhna shuru kiya hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 ke baad baat pakki hone ke tez aasaar hain. Rishta arranged hi dikhta hai, kisi pehchan ke zariye baat banegi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 ke baad baat pakki hone ke tez aasaar hain. Rishta arranged hi dikhta hai, kisi pehchan ke zariye baat banegi."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "March me hi ya uske baad? Exact month batao.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi baat tezi pakdegi, aur June tak rishta pakka hone ka sabse mazboot waqt dikh raha hai. Ladka kaisa hoga, batau?",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 se hi baat tezi pakdegi, aur June tak rishta pakka hone ka sabse mazboot waqt dikh raha hai. Ladka kaisa hoga, batau?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab tak aayega? Job kab lagegi?",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job aur acchi kamai ka yog March 2027 se banega. Tab tak dheere-dheere rasta khulega, abhi thoda sabr rakhna hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Job aur acchi kamai ka yog March 2027 se banega. Tab tak dheere-dheere rasta khulega, abhi thoda sabr rakhna hoga."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact mahina bataiye.",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ke liye April 2027 ka mahina sabse gehra asar dikha raha hai, tabhi nayi shuruat ke pakke yog ban rahe hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Job ke liye April 2027 ka mahina sabse gehra asar dikha raha hai, tabhi nayi shuruat ke pakke yog ban rahe hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension kab khatam hogi?",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Shanti ke liye har mangalwar Hanuman Chalisa padhna shuru kijiye, sukoon milega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Shanti ke liye har mangalwar Hanuman Chalisa padhna shuru kijiye, sukoon milega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Mid-2027 matlab kaunsa mahina? Exact date.",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 ke aaspas halat poori tarah sambhal jayenge. Ek din me nahi, par us mahine ke baad ghar ka mahaul halka ho jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "June 2027 ke aaspas halat poori tarah sambhal jayenge. Ek din me nahi, par us mahine ke baad ghar ka mahaul halka ho jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke aane wale partner ka nature aur parivaar kaisa hoga, kundli me wo bhi saaf dikh raha hai. Chahein to chat aage badha kar dekh sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapke aane wale partner ka nature aur parivaar kaisa hoga, kundli me wo bhi saaf dikh raha hai. Chahein to chat aage badha kar dekh sakte hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Time waste mat karo. Ok.",
+    "sec": 270,
+    "idx": 18
+  }
+]

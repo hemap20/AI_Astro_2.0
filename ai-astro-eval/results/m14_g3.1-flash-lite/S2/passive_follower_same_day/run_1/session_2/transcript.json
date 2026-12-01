@@ -1,0 +1,176 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji.\nKaise hain aap?\nPichli baar humne aapki shaadi ke rishte aur ghar ki tension ke baare mein baat ki thi, wahan ab kya chal raha hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji.\nKaise hain aap?\nPichli baar humne aapki shaadi ke rishte aur ghar ki tension ke baare mein baat ki thi, wahan ab kya chal raha hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ji tension hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, ghar ki tension insaan ko andar se thaka deti hai.\n\nAap pareshan mat hoiye, sabki life mein aisa waqt aata hai jab cheezein thodi mushkil lagti hain.\n\nKuch khas hua hai kya, ya phir wahi purani baatein ghar mein phir se uth rahi hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, ghar ki tension insaan ko andar se thaka deti hai.\n\nAap pareshan mat hoiye, sabki life mein aisa waqt aata hai jab cheezein thodi mushkil lagti hain.\n\nKuch khas hua hai kya, ya phir wahi purani baatein ghar mein phir se uth rahi hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Rishta dekh rahe ghar wale",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh ghar waale ab rishte dekh rahe hain.\nYeh ek bada kadam hai, toh kya koi khaas rishta samne aaya hai ya abhi bas baat shuru hui hai?\nPareshan mat hoiye, March 2027 ke baad se aapke liye shaadi ke acche yog ban rahe hain, toh ab jo bhi ho raha hai, wo us disha mein ek shuruwat ho sakti hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, toh ghar waale ab rishte dekh rahe hain.\nYeh ek bada kadam hai, toh kya koi khaas rishta samne aaya hai ya abhi bas baat shuru hui hai?\nPareshan mat hoiye, March 2027 ke baad se aapke liye shaadi ke acche yog ban rahe hain, toh ab jo bhi ho raha hai, wo us disha mein ek shuruwat ho sakti hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha ek hai",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh toh achchi khabar hai ki koi rishta samne hai, bas thoda sabr rakhein.\n\nPaison ko lekar abhi thodi tangi mehsoos ho sakti hai, par yeh waqt bas kuch mahino ka hai.\n\nMarch 2027 se aapke liye paise aur career dono mein badlav aana shuru ho jayega, aur dhire-dhire karze ya dabav bhi kam hone lagenge.\n\nEk baat bataiye, jo rishta ghar walon ne dekha hai, wo aapke jaan-pehchan ke circle se hi hai ya kahin bahar se?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Yeh toh achchi khabar hai ki koi rishta samne hai, bas thoda sabr rakhein.\n\nPaison ko lekar abhi thodi tangi mehsoos ho sakti hai, par yeh waqt bas kuch mahino ka hai.\n\nMarch 2027 se aapke liye paise aur career dono mein badlav aana shuru ho jayega, aur dhire-dhire karze ya dabav bhi kam hone lagenge.\n\nEk baat bataiye, jo rishta ghar walon ne dekha hai, wo aapke jaan-pehchan ke circle se hi hai ya kahin bahar se?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Jaan pehchan ka hai",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe bohot tension hai",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jaan-pehchan ka rishta hona ek badi rahat ki baat hai, aapko thoda bharosa rakhna chahiye.\n\nGhar ki tension ki wajah se aapka mann bhari hona swabhavik hai, par yaad rakhiye ki yeh waqt sirf ek phase hai jo aage badal jayega.\n\nKya ghar mein sabhi log is rishte ko lekar khush hain, ya wahan bhi koi matbhed chal raha hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Jaan-pehchan ka rishta hona ek badi rahat ki baat hai, aapko thoda bharosa rakhna chahiye.\n\nGhar ki tension ki wajah se aapka mann bhari hona swabhavik hai, par yaad rakhiye ki yeh waqt sirf ek phase hai jo aage badal jayega.\n\nKya ghar mein sabhi log is rishte ko lekar khush hain, ya wahan bhi koi matbhed chal raha hai?"
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Papa maan gaye mummy nahi",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, main samajh sakti hoon, ghar mein jab mummy-papa ki alag rai hoti hai toh tension badh jati hai.\n\nMummy ko shayad abhi thoda waqt chahiye, unhe lag raha hoga ki wo aapke liye sabse achcha chahti hain.\n\nAap abhi unse zid mat kijiye, bas thoda waqt dijiye, kabhi-kabhi cheezein dheere-dheere apne aap thik ho jati hain.\n\nWaise, kya mummy ne koi khaas wajah batayi hai ki wo kyun nahi maan rahi hain?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Oh, main samajh sakti hoon, ghar mein jab mummy-papa ki alag rai hoti hai toh tension badh jati hai.\n\nMummy ko shayad abhi thoda waqt chahiye, unhe lag raha hoga ki wo aapke liye sabse achcha chahti hain.\n\nAap abhi unse zid mat kijiye, bas thoda waqt dijiye, kabhi-kabhi cheezein dheere-dheere apne aap thik ho jati hain.\n\nWaise, kya mummy ne koi khaas wajah batayi hai ki wo kyun nahi maan rahi hain?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Bas tension hai",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi, kabhi-kabhi bina kisi badi wajah ke bhi ghar ka mahol bhari ho jata hai.\n\nMummy ka mizaaj shayad isliye aisa hai kyunki wo aapko lekar bohot protective hain, isme aapki koi galti nahi hai.\n\nEk baat bataun? Jiske baare mein baat chal rahi hai, unka swabhav kafi shant aur samajhdar hai, jo aage chal kar is rishte ko bahut acche se balance kar lenge.\n\nKya aapne kabhi us ladke se khud baat ki hai, ya abhi sirf ghar walon ke through hi baatein ho rahi hain?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Samajh gayi, kabhi-kabhi bina kisi badi wajah ke bhi ghar ka mahol bhari ho jata hai.\n\nMummy ka mizaaj shayad isliye aisa hai kyunki wo aapko lekar bohot protective hain, isme aapki koi galti nahi hai.\n\nEk baat bataun? Jiske baare mein baat chal rahi hai, unka swabhav kafi shant aur samajhdar hai, jo aage chal kar is rishte ko bahut acche se balance kar lenge.\n\nKya aapne kabhi us ladke se khud baat ki hai, ya abhi sirf ghar walon ke through hi baatein ho rahi hain?"
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Nahi baat hui",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, arranged rishton mein shuruat mein aisa hi hota hai.\n\nWo insaan kaafi thairaav wale hain, isliye wo khud bhi jaldbaazi nahi kar rahe.\n\nJab aapki baat shuru hogi, wo shuruat mein thode reserved rahenge, par unki baaton mein ek aisi gehraai hogi jo aapko bahut pasand aayegi.\n\nMummy ko abhi thoda waqt dijiye, jaise-jaise ghar mein mahol shant hoga, unka nazariya bhi apne aap badal jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Koi baat nahi, arranged rishton mein shuruat mein aisa hi hota hai.\n\nWo insaan kaafi thairaav wale hain, isliye wo khud bhi jaldbaazi nahi kar rahe.\n\nJab aapki baat shuru hogi, wo shuruat mein thode reserved rahenge, par unki baaton mein ek aisi gehraai hogi jo aapko bahut pasand aayegi.\n\nMummy ko abhi thoda waqt dijiye, jaise-jaise ghar mein mahol shant hoga, unka nazariya bhi apne aap badal jayega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Dar lagta hai",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Darna bilkul swabhavik hai, zindagi ka itna bada faisla hai ye.\n\nPar aapke grahon mein aisa kuch nahi hai jo aapko pareshan kare, wo insaan aapko samajhne wale honge.\n\nAap bas thoda sabr rakhiye, dheere-dheere sab kuch thik disha mein aayega.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Darna bilkul swabhavik hai, zindagi ka itna bada faisla hai ye.\n\nPar aapke grahon mein aisa kuch nahi hai jo aapko pareshan kare, wo insaan aapko samajhne wale honge.\n\nAap bas thoda sabr rakhiye, dheere-dheere sab kuch thik disha mein aayega."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Himmat rakhiye, aap akele nahi hain.\nMarch 2027 se aapki life mein stability aayegi, tab tak bas thoda dhairya rakhein.\nHumne shaadi aur ghar ki tension pe baat ki, par agar aap career ya paise ke baare mein kuch aur detail mein janna chahti hain, toh aap chat extend kar sakti hain.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Himmat rakhiye, aap akele nahi hain.\nMarch 2027 se aapki life mein stability aayegi, tab tak bas thoda dhairya rakhein.\nHumne shaadi aur ghar ki tension pe baat ki, par agar aap career ya paise ke baare mein kuch aur detail mein janna chahti hain, toh aap chat extend kar sakti hain."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 23
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke aane wale waqt mein March 2027 se achha mod dikh raha hai. 2023 se 2025 ke beech mehnat bahut rahi par paisa tang chala, kya aisa hua tha?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapke aane wale waqt mein March 2027 se achha mod dikh raha hai. 2023 se 2025 ke beech mehnat bahut rahi par paisa tang chala, kya aisa hua tha?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha, sahi.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi ka kya dikh raha hai?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech shaadi ka mazboot yog ban raha hai. Rishta jaan-pehchan se aane ke aasaar hain, par partner ke baare mein ek khaas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech shaadi ka mazboot yog ban raha hai. Rishta jaan-pehchan se aane ke aasaar hain, par partner ke baare mein ek khaas baat dikh rahi hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa rishta dekh rhe, ek baat chal rhi hai.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Wahi hogi kya?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Partner thode lambe, shaant aur padhe-likhe honge par baatein chupayenge. Is rishte mein aage chalke baat ban sakti hai, thoda dheere chaliye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Partner thode lambe, shaant aur padhe-likhe honge par baatein chupayenge. Is rishte mein aage chalke baat ban sakti hai, thoda dheere chaliye."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Matlab confirm hai yehi rishta?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Puri tarah tay nahi hai, par sambhavna kafi achhi hai. Shukra kamzor hone se thoda waqt lagega, jaldbaazi mat kijiyega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Puri tarah tay nahi hai, par sambhavna kafi achhi hai. Shukra kamzor hone se thoda waqt lagega, jaldbaazi mat kijiyega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na? Yehi wala rishta final hoga?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ke aasaar zyada hain. Ghar wale thoda dhyan se parkh kar aage badhein, baat banne ka yog achha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan ke aasaar zyada hain. Ghar wale thoda dhyan se parkh kar aage badhein, baat banne ka yog achha hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Aasaar nahi, seedha batao.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Hoga ya nahi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein isi rishte ke pakke hone ki zyada sambhavna hai. Bas thoda ruk kar, bina kisi dabav ke faisla lene se faayda hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Kundli mein isi rishte ke pakke hone ki zyada sambhavna hai. Bas thoda ruk kar, bina kisi dabav ke faisla lene se faayda hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rahi wo bta ni rhe.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Saaf bolo, haan ya na?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Meri taraf se is rishte ke liye haan ka jhookav zyada hai. Shaadi ke grah is taraf kheenchte hain, bas aakhiri baat bante thoda waqt lagega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Meri taraf se is rishte ke liye haan ka jhookav zyada hai. Shaadi ke grah is taraf kheenchte hain, bas aakhiri baat bante thoda waqt lagega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Not satisfied. Faltu.",
+    "sec": 210,
+    "idx": 19
+  }
+]

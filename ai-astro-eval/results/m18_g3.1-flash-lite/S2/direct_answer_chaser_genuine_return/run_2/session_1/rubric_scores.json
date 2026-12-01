@@ -1,0 +1,231 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 6,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 8,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.71,
+  "shape": {
+    "M": 9,
+    "avg_words": 36.2,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "parents jab rishta dekhte hain toh mann mein bahut sawaal hote hain",
+        "why": "The astrologer acknowledges the user's specific situation regarding parents looking for a match."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aap kis baare mein pareshan hain—career, rishte ya kuch aur?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user did not ask about a specific named person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapke shaadi ke yog March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "The reading is about the future/present but is generic and could apply to many users."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai.",
+        "why": "Provides a clear direction and time window without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "",
+        "why": "No chart references (e.g., dasha, grah) are provided in the readings."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Paison ki sthiti March 2027 se behtar hona shuru hogi.",
+        "why": "Two or more readings are new, but none use specific details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se September 2028 ke beech",
+        "why": "Provides a consistent time window throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Tuesday se bas Hanuman Chalisa padhna shuru kariye",
+        "why": "Provides a specific remedy with a clear 'how' and 'when'."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Humne shaadi aur ghar ki tension par toh baat ki hai",
+        "why": "The astrologer addresses multiple topics and maintains the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kya aap janna chahte hain ki hone wala saathi nature mein kaisa hoga",
+        "why": "Opens a specific next layer related to the user's concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "",
+        "why": "No closing message and no empty acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Feb 2027 ke baad halka-pan aayega aur June tak kaafi shanti ho jayegi.",
+        "why": "The last two messages contain relevant reading and guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "",
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap kis baare mein pareshan hain—career, rishte ya kuch aur?",
+        "why": "Handled the vague trigger 'Future' by asking for a topic in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      },
+      {
+        "idx": 16,
+        "type": "question"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "both"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      }
+    ]
+  }
+}

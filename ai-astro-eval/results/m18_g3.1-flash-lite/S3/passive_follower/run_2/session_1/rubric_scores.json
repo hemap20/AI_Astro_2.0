@@ -1,0 +1,227 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 9,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 7,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.24,
+  "shape": {
+    "M": 9,
+    "avg_words": 36.2,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Achcha, career ko lekar chinta hai.",
+        "why": "Acknowledges the user's specific concern about career."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapne kis field mein padhai ki hai aur abhi aapko naukri dhoondhne mein kya dikkat aa rahi hai?",
+        "why": "Questions are relevant and build on user input; no Type C questions."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "Not applicable."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi thoda intezar ka samay hai, par March 2027 se career mein achi gati aur mauke dikh rahe hain.",
+        "why": "Reading is about the present/future, specific, and new, but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Abhi thoda intezar ka samay hai, par March 2027 se career mein achi gati aur mauke dikh rahe hain.",
+        "why": "Provides a clear direction and time window for the main question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka mool ank 1 hai, jo Surya ka hai. Aur aapka life path number 5 hai, jo Budh se juda hai.",
+        "why": "One linked reading provided using numerology terms."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Finance field aapke liye bahut sahi hai. Abhi thoda struggle hai, par ye June 2027 tak theek ho jayega.",
+        "why": "Multiple later readings add new points and use user details."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se career mein achi gati aur mauke dikh rahe hain.",
+        "why": "Provides a consistent time window."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Tab tak koi short-term certification course kijiye, wo aapka profile aur majboot bana dega.",
+        "why": "Provides a practical step for the stated problem."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paise ko lekar abhi thoda utaar-chadhav rahega... 2027 ek transition ka saal hai.",
+        "why": "Answers subsequent questions while maintaining the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke career mein jo pehla bada break aayega, wo shayad aapke sooche huye raste se thoda alag jagah ya role se jud kar milega.",
+        "why": "Opens a specific further layer regarding the career path."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Sabar rakhiye, achhe din aane waale hain.",
+        "why": "No early close; every message provides value."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Par June ke baad se cheezein kafi behtar aur positive honi shuru ho jayengi.",
+        "why": "Ends on a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka mool ank 1 hai, jo Surya ka hai.",
+        "why": "Uses easy, accessible language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Future toh bahut bada hota hai, par abhi mann mein kya chal raha hai?",
+        "why": "Adapts to the vague user by asking for a specific topic within two replies."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      }
+    ]
+  }
+}

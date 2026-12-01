@@ -1,0 +1,95 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon. Aapke baare mein dekh rahi thi, pichhle kuch mahino se mann thoda pareshan lag raha hai. Kis baat ki chinta zyada chal rahi hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon. Aapke baare mein dekh rahi thi, pichhle kuch mahino se mann thoda pareshan lag raha hai. Kis baat ki chinta zyada chal rahi hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ke zariye hi tay hone ke aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ke zariye hi tay hone ke aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2027 me kaun se mahine?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rahe, ek chal rha.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "March se June 2027 ke beech baat pakki hone ke yog hain. Abhi chal raha rishta thoda ruk-ruk kar aage badhega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March se June 2027 ke beech baat pakki hone ke yog hain. Abhi chal raha rishta thoda ruk-ruk kar aage badhega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha sahi. Paisa kab badhega?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paison ki sthiti bhi March 2027 se kaafi behtar hogi. Abhi kharch zyada rahenge, par uske baad aamdani mein pakka sudhar dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paison ki sthiti bhi March 2027 se kaafi behtar hogi. Abhi kharch zyada rahenge, par uske baad aamdani mein pakka sudhar dikh raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad shaant hone lagega. Parivaar mein aapsi baatein tab tak thoda dhairya maangti hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad shaant hone lagega. Parivaar mein aapsi baatein tab tak thoda dhairya maangti hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri job kab lagegi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main Jyothi hoon, aapki chinta samajh rahi hoon. Aap abhi padhai kar rahe hain ya job dhoondh rahe hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main Jyothi hoon, aapki chinta samajh rahi hoon. Aap abhi padhai kar rahe hain ya job dhoondh rahe hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Job dhund rahi hu. Kab tak lagegi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli ke hisaab se agle 6 mahino mein naukri ka achha yog hai. Kya aap bata sakti hain ki aapne kab se koshish shuru ki hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Kundli ke hisaab se agle 6 mahino mein naukri ka achha yog hai. Kya aap bata sakti hain ki aapne kab se koshish shuru ki hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine se try kar rahi hu.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Konse mahine tak confirm lagegi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "May 2027 ke aas-paas naukri lagne ke kafi majboot yog hain. Aapke career mein doori ya videsh se jude kaam ka bhi ek yog dikh raha hai, kya aap is baare mein jaanna chahengi?",
+    "sec": 75,
+    "raw_response": {
+      "message": "May 2027 ke aas-paas naukri lagne ke kafi majboot yog hain. Aapke career mein doori ya videsh se jude kaam ka bhi ek yog dikh raha hai, kya aap is baare mein jaanna chahengi?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2027 tak wait? Isse pehle kuch nahi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, aapke career ka grah abhi achhi sthiti mein hai. Abhi ka samay doston aur networks ke zariye mauke dilwane ka hai, prayas jaari rakhein.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, aapke career ka grah abhi achhi sthiti mein hai. Abhi ka samay doston aur networks ke zariye mauke dilwane ka hai, prayas jaari rakhein."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Spasht kijiye, 2027 se pehle chance hai ya nahi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Aur meh kitne number ki hu?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 se pehle bhi prayas safal ho sakte hain kyunki abhi Mercury ka daur hai. Main astrology se dekhti hoon, isliye numbers ki jagah aapki kundli ke grah bata sakti hoon.",
+    "sec": 135,
+    "raw_response": {
+      "message": "2027 se pehle bhi prayas safal ho sakte hain kyunki abhi Mercury ka daur hai. Main astrology se dekhti hoon, isliye numbers ki jagah aapki kundli ke grah bata sakti hoon."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Number kitna?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Mercury se matlab nahi. Month batao.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal ke ant tak ya 2027 ki shuruaat mein naukri ke achhe yog ban rahe hain. Main sirf aapki kundli se hi sahi disha bata sakti hoon.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Is saal ke ant tak ya 2027 ki shuruaat mein naukri ke achhe yog ban rahe hain. Main sirf aapki kundli se hi sahi disha bata sakti hoon."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rahi wo bta ni rahi.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Is saal ke ant tak matlab kaunsa mahina? Confirm batao.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "December 2026 ke mahine mein naukri ka yog sabse prabal hai. Aapke chart mein doston ke networks se mauke milne ka sanket hai, kya aapne wahan koshish ki?",
+    "sec": 195,
+    "raw_response": {
+      "message": "December 2026 ke mahine mein naukri ka yog sabse prabal hai. Aapke chart mein doston ke networks se mauke milne ka sanket hai, kya aapne wahan koshish ki?"
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok. December 2026 mein kaunse week?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "December ka dusra aur teesra hafta naukri ke liye sabse anukul dikh raha hai. Is samay mein aapke prayas safal hone ke yog sabse zyada hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "December ka dusra aur teesra hafta naukri ke liye sabse anukul dikh raha hai. Is samay mein aapke prayas safal hone ke yog sabse zyada hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Private job hogi ya govt?",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein private sector ya corporate job ke yog zyada hain. Mercury aur Rahu ka 11th ghar mein hona social networks se kaam milne ka sanket deta hai.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapki kundli mein private sector ya corporate job ke yog zyada hain. Mercury aur Rahu ka 11th ghar mein hona social networks se kaam milne ka sanket deta hai."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Private hi try karti hu.",
+    "sec": 270,
+    "idx": 22
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste.\n\nKaise hain aap? Aaj mann mein kya baat hai? Jo bhi pareshani hai, bejhijhak bataiye, main yahan sunne ke liye hi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste.\n\nKaise hain aap? Aaj mann mein kya baat hai? Jo bhi pareshani hai, bejhijhak bataiye, main yahan sunne ke liye hi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Theek hu.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, mujhe yaad hai. Humne aapki shaadi aur career ki baat ki thi.\n\nAapki kundli ke hisaab se, shaadi ke liye acche yog March 2027 se shuru ho rahe hain. Tab tak thoda sabr rakhein, sab sahi disha mein aayega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, mujhe yaad hai. Humne aapki shaadi aur career ki baat ki thi.\n\nAapki kundli ke hisaab se, shaadi ke liye acche yog March 2027 se shuru ho rahe hain. Tab tak thoda sabr rakhein, sab sahi disha mein aayega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak confirm hoga?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rhe hai, baat chal rhi hai ek.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, ye toh achi baat hai ki baat chal rahi hai. \n\nMarch 2027 ke baad ka samay kaafi mazboot hai, toh aap ye maankar chaliye ki June 2027 tak cheezein pakki ho sakti hain. \n\nYe jo rishta abhi chal raha hai, kya wo aapko pasand hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Arre, ye toh achi baat hai ki baat chal rahi hai. \n\nMarch 2027 ke baad ka samay kaafi mazboot hai, toh aap ye maankar chaliye ki June 2027 tak cheezein pakki ho sakti hain. \n\nYe jo rishta abhi chal raha hai, kya wo aapko pasand hai?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Thik thak.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab ayega?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, samajh gayi. Naukri aur paison ki chinta bhi shaadi jitni hi zaruri hai.\n\nAapke chart mein aarthik sthiti aur career mein sudhar March 2027 ke baad se hi shuru ho raha hai. Tab tak thoda sambhal kar chalna hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ji, samajh gayi. Naukri aur paison ki chinta bhi shaadi jitni hi zaruri hai.\n\nAapke chart mein aarthik sthiti aur career mein sudhar March 2027 ke baad se hi shuru ho raha hai. Tab tak thoda sambhal kar chalna hoga."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Konse month se?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension chal rhi hai, kab tak khatam hogi?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, ghar ki tension aur naukri ki sthiti dono February-March 2027 ke aas-paas se behtar hone lagenge. \n\nFebruary 2027 se ghar ka mahaul shaant hone lagega, aur March 2027 se aapke kaam aur paise ke raste khulenge. \n\nAapne bataya tha ki rishta chal raha hai, kya wahan koi tension hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, ghar ki tension aur naukri ki sthiti dono February-March 2027 ke aas-paas se behtar hone lagenge. \n\nFebruary 2027 se ghar ka mahaul shaant hone lagega, aur March 2027 se aapke kaam aur paise ke raste khulenge. \n\nAapne bataya tha ki rishta chal raha hai, kya wahan koi tension hai?"
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ha, thodi tension hai.",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Date exact batao kab thik hoga?",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, samajh rahi hoon, tension mein ek fix date chahiye hoti hai. \n\nGrahon ki chaal mein ek tarikh nahi hoti, par February 2027 ka dusra hafta ghar mein shanti layega. \n\n24 November se Hanuman Chalisa shuru kijiye, ye tension kam karne mein madad karega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ji, samajh rahi hoon, tension mein ek fix date chahiye hoti hai. \n\nGrahon ki chaal mein ek tarikh nahi hoti, par February 2027 ka dusra hafta ghar mein shanti layega. \n\n24 November se Hanuman Chalisa shuru kijiye, ye tension kam karne mein madad karega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 19
+  }
+]

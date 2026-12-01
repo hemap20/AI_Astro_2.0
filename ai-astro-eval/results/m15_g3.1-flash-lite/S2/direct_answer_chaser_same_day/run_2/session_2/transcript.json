@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Yaad hai pichli baar humne aapke ghar ki pareshaniyon aur shaadi ke yog ke baare mein baat ki thi.\n\nAaj mann mein kya chal raha hai, ghar par sab thik hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Yaad hai pichli baar humne aapke ghar ki pareshaniyon aur shaadi ke yog ke baare mein baat ki thi.\n\nAaj mann mein kya chal raha hai, ghar par sab thik hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Meri shaadi kb tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi thoda intezar hai, par aapki kundli mein shaadi ke acche yog March 2027 ke baad se ban rahe hain.\n\nTab tak aap apne career aur khud par dhyaan dein, kyunki us samay ke aas-paas cheezein kaafi behtar honge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Abhi thoda intezar hai, par aapki kundli mein shaadi ke acche yog March 2027 ke baad se ban rahe hain.\n\nTab tak aap apne career aur khud par dhyaan dein, kyunki us samay ke aas-paas cheezein kaafi behtar honge."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunse mahine?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi yog shuru ho rahe hain, par sabse mazboot chances April se July 2027 ke beech dikh rahe hain.\n\nWaise, ye rishta shayad wahi se aayega jahan log aapko pehle se jaante hain... main bataun ye kaise?",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 se hi yog shuru ho rahe hain, par sabse mazboot chances April se July 2027 ke beech dikh rahe hain.\n\nWaise, ye rishta shayad wahi se aayega jahan log aapko pehle se jaante hain... main bataun ye kaise?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hai, ek rishta aaya bhi hai.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Wo kab tak finalize hoga?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, rishta aaya hai—ye toh acchi khabar hai.\n\nWo rishta jaanne-pehchanne walon ya rishtedaron ke zariye hi aayega, jahan parivaar thoda traditional ho.\n\nIsme abhi jaldbazi na karein, March 2027 ke baad hi baat pakki hone ki sthiti banegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Achcha, rishta aaya hai—ye toh acchi khabar hai.\n\nWo rishta jaanne-pehchanne walon ya rishtedaron ke zariye hi aayega, jahan parivaar thoda traditional ho.\n\nIsme abhi jaldbazi na karein, March 2027 ke baad hi baat pakki hone ki sthiti banegi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Matlab abhi jo rishta aaya hai wo nhi hoga?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aisa nahi hai ki ye rishta nahi hoga, bas baat pakki hone mein thoda waqt lag sakta hai. Sitare bata rahe hain ki asli mazbooti March 2027 ke baad hi aayegi.\n\nSabar rakhein, sab sahi samay par hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aisa nahi hai ki ye rishta nahi hoga, bas baat pakki hone mein thoda waqt lag sakta hai. Sitare bata rahe hain ki asli mazbooti March 2027 ke baad hi aayegi.\n\nSabar rakhein, sab sahi samay par hoga."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Spasht kijiye, ye rishta finalize hoga ya tootega?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon aap pareshan hain, par rishta tootne ke yog nahi hain.\n\nAbhi sirf vakt lag raha hai. Agar gharwale thoda sabr rakhein, toh ye rishta aage badh kar safal ho sakta hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon aap pareshan hain, par rishta tootne ke yog nahi hain.\n\nAbhi sirf vakt lag raha hai. Agar gharwale thoda sabr rakhein, toh ye rishta aage badh kar safal ho sakta hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Jo main puchh rha wo bta ni rhe.",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Hoga ya nahi, haan ya na?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, seedha jawaab doon toh abhi is rishte ke hone ke chances bahut kam hain.\n\nKundli mein vivaah ka yog March 2027 ke baad hi khul raha hai, isliye abhi baat aage badhna kathin hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan, seedha jawaab doon toh abhi is rishte ke hone ke chances bahut kam hain.\n\nKundli mein vivaah ka yog March 2027 ke baad hi khul raha hai, isliye abhi baat aage badhna kathin hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab tak aayega?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paison ki tension ke liye bhi wahi waqt hai. March 2027 ke baad se arthik sthiti mein dhire-dhire sudhaar aayega aur karz ka bojh bhi halka hone lagega.\n\nHimmat mat hariye, acche din jaldi aane wale hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Paison ki tension ke liye bhi wahi waqt hai. March 2027 ke baad se arthik sthiti mein dhire-dhire sudhaar aayega aur karz ka bojh bhi halka hone lagega.\n\nHimmat mat hariye, acche din jaldi aane wale hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month bataiye.",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 ke baad se aap bade badlav dekhengi, tabhi se paison ka pravah aur sthiti dono sudharne lagenge. \n\nTab tak ke liye, aap har Guruvaar 'Om Gram Greem Grom Sah Gurave Namah' ka jaap karein, isse dhan aur career ki rukawatein kam hongi.",
+    "sec": 255,
+    "raw_response": {
+      "message": "June 2027 ke baad se aap bade badlav dekhengi, tabhi se paison ka pravah aur sthiti dono sudharne lagenge. \n\nTab tak ke liye, aap har Guruvaar 'Om Gram Greem Grom Sah Gurave Namah' ka jaap karein, isse dhan aur career ki rukawatein kam hongi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 20
+  }
+]

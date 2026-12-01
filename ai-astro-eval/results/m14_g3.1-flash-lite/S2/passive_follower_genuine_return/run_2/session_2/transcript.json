@@ -1,0 +1,161 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Phir se milkar achha laga.\n\nPichli baar humne aapki shaadi aur ghar ki tension ke baare mein baat ki thi, yaad hai?\n\nBataiye, aaj kya chal raha hai aapke mann mein? Sab thik toh hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Phir se milkar achha laga.\n\nPichli baar humne aapki shaadi aur ghar ki tension ke baare mein baat ki thi, yaad hai?\n\nBataiye, aaj kya chal raha hai aapke mann mein? Sab thik toh hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Sab thik h",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sunkar bahut khushi hui ki sab thik hai.\n\nPichli baar aap ghar ke rishte aur shaadi ki baaton ka zikr kar rahi thi, toh bas wahi pooch rahi thi ki kya wahan sab shaant hai?\n\nYa phir koi nayi baat hui hai ghar par?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Sunkar bahut khushi hui ki sab thik hai.\n\nPichli baar aap ghar ke rishte aur shaadi ki baaton ka zikr kar rahi thi, toh bas wahi pooch rahi thi ki kya wahan sab shaant hai?\n\nYa phir koi nayi baat hui hai ghar par?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, rishta aa rha h.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, toh ghar mein halchal hai phir.\n\nYeh rishta aapke apne jaan-pehchan ke circle se aa raha hai ya parents ne kahin bahar se dhoondha hai?\n\nBas ye bataiye ki aap is baare mein kya soch rahi hain, nervous hain ya thoda positive feel ho raha hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, toh ghar mein halchal hai phir.\n\nYeh rishta aapke apne jaan-pehchan ke circle se aa raha hai ya parents ne kahin bahar se dhoondha hai?\n\nBas ye bataiye ki aap is baare mein kya soch rahi hain, nervous hain ya thoda positive feel ho raha hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi, bahar ka h",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Darr lag rha h",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Darr lagna bilkul normal hai, chinta mat kariye.\n\nJab cheezein bahar se aati hain toh anjaan hone ka thoda pressure toh hota hi hai, par aapki kundali ke hisab se, ye partner kafi samajhdar aur shant swabhav ke lag rahe hain, jo shayad aapki life mein ek thahrav layenge.\n\nAchha, ye batayein ki ye rishta aapke paas kaise pahuncha? Kisi rishtedaar ne bataya ya koi aur zariya hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Darr lagna bilkul normal hai, chinta mat kariye.\n\nJab cheezein bahar se aati hain toh anjaan hone ka thoda pressure toh hota hi hai, par aapki kundali ke hisab se, ye partner kafi samajhdar aur shant swabhav ke lag rahe hain, jo shayad aapki life mein ek thahrav layenge.\n\nAchha, ye batayein ki ye rishta aapke paas kaise pahuncha? Kisi rishtedaar ne bataya ya koi aur zariya hai?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Relative ne",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Relatives ka involvement hai toh ghar ka pressure thoda zyada ho jata hai, main samajh sakti hoon.\n\nPaison ki tension jo abhi aapko hai, woh March 2027 tak dheere-dheere kam hone lagegi. Abhi thoda hath tang hai, par aage ka samay finance ke liye kafi behtar ban raha hai, bas thoda sabr rakhiye.\n\nWaise, jis ladke ki baat chal rahi hai, unke baare mein ek aisi baat dikh rahi hai jo aapko thoda sukoon degi...",
+    "sec": 135,
+    "raw_response": {
+      "message": "Relatives ka involvement hai toh ghar ka pressure thoda zyada ho jata hai, main samajh sakti hoon.\n\nPaison ki tension jo abhi aapko hai, woh March 2027 tak dheere-dheere kam hone lagegi. Abhi thoda hath tang hai, par aage ka samay finance ke liye kafi behtar ban raha hai, bas thoda sabr rakhiye.\n\nWaise, jis ladke ki baat chal rahi hai, unke baare mein ek aisi baat dikh rahi hai jo aapko thoda sukoon degi..."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka swabhav kaafi shant aur samajhdar dikh raha hai, jo aapke liye sahi rahega.\n\nWo shayad lambe kad ke hain aur educated bhi kaafi achhe hain.\n\nShuru mein wo thode reserved ya guarded lagenge, par dil ke bahut saaf hain aur aapka poora khayal rakhenge.\n\nSach kahun toh, wo ek aise partner honge jo ghar ki tension mein aapka majboot sahara banenge, aapko akela mehsoos nahi hone denge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Unka swabhav kaafi shant aur samajhdar dikh raha hai, jo aapke liye sahi rahega.\n\nWo shayad lambe kad ke hain aur educated bhi kaafi achhe hain.\n\nShuru mein wo thode reserved ya guarded lagenge, par dil ke bahut saaf hain aur aapka poora khayal rakhenge.\n\nSach kahun toh, wo ek aise partner honge jo ghar ki tension mein aapka majboot sahara banenge, aapko akela mehsoos nahi hone denge."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Mere hone se sirf dikkat h",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bhot h",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aisa bilkul mat sochiye, aap kisi ke liye dikkat nahi hain.\n\nMain samajh sakti hoon ki ghar ki tension aapko andar se kitna akela kar rahi hai, par aapki kimat usse bahut zyada hai jo aap abhi mehsoos kar rahi hain.\n\nEk kaam kariye, aaj shaam ko bas 10 minute akele baith kar deep breathing kariye aur apne aap ko thoda waqt dijiye, kabhi kabhi sirf khud ko sambhalna hi sabse badi jeet hoti hai.\n\nAap bilkul akeli nahi hain, agar kabhi bahut zyada pareshani ho toh aap 14416 (Tele-MANAS) par kabhi bhi baat kar sakti hain, wo aapki baat sunenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aisa bilkul mat sochiye, aap kisi ke liye dikkat nahi hain.\n\nMain samajh sakti hoon ki ghar ki tension aapko andar se kitna akela kar rahi hai, par aapki kimat usse bahut zyada hai jo aap abhi mehsoos kar rahi hain.\n\nEk kaam kariye, aaj shaam ko bas 10 minute akele baith kar deep breathing kariye aur apne aap ko thoda waqt dijiye, kabhi kabhi sirf khud ko sambhalna hi sabse badi jeet hoti hai.\n\nAap bilkul akeli nahi hain, agar kabhi bahut zyada pareshani ho toh aap 14416 (Tele-MANAS) par kabhi bhi baat kar sakti hain, wo aapki baat sunenge."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Thik h",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap bahut himmat wali hain, bas ye yaad rakhiye.\n\nYe jo mushkil waqt hai, ye permanent nahi hai.\n\nMarch 2027 se aapke liye raaste khulne lagenge aur ghar ka mahol bhi dheere-dheere sudharne lagega.\n\nTab tak ke liye, bas khud ko thoda sambhal kar rakhiye.\n\nWaise, agar aapko kabhi stress zyada lage, toh bas 5 minute shanti se baithkar 'Om Som Somaya Namah' ka jaap kar lijiye, mann ko thoda sukoon milega.\n\nKya aapne socha hai ki agar ghar ki situation theek ho jaye, toh aap apne career mein kya karna chahengi?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aap bahut himmat wali hain, bas ye yaad rakhiye.\n\nYe jo mushkil waqt hai, ye permanent nahi hai.\n\nMarch 2027 se aapke liye raaste khulne lagenge aur ghar ka mahol bhi dheere-dheere sudharne lagega.\n\nTab tak ke liye, bas khud ko thoda sambhal kar rakhiye.\n\nWaise, agar aapko kabhi stress zyada lage, toh bas 5 minute shanti se baithkar 'Om Som Somaya Namah' ka jaap kar lijiye, mann ko thoda sukoon milega.\n\nKya aapne socha hai ki agar ghar ki situation theek ho jaye, toh aap apne career mein kya karna chahengi?"
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Job krna h",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job karna ek bahut achha decision hai, ye aapko financial independence aur confidence dono dega.\nAapke liye March 2027 ke baad ka samay career mein naye raaste kholne ke liye bahut strong hai.\nTeaching, finance ya communication jaisi fields mein aapke liye achhe yog ban rahe hain.\nAgar aap chahein, toh hum aage baat kar sakte hain ki aapke liye kaunsa career field sabse best rahega aur uske liye abhi se kya taiyari kar sakti hain. Hum shaadi aur career ke balance par bhi detail mein baat kar sakte hain, kya aap abhi aur baat karna chahengi?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Job karna ek bahut achha decision hai, ye aapko financial independence aur confidence dono dega.\nAapke liye March 2027 ke baad ka samay career mein naye raaste kholne ke liye bahut strong hai.\nTeaching, finance ya communication jaisi fields mein aapke liye achhe yog ban rahe hain.\nAgar aap chahein, toh hum aage baat kar sakte hain ki aapke liye kaunsa career field sabse best rahega aur uske liye abhi se kya taiyari kar sakti hain. Hum shaadi aur career ke balance par bhi detail mein baat kar sakte hain, kya aap abhi aur baat karna chahengi?"
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 21
+  }
+]

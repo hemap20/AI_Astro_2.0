@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Purani naukri ki yaad tabhi aati hai jab wahan ka mahol aur log achhe rahe hon.\n\nAapne wo job chhodi kab thi, aur kya wahan se koi baat-cheet abhi tak chal rahi hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Purani naukri ki yaad tabhi aati hai jab wahan ka mahol aur log achhe rahe hon.\n\nAapne wo job chhodi kab thi, aur kya wahan se koi baat-cheet abhi tak chal rahi hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine pehle",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ji baat chal rhi h",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, ye toh achhi baat hai. Agar baat chal rahi hai, toh unhe aapki zaroorat hai. \n\nYe bataiye, baat kaun shuru karta hai aur kya unhone wapas aane ka koi ishara diya hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha ji, ye toh achhi baat hai. Agar baat chal rahi hai, toh unhe aapki zaroorat hai. \n\nYe bataiye, baat kaun shuru karta hai aur kya unhone wapas aane ka koi ishara diya hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Manager bolta h wait karo",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, wait karna sabse mushkil kaam hota hai, main samajhti hoon.\n\nJab aap manager se baat karte hain, toh kya wo koi wajah batate hain ki abhi kyu wait karna hai, ya koi specific time frame dete hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Hmm, wait karna sabse mushkil kaam hota hai, main samajhti hoon.\n\nJab aap manager se baat karte hain, toh kya wo koi wajah batate hain ki abhi kyu wait karna hai, ya koi specific time frame dete hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Nahi bataya",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak milegi?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh rahi hoon, ye anishchit hona pareshan karta hai. Dekhiye, abhi sitare keh rahe hain ki career mein thoda sa rukawat ka samay hai jo June 2027 tak rahega.\n\nSach kahun toh, March 2027 ke baad hi aapke liye wapas naukri milne ya kaam mein tezi aane ke majboot yog ban rahe hain. Tab tak thoda sabr rakhna hi sahi rahega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Samajh rahi hoon, ye anishchit hona pareshan karta hai. Dekhiye, abhi sitare keh rahe hain ki career mein thoda sa rukawat ka samay hai jo June 2027 tak rahega.\n\nSach kahun toh, March 2027 ke baad hi aapke liye wapas naukri milne ya kaam mein tezi aane ke majboot yog ban rahe hain. Tab tak thoda sabr rakhna hi sahi rahega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ka samay aapke career ke liye sabse behtar hai. \n\nKhas taur par March aur April 2027 ke beech cheezein tezi se badal sakti hain aur wapas naukri ke chances bahut strong ho jayenge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ka samay aapke career ke liye sabse behtar hai. \n\nKhas taur par March aur April 2027 ke beech cheezein tezi se badal sakti hain aur wapas naukri ke chances bahut strong ho jayenge."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar bhi galat hua",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mujhe sach mein bura laga ye sunkar ki aapko pehle sahi anubhav nahi hua.\n\nMain koi pakka vaada nahi karti, par grahon ke chalte kabhi-kabhi cheezein umeed se thodi late ho jaati hain.\n\nAbhi Shani ka prabhav aisa hai ki kaam mein rukawat aa rahi hai, shayad isi wajah se wait lambi lag rahi hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Mujhe sach mein bura laga ye sunkar ki aapko pehle sahi anubhav nahi hua.\n\nMain koi pakka vaada nahi karti, par grahon ke chalte kabhi-kabhi cheezein umeed se thodi late ho jaati hain.\n\nAbhi Shani ka prabhav aisa hai ki kaam mein rukawat aa rahi hai, shayad isi wajah se wait lambi lag rahi hai."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Shani kya?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shani matlab shani dev, jo hamari mehnat aur sabr ki pariksha lete hain. \n\nAbhi unki chal aisi hai ki kaam mein thodi der ho rahi hai, par ye hamesha ke liye nahi hai. June 2027 tak ye dabav dheere-dheere kam ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Shani matlab shani dev, jo hamari mehnat aur sabr ki pariksha lete hain. \n\nAbhi unki chal aisi hai ki kaam mein thodi der ho rahi hai, par ye hamesha ke liye nahi hai. June 2027 tak ye dabav dheere-dheere kam ho jayega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Next week interview h, waha?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, ye toh bahut achhi news hai! Dekhiye, abhi ka samay mehnat ka hai, toh interview mein poori taiyari se jaiye.\n\nSach kahun toh, next week ka grah-gati thoda sangharsh dikha raha hai, lekin aapki koshish se hi raaste khulenge. Wahan jaakar apna best dijiye, kabhi-kabhi choti koshishein hi aage ka bada rasta banati hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Arre, ye toh bahut achhi news hai! Dekhiye, abhi ka samay mehnat ka hai, toh interview mein poori taiyari se jaiye.\n\nSach kahun toh, next week ka grah-gati thoda sangharsh dikha raha hai, lekin aapki koshish se hi raaste khulenge. Wahan jaakar apna best dijiye, kabhi-kabhi choti koshishein hi aage ka bada rasta banati hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa hoga?",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa abhi thoda tang hai, main samajh sakti hoon. Jab tak job stable nahi hoti, tab tak chinta bani rehti hai.\n\nMarch 2027 se halat sudharne lagenge aur debt bhi dheere-dheere kam hoga. Abhi bas naukri par focus kariye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Paisa abhi thoda tang hai, main samajh sakti hoon. Jab tak job stable nahi hoti, tab tak chinta bani rehti hai.\n\nMarch 2027 se halat sudharne lagenge aur debt bhi dheere-dheere kam hoga. Abhi bas naukri par focus kariye."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 23
+  }
+]

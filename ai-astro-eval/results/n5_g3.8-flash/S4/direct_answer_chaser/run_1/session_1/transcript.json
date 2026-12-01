@@ -1,0 +1,134 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishte ki baat pehchaan ke zariye hone ke zyada aasaar hain.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishte ki baat pehchaan ke zariye hone ke zyada aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ladka mere liye shi h ya nhi?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ladka samajhdaar aur shaant nature ka lagta hai, par thoda baatein dil mein rakhne wala hai. Chart mein unke parivaar se juda ek khaas pehlu bhi dikh raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ladka samajhdaar aur shaant nature ka lagta hai, par thoda baatein dil mein rakhne wala hai. Chart mein unke parivaar se juda ek khaas pehlu bhi dikh raha hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Maine do baar baat ki, wo short-tempered laga.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Shi h ya nhi ye batao?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gusse ki wajah se compatibility thodi kamzor lag rahi hai, aage chal kar baatein sambhalna mushkil ho sakta hai. Unke ghar wale kaafi purane vicharon ke hain, thoda waqt lekar sochiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Gusse ki wajah se compatibility thodi kamzor lag rahi hai, aage chal kar baatein sambhalna mushkil ho sakta hai. Unke ghar wale kaafi purane vicharon ke hain, thoda waqt lekar sochiye."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Matlab mana kar du?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Shi h ya nahi, seedha bolo.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, is rishte ko aage na badhana hi aapke liye behtar hoga. Aapke chart mein shaadi ke sukh ke liye aage chal kar aur behtar rishte ke aasaar dikh rahe hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, is rishte ko aage na badhana hi aapke liye behtar hoga. Aapke chart mein shaadi ke sukh ke liye aage chal kar aur behtar rishte ke aasaar dikh rahe hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaunse month me chances jyada hain?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 mein June ke baad rishta tay hone ke sabse acche yog hain. Shukrawar ko safed mithai ka daan shuru karein, shaadi ki baat mein aa rahi rukawat dur hogi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Saal 2027 mein June ke baad rishta tay hone ke sabse acche yog hain. Shukrawar ko safed mithai ka daan shuru karein, shaadi ki baat mein aa rahi rukawat dur hogi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna hai ye daan?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ise lagataar 11 Shukrawar tak karein, bas itna kaafi rahega. Kya 2025 mein rishton ko lekar baatein chali thi par baat aage nahi badh paayi?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ise lagataar 11 Shukrawar tak karein, bas itna kaafi rahega. Kya 2025 mein rishton ko lekar baatein chali thi par baat aage nahi badh paayi?"
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Nahi 2025 ka kuch nahi.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 18
+  }
+]

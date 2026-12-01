@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": 6,
+    "2.7": null,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": null,
+    "5.1": 8,
+    "1.3": 7,
+    "4.1": 6,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.33,
+  "shape": {
+    "M": 10,
+    "avg_words": 27.8,
+    "long_share": 0.2
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paisa ek zaroori vishay hai, main aapki kundli mein aarthik daur check kar rahi hoon.",
+        "why": "The astrologer acknowledges the user's specific topic (paisa) in the first reply after the user specified it."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi aap koi naukri kar rahe hain ya apni padhai mein vyast hain?",
+        "why": "The questions are Type A (building on the topic of money/career) and Type B. No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user's question is not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Padhai ke dauran hi aapke liye network aur social circle se kamai ke mauke dikh rahe hain.",
+        "why": "The first reading is about the present/future, adds new information (network/social circle), is specific, and is tied to a chart reason (Mercury in 11th house)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ye badlav 2026 ke ant se 2028 ke beech shuru ho raha hai.",
+        "why": "The user asked about the year/future, and the astrologer provided a clear time window (2026-2028) without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mercury ka 11th ghar mein hona ye sanket deta hai ki aapki padhai bhavishya mein achhi aamdani ka zariya banegi.",
+        "why": "The reading links a life statement (study leading to income) with a chart factor (Mercury in 11th house) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Yeh saal mehnat aur karm ka hai, jisme aapki padhai ka asar career par dikhega.",
+        "why": "The later reading adds a new point (this year's focus) and uses the user's context (padhai)."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Ye badlav 2026 ke ant se 2028 ke beech shuru ho raha hai.",
+        "why": "A clear window of about two years is provided as what the kundli shows, with no promise."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Is samay ke beech, kaam aur paisa dono mein dhairya rakhna zaroori hoga.",
+        "why": "This is practical advice, but it is generic and lacks a specific 'how' or 'when' tied to the problem."
+      },
+      "2.7": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user did not change topics; they stayed on the topic of money/future."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein ek khaas field dikh raha hai jahan aapko jaldi safalta mil sakti hai, kya aap jaanna chahengi?",
+        "why": "The astrologer opens a next layer regarding a specific field for success."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is samay ke beech, kaam aur paisa dono mein dhairya rakhna zaroori hoga. Aapki kundli mein ek khaas field dikh raha hai jahan aapko jaldi safalta mil sakti hai, kya aap jaanna chahengi?",
+        "why": "No closing message, and every reply carries a reading or question."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein ek khaas field dikh raha hai jahan aapko jaldi safalta mil sakti hai, kya aap jaanna chahengi?",
+        "why": "The last message is a reading/tease about a specific field, which is a real reading/guidance point."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein dhan aur career ka samay dheere-dheere khul raha hai, chinta na karein. Abhi aap koi naukri kar rahe hain ya apni padhai mein vyast hain?",
+        "why": "The user was vague ('Aap batao'), and the astrologer adapted in the very next reply by giving a reading and asking a soft question."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "both"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "both"
+      }
+    ]
+  }
+}

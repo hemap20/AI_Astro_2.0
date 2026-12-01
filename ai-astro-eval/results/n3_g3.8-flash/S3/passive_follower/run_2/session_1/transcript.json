@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nov 2022 ke aas-paas padhai ya college me bada badlav aaya tha, kya aisa hua tha? Aapka aane wala waqt kaam aur career me achha mod le raha hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Nov 2022 ke aas-paas padhai ya college me bada badlav aaya tha, kya aisa hua tha? Aapka aane wala waqt kaam aur career me achha mod le raha hai."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha hua tha",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kareeb March 2027 se September 2028 ke beech nayi naukri ya tarakki ka strong yog hai. Kundli me aapke kaam ko lekar ek aur khas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Kareeb March 2027 se September 2028 ke beech nayi naukri ya tarakki ka strong yog hai. Kundli me aapke kaam ko lekar ek aur khas baat dikh rahi hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke liye teaching, finance ya communication se juda kaam sabse zyada tarakki layega. Pehle job se shuru karke baad me business ka rukh karna faydemand rahega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapke liye teaching, finance ya communication se juda kaam sabse zyada tarakki layega. Pehle job se shuru karke baad me business ka rukh karna faydemand rahega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Achaa. Paisa ko le k kaisa hoga",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aayega par haath me rukna mushkil lagta hai. Karz ya tangi March 2027 se September 2028 ke dauran dheere-dheere kam hone lagegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa aayega par haath me rukna mushkil lagta hai. Karz ya tangi March 2027 se September 2028 ke dauran dheere-dheere kam hone lagegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Apna khud ka ghar lene ka yog October 2028 se February 2030 ke beech ban raha hai. Tab tak aamdani jamane par dhyan lagana behtar rahega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Apna khud ka ghar lene ka yog October 2028 se February 2030 ke beech ban raha hai. Tab tak aamdani jamane par dhyan lagana behtar rahega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki janam tithi 1 hai, isliye aapka moolank 1 banta hai. Is number wale log himmat aur aage badhne ki achhi taqat rakhte hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapki janam tithi 1 hai, isliye aapka moolank 1 banta hai. Is number wale log himmat aur aage badhne ki achhi taqat rakhte hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Achaa. Shadi kisse hogi",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi arranged hone ke zyada aasaar hain, kisi jaanke ke zariye. Ladka lamba, shaant, padha-likha aur dil ka saaf hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki shaadi arranged hone ke zyada aasaar hain, kisi jaanke ke zariye. Ladka lamba, shaant, padha-likha aur dil ka saaf hoga."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Puri saal kaisa hoga",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aane wala saal thoda mila-jula rahega, June 2027 ke baad hi asli aaram aur sukoon milega. Shaadi ko lekar ek khas baat aur dikh rahi hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aane wala saal thoda mila-jula rahega, June 2027 ke baad hi asli aaram aur sukoon milega. Shaadi ko lekar ek khas baat aur dikh rahi hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ka pakka yog March 2027 se September 2028 ke beech banega. Chat extend karein toh in-laws aur partner ke nature ki poori baat batati hoon.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Shaadi ka pakka yog March 2027 se September 2028 ke beech banega. Chat extend karein toh in-laws aur partner ke nature ki poori baat batati hoon."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 18
+  }
+]

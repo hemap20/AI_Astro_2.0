@@ -1,0 +1,161 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. \nAap pareshan mat hoiye, main samajh sakti hoon purani jagah ki yaad aana. \nPehle ye bataiye, aap wahan se kab aur kyun nikle the? Kuch khas wajah hui thi kya?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. \nAap pareshan mat hoiye, main samajh sakti hoon purani jagah ki yaad aana. \nPehle ye bataiye, aap wahan se kab aur kyun nikle the? Kuch khas wajah hui thi kya?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine pehle, layoff hua tha.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak vaps bulayenge?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, layoff ki wajah se jana toh bohot mushkil hota hai, aapne is waqt bohot himmat dikhayi hai.\n\nPehle ye bataiye, aakhri baar unse kab baat hui thi, aur kya tab koi umeed dikhi thi?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Oh, layoff ki wajah se jana toh bohot mushkil hota hai, aapne is waqt bohot himmat dikhayi hai.\n\nPehle ye bataiye, aakhri baar unse kab baat hui thi, aur kya tab koi umeed dikhi thi?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Pichle hafte baat hui.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ji, kab tak wapas bulayenge?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Accha, pichle hafte baat hui... ye toh achi baat hai ki sampark bana hua hai.\n\nYe batayiye, us baat mein unhone kya bola? Kya unhone vacancy ki koi baat chhedi ya bas formal baat hui thi?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Accha, pichle hafte baat hui... ye toh achi baat hai ki sampark bana hua hai.\n\nYe batayiye, us baat mein unhone kya bola? Kya unhone vacancy ki koi baat chhedi ya bas formal baat hui thi?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Sidha jawab do, kab tak?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Aap bas sawal puchh rhe ho, jawab ni de rhe.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Maaf kijiyega, mera maqsad aapko pareshan karna nahi tha.\n\nSach kahun toh, purani jagah se bulawa aane ke yog kam hain. Nayi achi shuruat ke liye March 2027 ke baad ka samay behtar dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Maaf kijiyega, mera maqsad aapko pareshan karna nahi tha.\n\nSach kahun toh, purani jagah se bulawa aane ke yog kam hain. Nayi achi shuruat ke liye March 2027 ke baad ka samay behtar dikh raha hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month bata do?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se raaste khulne lagenge, par June 2027 ke baad yog sabse strong hain. \n\nTab aapko sirf ek naukri nahi, balki ek aisa role milne ki sambhavna hai jo aapki purani mehnat ko sahi pehchan dilayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se raaste khulne lagenge, par June 2027 ke baad yog sabse strong hain. \n\nTab aapko sirf ek naukri nahi, balki ek aisa role milne ki sambhavna hai jo aapki purani mehnat ko sahi pehchan dilayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi, pichli baar bhi galat hua.",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Agle hafte ek interview hai, uska kya?",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon aapka dard, jab cheezein waqt par nahi hoti toh man mein doubt aana swabhavik hai.\n\nAgle hafte ke interview ke liye, abhi grahon ki sthiti thodi struggle dikha rahi hai. Par aap apni taiyari puri rakhiye, kabhi-kabhi koshish hi naye raaste kholti hai.\n\nKya ye role wahi hai jisme aap pehle kaam karte the?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon aapka dard, jab cheezein waqt par nahi hoti toh man mein doubt aana swabhavik hai.\n\nAgle hafte ke interview ke liye, abhi grahon ki sthiti thodi struggle dikha rahi hai. Par aap apni taiyari puri rakhiye, kabhi-kabhi koshish hi naye raaste kholti hai.\n\nKya ye role wahi hai jisme aap pehle kaam karte the?"
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, dusri company hai.",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Select hounga ya nahi next week?",
+    "sec": 180,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Accha, naye company ki baat hai.\n\nSach kahun toh, is waqt grahon ki sthiti mein selection ke yog kaafi kam hain, thodi mushkil dikh rahi hai.\n\nPar aap mehnat jari rakhiye, kyonki asli badlav March 2027 se hi shuru hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Accha, naye company ki baat hai.\n\nSach kahun toh, is waqt grahon ki sthiti mein selection ke yog kaafi kam hain, thodi mushkil dikh rahi hai.\n\nPar aap mehnat jari rakhiye, kyonki asli badlav March 2027 se hi shuru hoga."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Not satisfied.",
+    "sec": 210,
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Sab golmol bata rahe ho, exact kuch nahi.",
+    "sec": 210,
+    "idx": 22
+  }
+]

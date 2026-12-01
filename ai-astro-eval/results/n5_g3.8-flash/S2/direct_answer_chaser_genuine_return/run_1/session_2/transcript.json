@@ -1,0 +1,89 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kiske baare mein jaan-na chahte hain, shaadi ya aapka kaam?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kiske baare mein jaan-na chahte hain, shaadi ya aapka kaam?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi. Kb tk hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech shaadi ka sabse pakka yog ban raha hai. Kundli mein rishta kisi parichit ke zariye aane ka sanket hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech shaadi ka sabse pakka yog ban raha hai. Kundli mein rishta kisi parichit ke zariye aane ka sanket hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me exact?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe, baat chal rhi hai.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal nahi, baat aage badhte hue April ya May 2027 mein pakki hone ke zyada asaar hain. Kundli mein unka nature kaisa dikh raha, batati hoon.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Is saal nahi, baat aage badhte hue April ya May 2027 mein pakki hone ke zyada asaar hain. Kundli mein unka nature kaisa dikh raha, batati hoon."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kabse stable hoga?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa June 2027 ke baad stable hona shuru hoga. Pichhe bataya rishta thoda gambhir aur samajhdaar insaan ka dikh raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa June 2027 ke baad stable hona shuru hoga. Pichhe bataya rishta thoda gambhir aur samajhdaar insaan ka dikh raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Shukrawar ko safed mithaai daan karna shuru kijiye, ghar mein sukoon badhega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Shukrawar ko safed mithaai daan karna shuru kijiye, ghar mein sukoon badhega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok, thanks.",
+    "sec": 150,
+    "idx": 11
+  }
+]

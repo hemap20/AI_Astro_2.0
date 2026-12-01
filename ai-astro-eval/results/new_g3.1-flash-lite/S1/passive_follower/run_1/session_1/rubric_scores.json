@@ -1,0 +1,173 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 8,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.6,
+  "shape": {
+    "M": 8,
+    "avg_words": 24.0,
+    "long_share": 0.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Purani job ke baare mein, kya aap bata sakte hain ki wo kab chhori thi?",
+        "why": "The astrologer acknowledges the user's specific question about the old job in the first reply."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kya aapne wahan se khud chhoda tha?",
+        "why": "The question builds on the user's context (leaving the job). It is Type A."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": null
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein abhi naye kaam ke yog zyada mazboot dikh rahe hain.",
+        "why": "The reading is about the present/future, new information, specific to the user's career situation, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Purani jagah wapas bulane ke yog kam hi dikh rahe hain.",
+        "why": "The astrologer gives a clear direction (unlikely) regarding the main question before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein abhi naye kaam ke yog zyada mazboot dikh rahe hain.",
+        "why": "The reading links the life situation (new job) to a chart factor (yog) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli ke hisaab se, agle 3-4 mahino mein naye kaam ke achhe yog hain.",
+        "why": "The later reading adds a new point (timing) and uses the context of the job search."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "agle 3-4 mahino mein naye kaam ke achhe yog hain",
+        "why": "A clear window is provided, and the facts remain consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": null
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein career ke grah abhi kafi sakriya hain, isliye selection ke yog achhe dikh rahe hain. ... Agle 2-3 mahino mein dhan aane ke yog kaafi mazboot dikh rahe hain.",
+        "why": "Both questions (selection and money) are answered in order without needing reminders."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "aur bhi bahut kuch dikh raha hai",
+        "why": "The astrologer does not open a specific next layer; the pointer is generic."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein career ke grah abhi kafi sakriya hain, isliye selection ke yog achhe dikh rahe hain.",
+        "why": "No closing message, and every reply carries a reading or relevant question."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agle 2-3 mahino mein dhan aane ke yog kaafi mazboot dikh rahe hain.",
+        "why": "The last message provides a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kundli mein abhi naye kaam ke yog zyada mazboot dikh rahe hain.",
+        "why": "Uses everyday language (yog, kundli) and no formal/bookish sentences."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      }
+    ]
+  }
+}

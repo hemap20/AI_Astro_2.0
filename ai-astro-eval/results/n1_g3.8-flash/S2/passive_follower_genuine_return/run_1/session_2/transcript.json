@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main aapki kundali dekh rahi hoon. Aaj kis vishay mein jaanna chahte hain, career ya rishton ke baare mein?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main aapki kundali dekh rahi hoon. Aaj kis vishay mein jaanna chahte hain, career ya rishton ke baare mein?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundali mein March 2027 se September 2028 ke beech naye kaam aur rishte ke mazboot yog ban rahe hain. Kya isi baare mein baat karni hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki kundali mein March 2027 se September 2028 ke beech naye kaam aur rishte ke mazboot yog ban rahe hain. Kya isi baare mein baat karni hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan. Shaadi.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech hai. Rishta parivaar ke kisi jaan-pehchan ke zariye hi tay hone ke aasaar hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech hai. Rishta parivaar ke kisi jaan-pehchan ke zariye hi tay hone ke aasaar hain."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha ek rishta aaya",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundali ke hisaab se partner shant aur achhi padhai wale honge. Abhi baat aage badh sakti hai, par aakhri faisla thoda ruk kar hi hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Kundali ke hisaab se partner shant aur achhi padhai wale honge. Abhi baat aage badh sakti hai, par aakhri faisla thoda ruk kar hi hoga."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kyu",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Prem aur rishte ke grah abhi thode kamzor chal rahe hain, isliye baat pakki hone mein thoda samay aur vichar lagega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Prem aur rishte ke grah abhi thode kamzor chal rahe hain, isliye baat pakki hone mein thoda samay aur vichar lagega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi bachane mein thodi dikkat rahegi, par March 2027 ke baad aamdani badhegi aur rukavat kam hogi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi bachane mein thodi dikkat rahegi, par March 2027 ke baad aamdani badhegi aur rukavat kam hogi."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere-dheere shant ho jayega. Man ki shanti ke liye Somwar ko doodh ka daan karein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere-dheere shant ho jayega. Man ki shanti ke liye Somwar ko doodh ka daan karein."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka aane wala samay aasan hoga. Career ya padhai ko lekar koi naya sawal hai aapke man mein?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapka aane wala samay aasan hoga. Career ya padhai ko lekar koi naya sawal hai aapke man mein?"
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Nahi",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Theek hai. Aapke aane wale partner ke swabhav aur parivaar ke baare mein kuch zaroori baatein hain, chat extend karein toh bataun.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Theek hai. Aapke aane wale partner ke swabhav aur parivaar ke baare mein kuch zaroori baatein hain, chat extend karein toh bataun."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

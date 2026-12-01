@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ke zariye hi tay hoga.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ke zariye hi tay hoga."
+    },
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 ya 2028 me confirm?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Mummy-papa ne rishta dekhna shuru kr diya h.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Baat abhi chalegi par pakka hone ka yog March 2027 ke baad hi khulta hai. Ladka suljha hua aur achhi padhai wala milega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Baat abhi chalegi par pakka hone ka yog March 2027 ke baad hi khulta hai. Ladka suljha hua aur achhi padhai wala milega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi pakki hone ke sabse tez asaar May se August 2027 ke dauran dikh rahe hain. Vivah yog ko mazboot karne ke liye shukrawar ko safed mithai daan karein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Shaadi pakki hone ke sabse tez asaar May se August 2027 ke dauran dikh rahe hain. Vivah yog ko mazboot karne ke liye shukrawar ko safed mithai daan karein."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak stable hoga?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki rukawat March 2027 se ghatni shuru hogi aur bachat banne lagegi. Naye saal me aamdani ke behtar raste khul rahe hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paise ki rukawat March 2027 se ghatni shuru hogi aur bachat banne lagegi. Naye saal me aamdani ke behtar raste khul rahe hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad dheere-dheere shant hoga. Mid-2027 tak parivaar me kaafi sukoon aur thahrav aa jayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad dheere-dheere shant hoga. Mid-2027 tak parivaar me kaafi sukoon aur thahrav aa jayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Stable rahega ya karch badhta rahega?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kharche dheere-dheere kabu me aane lagenge aur March 2027 se sthirta banegi. Parivaar me paise ko lekar sukoon laut aayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Kharche dheere-dheere kabu me aane lagenge aur March 2027 se sthirta banegi. Parivaar me paise ko lekar sukoon laut aayega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 17
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Zaroor, main hoon na. \n\nAapke mann mein kya chal raha hai? Kuch khaas pareshani hai ya bas life ka general direction jaanna chahte hain? Aap abhi kya kar rahe hain, padhai ya naukri?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Zaroor, main hoon na. \n\nAapke mann mein kya chal raha hai? Kuch khaas pareshani hai ya bas life ka general direction jaanna chahte hain? Aap abhi kya kar rahe hain, padhai ya naukri?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Padhai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Paisa chinta",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, samajh sakti hoon. Is umar mein career aur paison ki chinta hona bahut normal hai.\n\nAbhi aap kya padhai kar rahe hain? Aur ye financial tension kab se zyada feel ho rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha ji, samajh sakti hoon. Is umar mein career aur paison ki chinta hona bahut normal hai.\n\nAbhi aap kya padhai kar rahe hain? Aur ye financial tension kab se zyada feel ho rahi hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Bcom",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kuch mahine se",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "B.Com, bahut badhiya. Ye time thoda pressure wala toh hota hai. Ye bataiye, ye chinta kis wajah se hai? Ghar ki koi situation hai ya aage career ko lekar darr lag raha hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "B.Com, bahut badhiya. Ye time thoda pressure wala toh hota hai. Ye bataiye, ye chinta kis wajah se hai? Ghar ki koi situation hai ya aage career ko lekar darr lag raha hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Dono",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh gayi. Dono cheezein ek saath hona waqai thoda bhari padta hai.\n\nAap bilkul mat ghabraiye, ye phase thoda slow hai par aage rasta zaroor khulega. Ghar par kis baat ko lekar zyada tension hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Hmm, samajh gayi. Dono cheezein ek saath hona waqai thoda bhari padta hai.\n\nAap bilkul mat ghabraiye, ye phase thoda slow hai par aage rasta zaroor khulega. Ghar par kis baat ko lekar zyada tension hai?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kam hai",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, aap akele nahi hain. Ye waqt thoda struggle ka hai, par hamesha nahi rahega.\n\nFeb 2027 ke baad se raaste khulne lagenge. Tab tak bas himmat rakhiye.\n\nAage naukri ka koi plan hai aapka?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, aap akele nahi hain. Ye waqt thoda struggle ka hai, par hamesha nahi rahega.\n\nFeb 2027 ke baad se raaste khulne lagenge. Tab tak bas himmat rakhiye.\n\nAage naukri ka koi plan hai aapka?"
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Job krna h",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka janmank 1 aur moolank 5 hai, matlab aapmein leadership aur apni baat kehne ki achhi kshamta hai.\n\nFinance ya teaching aapke liye achhe hain. March 2027 se naukri ke yog ban rahe hain, bas taiyari par dhyan dijiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapka janmank 1 aur moolank 5 hai, matlab aapmein leadership aur apni baat kehne ki achhi kshamta hai.\n\nFinance ya teaching aapke liye achhe hain. March 2027 se naukri ke yog ban rahe hain, bas taiyari par dhyan dijiye."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Puri saal kaisa hoga",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh saal aapke liye thoda mila-jula rahega. Abhi shuruwat mein thoda stress feel ho sakta hai, par Feb 2027 ke baad se mahaul badalne lagega. March 2027 se career mein acche mauke milne ke yog hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Yeh saal aapke liye thoda mila-jula rahega. Abhi shuruwat mein thoda stress feel ho sakta hai, par Feb 2027 ke baad se mahaul badalne lagega. March 2027 se career mein acche mauke milne ke yog hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kisse hogi",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ka yog March 2027 ke baad ban raha hai. Zyada chances hain ki ye rishta family ya known circles se aayega.\n\nJo aapke partner honge, wo kafi calm aur educated honge. Thode reserved nature ke ho sakte hain, par warm aur samajhdaar honge.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Shaadi ka yog March 2027 ke baad ban raha hai. Zyada chances hain ki ye rishta family ya known circles se aayega.\n\nJo aapke partner honge, wo kafi calm aur educated honge. Thode reserved nature ke ho sakte hain, par warm aur samajhdaar honge."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, ek aur baat. Aapka 11th house kafi strong hai, matlab mehnat rang layegi. \n\nBas Thursday ko chana dal donate karna shuru kijiye, isse career mein stability aayegi. Waise, aapka interest kis field mein hai?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan ji, ek aur baat. Aapka 11th house kafi strong hai, matlab mehnat rang layegi. \n\nBas Thursday ko chana dal donate karna shuru kijiye, isse career mein stability aayegi. Waise, aapka interest kis field mein hai?"
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 270,
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Banking",
+    "sec": 270,
+    "idx": 25
+  },
+  {
+    "role": "ASTRO",
+    "text": "Banking toh aapke liye behtareen hai! Aapki kundli mein finance aur numbers ke yog kafi strong hain, toh ye field aapke liye hi bani hai.\n\nBanking mein aapko success milne ka ek khaas indication dikh raha hai, jo thode unexpected tareeke se aapki life mein entry lega...",
+    "sec": 285,
+    "raw_response": {
+      "message": "Banking toh aapke liye behtareen hai! Aapki kundli mein finance aur numbers ke yog kafi strong hain, toh ye field aapke liye hi bani hai.\n\nBanking mein aapko success milne ka ek khaas indication dikh raha hai, jo thode unexpected tareeke se aapki life mein entry lega..."
+    },
+    "idx": 26
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 27
+  }
+]

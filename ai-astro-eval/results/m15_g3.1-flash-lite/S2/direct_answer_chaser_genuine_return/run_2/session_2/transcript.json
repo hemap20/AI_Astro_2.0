@@ -1,0 +1,104 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Yaad hai humne pehle bhi baat ki thi? Kaise hain aap? \n\nBataiye, aaj kya pareshani ya sawal lekar aayi hain aap?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Yaad hai humne pehle bhi baat ki thi? Kaise hain aap? \n\nBataiye, aaj kya pareshani ya sawal lekar aayi hain aap?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Theek. Shadi kab hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ko lekar pareshan mat hoiye, sab sahi samay par hoga.\n\nAapki kundli mein shaadi ka samay March 2027 se September 2028 ke beech ban raha hai. Jo rishta abhi chal raha hai, uske final hone ke chances isi samay mein sabse strong hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ko lekar pareshan mat hoiye, sab sahi samay par hoga.\n\nAapki kundli mein shaadi ka samay March 2027 se September 2028 ke beech ban raha hai. Jo rishta abhi chal raha hai, uske final hone ke chances isi samay mein sabse strong hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2027 me kaun se mahine me pakka?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jyotish mein date toh nahi hoti, par March 2027 se grahon ki sthiti kaafi badal rahi hai.\n\nApril aur May 2027 ke mahine shaadi ki baat aage badhne ke liye kaafi acche dikh rahe hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Jyotish mein date toh nahi hoti, par March 2027 se grahon ki sthiti kaafi badal rahi hai.\n\nApril aur May 2027 ke mahine shaadi ki baat aage badhne ke liye kaafi acche dikh rahe hain."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Haan, ghar pe rishta dekh rahe hain.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar pe rishta dekh rahe hain toh ye accha hai, baat aage badhegi.\n\nPaison ki tension mat lijiye. March 2027 ke baad se aapka career aur paisa dono sambhalne lagenge. Waqt dhire-dhire badal raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ghar pe rishta dekh rahe hain toh ye accha hai, baat aage badhegi.\n\nPaison ki tension mat lijiye. March 2027 ke baad se aapka career aur paisa dono sambhalne lagenge. Waqt dhire-dhire badal raha hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 ke baad matlab? Exact month btaiye.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se grahon ki chal badal rahi hai, isliye April-May 2027 career mein naye avsar ke liye sabse best hai.\n\nAapke chart mein career ka badlav sirf salary badhne jaisa nahi, balki ek naye field mein aapki shuruat jaisa hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "March 2027 se grahon ki chal badal rahi hai, isliye April-May 2027 career mein naye avsar ke liye sabse best hai.\n\nAapke chart mein career ka badlav sirf salary badhne jaisa nahi, balki ek naye field mein aapki shuruat jaisa hoga."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension February 2027 ke baad se dheere-dheere kam hone lagegi.\n\nMid-2027 tak mahaul kaafi shant aur behtar ho jayega. Aap bas thoda aur sabr rakhiye, sab theek ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ki tension February 2027 ke baad se dheere-dheere kam hone lagegi.\n\nMid-2027 tak mahaul kaafi shant aur behtar ho jayega. Aap bas thoda aur sabr rakhiye, sab theek ho jayega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 13
+  }
+]

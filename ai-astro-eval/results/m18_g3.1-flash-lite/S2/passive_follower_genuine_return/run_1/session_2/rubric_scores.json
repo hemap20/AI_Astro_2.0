@@ -1,0 +1,191 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 9,
+    "2.3": 3,
+    "2.4": 9,
+    "2.5": 9,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.25,
+  "shape": {
+    "M": 10,
+    "avg_words": 40.3,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Hmm, samajh sakti hoon ye kitna mushkil hai. Gharwalon ka dabav aur apni chinta bohot thaka deti hai.",
+        "why": "The astrologer acknowledges the user's specific struggle with family pressure and feeling tired, and builds the next question on that."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Gharwale kya kehte hain? Kya wo aapki baat sunne ke liye tayyar hain ya wo apni baat par adey hue hain?",
+        "why": "No Type C questions. Questions are Type A (building on user's input) and Type B. At least half are Type A."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "User did not ask about a specific named person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "rishte ka sahi samay abhi thoda door hai, isliye aapka mann nahi maan raha.",
+        "why": "The reading is about the present, new to the user, specific, and tied to the user's feeling."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Paison ki tension March 2027 tak rahegi, isliye sabr rakhein. Uske baad se kaam aur paison mein achha badlav aur stability aani shuru hogi.",
+        "why": "Provides a clear direction (March 2027) and reason (implied chart/dasha) for the user's question about money."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": null,
+        "why": "No chart terms (kundli, grah, dasha, etc.) are used to explain the readings given."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Ghar ki tension bhi mid-2027 tak dhire-dhire kam ho jayegi. Abhi bas ye mushkil phase nikal raha hai.",
+        "why": "Two later readings (money, home tension) are each New and Uses details from the user's previous input."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Paison ki tension March 2027 tak rahegi... Ghar ki tension bhi mid-2027 tak dhire-dhire kam ho jayegi.",
+        "why": "Clear windows provided, consistent throughout the chat, no promises made."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Tab tak bas khud ko stress se bacha kar rakhein, jaldi koi bada faisla mat lijiye.",
+        "why": "Practical advice given for the stated problem (tension), with a clear 'how' (don't make big decisions)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Paison ki tension March 2027 tak rahegi... Ghar ki tension bhi mid-2027 tak dhire-dhire kam ho jayegi.",
+        "why": "Both questions (money and home tension) were answered fully in a logical flow."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, aapki kundli mein ek aisi khaas baat hai jo shayad aapka darr thoda kam kar de... jo insaan aage aapke jeevan mein aayenge",
+        "why": "Names a specific further thing (future partner) related to the user's concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing message, and every reply carries a reading or question."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Apne ghar ka yog 2028 se 2030 ke beech ban raha hai. Himmat mat hariye, aapki mehnat rang layegi.",
+        "why": "The last message contains a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": null,
+        "why": "No technical terms used (U=0) and no formal language (F=0)."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 23,
+        "type": "both"
+      },
+      {
+        "idx": 25,
+        "type": "reading"
+      }
+    ]
+  }
+}

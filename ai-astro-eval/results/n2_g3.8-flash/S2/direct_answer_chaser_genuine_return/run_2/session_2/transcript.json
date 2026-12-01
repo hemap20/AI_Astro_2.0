@@ -1,0 +1,89 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main aapki kundli dekh rahi hoon, 2022 ke aaspas padhai ya college mein bada badlav aaya tha na? Kis baare mein baat karni hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main aapki kundli dekh rahi hoon, 2022 ke aaspas padhai ya college mein bada badlav aaya tha na? Kis baare mein baat karni hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan. Shaadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech hai. Rishta parivaar ki pasand se tay hone ke zyada aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech hai. Rishta parivaar ki pasand se tay hone ke zyada aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar walo ne rishta dekhna shuru kiya hai, ek rishta chal raha hai abhi.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 mein April se May ke beech baat pakki hone ke sabse majboot aasaar hain. Ladka samajhdar aur shaant swabhav ka dikh raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Saal 2027 mein April se May ke beech baat pakki hone ke sabse majboot aasaar hain. Ladka samajhdar aur shaant swabhav ka dikh raha hai."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Paisa kab aayega mere paas?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa tikna aur aana March 2027 se acha shuru hoga. Abhi haath thoda tang rahega, par aage chalkar kaam se bachat badhegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa tikna aur aana March 2027 se acha shuru hoga. Abhi haath thoda tang rahega, par aage chalkar kaam se bachat badhegi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere dheere poora shant ho jayega. Mann halka rakhne ke liye Somwar ko safed cheez daan kijiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere dheere poora shant ho jayega. Mann halka rakhne ke liye Somwar ko safed cheez daan kijiye."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 11
+  }
+]

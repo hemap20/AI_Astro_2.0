@@ -1,0 +1,179 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste beta. Kaisi hain aap?\n\nAap bataiye, aaj kal mann mein kya pareshani chal rahi hai? Bas thoda khul ke bataiye, main aapki baat sunne ke liye hi baithi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste beta. Kaisi hain aap?\n\nAap bataiye, aaj kal mann mein kya pareshani chal rahi hai? Bas thoda khul ke bataiye, main aapki baat sunne ke liye hi baithi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, bilkul yaad hai mujhe. Aap shaadi ko lekar chintit hain, main samajh sakti hoon.\n\nAapke rishte ke liye yog March 2027 se kaafi majboot ban rahe hain. Tab tak thoda sabr rakhein, sab theek hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ji, bilkul yaad hai mujhe. Aap shaadi ko lekar chintit hain, main samajh sakti hoon.\n\nAapke rishte ke liye yog March 2027 se kaafi majboot ban rahe hain. Tab tak thoda sabr rakhein, sab theek hoga."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaun se mahine?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke grahon ki sthiti dekhein toh March ke end aur April ki shuruat wala samay sabse strong hai.\n\nTab tak ghar ke mahaul mein bhi thoda sukoon aane lagega, aap bas apni aur ghar walon ki chinta chhod dijiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapke grahon ki sthiti dekhein toh March ke end aur April ki shuruat wala samay sabse strong hai.\n\nTab tak ghar ke mahaul mein bhi thoda sukoon aane lagega, aap bas apni aur ghar walon ki chinta chhod dijiye."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak ayega? Job kab lagegi?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job aur paise ki sthiti bhi March 2027 se behtar hona shuru ho jayegi.\n\nAapke liye finance ya teaching fields mein kaam ke ache yog dikh rahe hain. Pareshan mat hoiye, waqt badal raha hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Job aur paise ki sthiti bhi March 2027 se behtar hona shuru ho jayegi.\n\nAapke liye finance ya teaching fields mein kaam ke ache yog dikh rahe hain. Pareshan mat hoiye, waqt badal raha hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Exact month btao job ke liye.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, March se raaste khulne lagenge, par main May 2027 ko ek bada turning point maan rahi hoon job ke liye. \n\nWaise, aapko kya lagta hai, job ka offer kahin bahar se ayega ya koi jaan-pehchan wala dilwayega? Ek cheez dikh rahi hai jo shayad aapne abhi sochi nahi hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Dekhiye, March se raaste khulne lagenge, par main May 2027 ko ek bada turning point maan rahi hoon job ke liye. \n\nWaise, aapko kya lagta hai, job ka offer kahin bahar se ayega ya koi jaan-pehchan wala dilwayega? Ek cheez dikh rahi hai jo shayad aapne abhi sochi nahi hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Pata nahi.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb khatam hogi?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap chinta mat kijiye, wo jo job ki baat thi, woh kisi jaan-pehchan wale ya purane contact ke zariye hi aane ke yog hain.\n\nAur rahi baat ghar ki, toh June 2027 ke baad mahaul mein kaafi shanti aane lagegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aap chinta mat kijiye, wo jo job ki baat thi, woh kisi jaan-pehchan wale ya purane contact ke zariye hi aane ke yog hain.\n\nAur rahi baat ghar ki, toh June 2027 ke baad mahaul mein kaafi shanti aane lagegi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein shadi fix hogi ya shadi hogi?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se aapke rishte ki baat pakki hone ke yog shuru ho rahe hain, beta. Ye wo samay hai jab rishta final ho jayega. Shadi uske kuch samay baad hi hogi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "March 2027 se aapke rishte ki baat pakki hone ke yog shuru ho rahe hain, beta. Ye wo samay hai jab rishta final ho jayega. Shadi uske kuch samay baad hi hogi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hain, ek chal bhi raha hai.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Wahi hoga kya?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ye toh achi baat hai.\n\nJo rishta abhi chal raha hai, uske yog March 2027 ke aas-paas kafi strong hain. Wahi hone ke chances zyada hain. Kya wo ladka aapke jaan-pehchan se hai?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Achcha, ye toh achi baat hai.\n\nJo rishta abhi chal raha hai, uske yog March 2027 ke aas-paas kafi strong hain. Wahi hone ke chances zyada hain. Kya wo ladka aapke jaan-pehchan se hai?"
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Door ka rishtedaar hai.",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Wahi final hoga ya koi aur aayega?",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, door ke rishtedaar hain toh ye 'known circles' wala yog hi hai jo aapki kundli mein dikh raha hai. \n\nZyaada chances usi rishte ke final hone ke hain, kyunki grah wahi disha dikha rahe hain. Isliye aap mann mein zyada confuse mat hoiye, sab sahi disha mein badh raha hai.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ji, door ke rishtedaar hain toh ye 'known circles' wala yog hi hai jo aapki kundli mein dikh raha hai. \n\nZyaada chances usi rishte ke final hone ke hain, kyunki grah wahi disha dikha rahe hain. Isliye aap mann mein zyada confuse mat hoiye, sab sahi disha mein badh raha hai."
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 24
+  }
+]

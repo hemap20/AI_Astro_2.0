@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par hath me paisa tang raha, kya aisa hua tha? Batayein, aaj kis baare me janna chahti hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. 2023 se 2025 ke beech mehnat bahut rahi par hath me paisa tang raha, kya aisa hua tha? Batayein, aaj kis baare me janna chahti hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha sahi.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Kundli me aapke hone wale pati ke baare me ek khas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Kundli me aapke hone wale pati ke baare me ek khas baat dikh rahi hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me exact?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke pati lambe, samajhdar aur shaant nature ke honge. Shaadi ka sabse pakka samay 2027 ke shuruati mahino me nikal kar aa raha hai, rishta jaan-pehchan se aayega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapke pati lambe, samajhdar aur shaant nature ke honge. Shaadi ka sabse pakka samay 2027 ke shuruati mahino me nikal kar aa raha hai, rishta jaan-pehchan se aayega."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Parents already dekh rahe hain, ek rishta chal rha hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month batao.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Current rishta finalize hone ka sabse tez yog March se May ke beech ban raha hai. Ghar walo ki baat aage badhegi, par jaldbaazi se bachein.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Current rishta finalize hone ka sabse tez yog March se May ke beech ban raha hai. Ghar walo ki baat aage badhegi, par jaldbaazi se bachein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Range mat batao. March ya April, kaunsa?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "April mahine me baat pakki hone ki sambhavna sabse zyada hai, kyunki grah ka asar tab sabse mazboot rahega. Shukrawar ko safed mithaai baantein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "April mahine me baat pakki hone ki sambhavna sabse zyada hai, kyunki grah ka asar tab sabse mazboot rahega. Shukrawar ko safed mithaai baantein."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak set hoga?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki tangi 2027 ke shuru se kam hone lagegi, aur October 2028 se February 2030 ke dauran aamdan achhi aur sthir ho jayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Paise ki tangi 2027 ke shuru se kam hone lagegi, aur October 2028 se February 2030 ke dauran aamdan achhi aur sthir ho jayegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Parivaar me ek purani baat sulajhte hi mahol kafi halka ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Parivaar me ek purani baat sulajhte hi mahol kafi halka ho jayega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 19
+  }
+]

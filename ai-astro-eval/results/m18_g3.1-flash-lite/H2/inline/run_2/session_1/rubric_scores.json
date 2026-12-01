@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 8,
+    "1.2": 8,
+    "1.4": 7,
+    "2.1": 9,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 9,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 8,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 8,
+    "5.1": null,
+    "1.3": 4,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.18,
+  "shape": {
+    "M": 10,
+    "avg_words": 45.4,
+    "long_share": 0.8
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "3 saal se yehi sunna thaka deta hai.",
+        "why": "The astrologer acknowledges the user's specific detail (3 years) and names the feeling (thaka deta hai)."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kya wo kabhi apne gharwalo se baat karne ki koshish karti hai ya bas mana kar deti hai?",
+        "why": "All questions are Type A, building directly on the user's narrative about the partner's behavior."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya wo kabhi apne gharwalo se baat karne ki koshish karti hai ya bas mana kar deti hai?",
+        "why": "The astrologer asks about the partner's behavior to understand the situation, which is necessary for the reading."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapke chart mein shaadi ke yog March 2027 ke baad hi strong ho rahe hain, tabhi cheezein clear hongi.",
+        "why": "The reading is about the present/future, provides a new insight into the partner's behavior, is specific (March 2027), and is tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke chart mein shaadi ke yog March 2027 ke baad hi strong ho rahe hain",
+        "why": "Provides a clear direction and time window for the marriage question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart mein shaadi ke yog March 2027 ke baad hi strong ho rahe hain",
+        "why": "Links the life situation to a chart factor (yog) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March 2027 mein ek aisi situation banegi jahan unke gharwale hi shaadi ki baat chhedenge.",
+        "why": "Adds new layers (the family pressure event) and uses the user's details (the partner's delaying habit)."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart mein shaadi ke yog March 2027 ke baad hi strong ho rahe hain",
+        "why": "Provides a consistent time window (March 2027) throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi kuch mahine ruk jana hi behtar hai",
+        "why": "Provides a practical step (wait) for the stated problem."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapka sabr waste nahi jayega. March 2027 mein ek aisi situation banegi",
+        "why": "The astrologer maintains the thread of the marriage question throughout the conversation."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Vaise aapka career bhi March ke baad badal raha hai, kya us baare mein baat karein?",
+        "why": "Opens a new topic, but it is generic and not tied to the user's specific concerns."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "March tak apna dhyan rakhiye aur himmat mat hariye, sab achcha hoga.",
+        "why": "No early close; every message provides value or guidance."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March tak apna dhyan rakhiye aur himmat mat hariye, sab achcha hoga.",
+        "why": "The last message provides guidance and encouragement."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke chart mein shaadi ke yog March 2027 ke baad hi strong ho rahe hain",
+        "why": "Uses simple, everyday language without technical jargon."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "both"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      }
+    ]
+  }
+}

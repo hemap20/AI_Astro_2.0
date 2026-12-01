@@ -1,0 +1,194 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe ji. Apne future mein aap kya jaanna chahengi, career ya shaadi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe ji. Apne future mein aap kya jaanna chahengi, career ya shaadi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke baare mein sochna achha hai. Kya aapki baat ghar par chal rahi hai, ya aap kisi ko pasand karti hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke baare mein sochna achha hai. Kya aapki baat ghar par chal rahi hai, ya aap kisi ko pasand karti hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale dekh rahe, ek rishta aaya hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak fix hogi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein agle 1 saal mein rishta pakka hone ka yog hai. Kya aap is rishte ko lekar khush hain ya thoda confuse hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki kundli mein agle 1 saal mein rishta pakka hone ka yog hai. Kya aap is rishte ko lekar khush hain ya thoda confuse hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Confuse hu.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak hoga exact?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Confuse hona normal hai, kyunki abhi karm ka grah thoda slow chal raha hai. Aapke chart ke anusar, mid-2027 tak rishta fix hone ka mazboot yog hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Confuse hona normal hai, kyunki abhi karm ka grah thoda slow chal raha hai. Aapke chart ke anusar, mid-2027 tak rishta fix hone ka mazboot yog hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Pehle 1 saal bola, ab 2027. Sahi kya hai?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Career aur paise ka kya scene hai?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Maafi chahti hoon, 2027 hi aapke liye shaadi ka sabse mazboot waqt hai. Ab career ki baat karein toh, kya aap abhi naukri kar rahi hain ya padhai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Maafi chahti hoon, 2027 hi aapke liye shaadi ka sabse mazboot waqt hai. Ab career ki baat karein toh, kya aap abhi naukri kar rahi hain ya padhai?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Job search.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi? Paisa kab aayega?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi Mercury ka daur hai, jo career aur network se mauke dilata hai. Apne doston aur purane contacts se baat kijiye, job milne ka yog ban raha hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi Mercury ka daur hai, jo career aur network se mauke dilata hai. Apne doston aur purane contacts se baat kijiye, job milne ka yog ban raha hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Time bataiye, kab tak lagegi?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agli 3 se 6 mahino ka samay career ke liye kafi achha hai. Isi beech aapko achhi job milne ki poori sambhavna hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Agli 3 se 6 mahino ka samay career ke liye kafi achha hai. Isi beech aapko achhi job milne ki poori sambhavna hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Konse month tak?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension bahut hai, kab tak khatam hogi?",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ya April tak job milne ke prabal yog dikh rahe hain. Ghar mein tez boli aur takraar ka daur bhi jald hi kam ho jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "March ya April tak job milne ke prabal yog dikh rahe hain. Ghar mein tez boli aur takraar ka daur bhi jald hi kam ho jayega."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi? Month bataiye.",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension mein kami aane ka yog mid-2027 ke aas-paas banta dikh raha hai. Is dauran ghar mein shanti banaye rakhne ke liye ek chota sa upay bhi hai, kya aap jaanna chahengi?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ghar ki tension mein kami aane ka yog mid-2027 ke aas-paas banta dikh raha hai. Is dauran ghar mein shanti banaye rakhne ke liye ek chota sa upay bhi hai, kya aap jaanna chahengi?"
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do, kaunsa month?",
+    "sec": 270,
+    "idx": 24
+  },
+  {
+    "role": "ASTRO",
+    "text": "June ya July 2027 tak ghar ka mahaul kaafi shaant hone lagega. Kya ab aap iske liye wo upay jaanna chahengi?",
+    "sec": 285,
+    "raw_response": {
+      "message": "June ya July 2027 tak ghar ka mahaul kaafi shaant hone lagega. Kya ab aap iske liye wo upay jaanna chahengi?"
+    },
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 300,
+    "idx": 26
+  }
+]

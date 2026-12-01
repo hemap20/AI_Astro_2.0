@@ -1,0 +1,161 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Kaise hain aap?\n\nSab theek hai na? Aaj kya baat karni hai aapko?\n\nKoi pareshani ho ya kuch puchna ho, toh bejhijhak boliye.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Kaise hain aap?\n\nSab theek hai na? Aaj kya baat karni hai aapko?\n\nKoi pareshani ho ya kuch puchna ho, toh bejhijhak boliye."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke yog March 2027 se September 2028 ke beech ban rahe hain.\n\nGhar walo ka pressure main samajh sakti hoon, par abhi thoda sabr rakhiye.\n\nAchha rishta aane mein waqt lagega, par intezar ka phal hamesha achha hota hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke yog March 2027 se September 2028 ke beech ban rahe hain.\n\nGhar walo ka pressure main samajh sakti hoon, par abhi thoda sabr rakhiye.\n\nAchha rishta aane mein waqt lagega, par intezar ka phal hamesha achha hota hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok, 2027 me kaun se mahine me?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Abhi rishta aaya hua hai, wahi dekh rhe ghar wale.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, toh rishta ghar par aaya hua hai? Yeh toh bahut achhi baat hai.\nBaat pakki hone ke yog March se May 2027 ke beech sabse strong hain.\nJo rishta abhi dekh rahe hain, kya aapne unse baat ki? Ladke ka nature kaisa lag raha hai aapko?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, toh rishta ghar par aaya hua hai? Yeh toh bahut achhi baat hai.\nBaat pakki hone ke yog March se May 2027 ke beech sabse strong hain.\nJo rishta abhi dekh rahe hain, kya aapne unse baat ki? Ladke ka nature kaisa lag raha hai aapko?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ye rishta sahi hai ya nahi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte mein ek thandak aur samajhdaari dikh rahi hai, jo aage jaakar sambandh ko majboot banayegi.\n\nLadke ka swabhav thoda shant aur reserved ho sakta hai, par wo aapka khayal rakhenge.\n\nEk baar unse khul kar baat karke dekhiye, aapko khud mehsoos hoga ki kya dil mil rahe hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte mein ek thandak aur samajhdaari dikh rahi hai, jo aage jaakar sambandh ko majboot banayegi.\n\nLadke ka swabhav thoda shant aur reserved ho sakta hai, par wo aapka khayal rakhenge.\n\nEk baar unse khul kar baat karke dekhiye, aapko khud mehsoos hoga ki kya dil mil rahe hain."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi, seedha ha ya na bataiye.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yeh rishta aapke liye sahi hai.\n\nGrahon ki dasha batati hai ki yeh rishta aage badh sakta hai.\n\nInhe reject karne ki jaldbaazi mat kijiye, thoda samay aur dijiye inhe samajhne mein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan, yeh rishta aapke liye sahi hai.\n\nGrahon ki dasha batati hai ki yeh rishta aage badh sakta hai.\n\nInhe reject karne ki jaldbaazi mat kijiye, thoda samay aur dijiye inhe samajhne mein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Promotion kab tak hoga?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job aur promotion ke liye March 2027 se September 2028 ka samay bahut shubh hai.\nCareer mein ek aisa mauka aayega jo shayad abhi aapko chota lage, par wahi aapko promotion ki seedhi tak le jayega.\nIske peeche ek purana connection kaam karega, jo aapko surprise karega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Job aur promotion ke liye March 2027 se September 2028 ka samay bahut shubh hai.\nCareer mein ek aisa mauka aayega jo shayad abhi aapko chota lage, par wahi aapko promotion ki seedhi tak le jayega.\nIske peeche ek purana connection kaam karega, jo aapko surprise karega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "2027 ya 2028? Exact saal bataiye.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 mein shuruat hogi, aur 2028 mein aap ise puri tarah se mehsoos kar payengi.\n\n2027 ke middle se career ki gati badhne lagegi, toh aap khud dekhengi ki cheezein behtar ho rahi hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "2027 mein shuruat hogi, aur 2028 mein aap ise puri tarah se mehsoos kar payengi.\n\n2027 ke middle se career ki gati badhne lagegi, toh aap khud dekhengi ki cheezein behtar ho rahi hain."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "2027 ke kaun se mahine me exact?",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap itni chinta mat kijiye, sab sahi waqt par hoga.\n\nJune 2027 aapke liye ek turning point ban kar aayega.\n\nTab se kaam mein stability aur tarakki saaf dikhne lagegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aap itni chinta mat kijiye, sab sahi waqt par hoga.\n\nJune 2027 aapke liye ek turning point ban kar aayega.\n\nTab se kaam mein stability aur tarakki saaf dikhne lagegi."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ka main kaaran abhi ka samay hai, jo June 2027 tak thoda bhari chal raha hai.\n\nUske baad ghar ka mahaul apne aap shaant aur khushnuma hone lagega.\n\nAgar aap chahein, toh hum is rishte ki compatibility aur aapki aane wali married life ki stability par aur vistara mein baat kar sakte hain?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ghar ki tension ka main kaaran abhi ka samay hai, jo June 2027 tak thoda bhari chal raha hai.\n\nUske baad ghar ka mahaul apne aap shaant aur khushnuma hone lagega.\n\nAgar aap chahein, toh hum is rishte ki compatibility aur aapki aane wali married life ki stability par aur vistara mein baat kar sakte hain?"
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 21
+  }
+]

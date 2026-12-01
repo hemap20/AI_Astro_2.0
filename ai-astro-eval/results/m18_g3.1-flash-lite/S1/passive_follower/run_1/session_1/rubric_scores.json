@@ -1,0 +1,227 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 9,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 9,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.65,
+  "shape": {
+    "M": 9,
+    "avg_words": 38.6,
+    "long_share": 0.89
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Bina galti ke nikaal diye jaana bahut takleef deta hai.",
+        "why": "The astrologer acknowledges the user's specific situation of being fired and validates their feeling."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "is company ke bare mein aapko kuch khaas pata hai ya bas apply kiya tha?",
+        "why": "All questions are Type A, building directly on the user's previous statements."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user's question is about a job, not a specific person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Par sach kahun toh, us purani jagah se phir se bulava aane ke yog kam hain.",
+        "why": "The first substantive reading is about the present/future, is specific, and is new information for the user."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "us purani jagah se phir se bulava aane ke yog kam hain.",
+        "why": "Provides a clear direction regarding the main question without needing the user to repeat it."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka communication wala grah abhi support mein hai.",
+        "why": "Links the life situation (interview) to a chart factor (communication grah) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Samay thoda mehnat wala hai, par aapki koshish bekaar nahi jayegi.",
+        "why": "Adds a new point about the upcoming interview and uses the user's detail about the interview."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Nayi shuruat ke liye March 2027 se bahut acche chances ban rahe hain.",
+        "why": "Provides a clear time window and maintains consistency throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Interview ke din ho sake toh koi hari (green) cheez saath rakhie... Ye aapki baaton mein confidence layega",
+        "why": "Tied to the cause (communication grah), includes how/when, and offers a practical step."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Agle hafte ke liye apni puri mehnat kijiye... Waise, is interview mein aapke selection ke chances ko badhane ke liye ek chhota sa yog dikh raha hai",
+        "why": "Both the job return and the new interview are addressed fully."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, is interview mein aapke selection ke chances ko badhane ke liye ek chhota sa yog dikh raha hai",
+        "why": "Opens a specific further layer regarding the interview success."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Interview ke din ho sake toh koi hari (green) cheez saath rakhiye",
+        "why": "No closing message, and every reply carries relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Interview ke din ho sake toh koi hari (green) cheez saath rakhiye",
+        "why": "The last message provides actionable guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka communication wala grah abhi support mein hai.",
+        "why": "Uses simple, everyday language without technical jargon."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Main samajh sakti hoon aapko kaisa lag raha hoga... Agar aap chahein toh hum abhi ki situation par baat kar sakte hain",
+        "why": "The astrologer accepts the user's pushback and pivots to a new approach in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "question"
+      },
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "reading"
+      },
+      {
+        "idx": 4,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "other"
+      },
+      {
+        "idx": 14,
+        "type": "both"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      }
+    ]
+  }
+}

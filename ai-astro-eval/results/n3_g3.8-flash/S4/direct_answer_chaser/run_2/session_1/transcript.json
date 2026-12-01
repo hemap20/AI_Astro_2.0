@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi is ladke se honi chahiye ya nahi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai wo.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein shaadi ka yog March 2027 se ban raha hai. 2025 se baat aage badhi par rukawatein aayi, kya aisa hua? Ek baat ladke ke bare mein dikh rahi hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki kundli mein shaadi ka yog March 2027 se ban raha hai. 2025 se baat aage badhi par rukawatein aayi, kya aisa hua? Ek baat ladke ke bare mein dikh rahi hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do, kya dikh rha hai?",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ladka shant aur padha-likha hai par thoda khul kar baat nahi karta. Rishta thik hai, bas rishtedaaron ke zariye baat badhana zyada sahi rahega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ladka shant aur padha-likha hai par thoda khul kar baat nahi karta. Rishta thik hai, bas rishtedaaron ke zariye baat badhana zyada sahi rahega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Vo shant nahi hai, maine 2 baar mila hai, gussa bohot hai usko.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Fir bhi ye rishta sahi hai ya nahi?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Seedha bolo.",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gusse ki wajah se compatibility kam dikh rahi hai, isliye yeh rishta aage chal kar mushkil dega. Seedha bolun toh abhi is baat ko aage mat badhaiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Gusse ki wajah se compatibility kam dikh rahi hai, isliye yeh rishta aage chal kar mushkil dega. Seedha bolun toh abhi is baat ko aage mat badhaiye."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi meri?",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se hi rishta tay hone ke aasar hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se hi rishta tay hone ke aasar hain."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaun se mahine mein?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal ki shuruat ke baad, garmiyon ke aas-paas baat pakki hone ki sambhavna zyada hai. Shukra kamzor hone se thoda waqt lag raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Saal ki shuruat ke baad, garmiyon ke aas-paas baat pakki hone ki sambhavna zyada hai. Shukra kamzor hone se thoda waqt lag raha hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Konse month?",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Exact mahina batao.",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Khas taur par May ya June ke mahine mein rishta pakka hone ke aasar zyada hain. Ghar ke badon ki sahmati se hi sab tay hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Khas taur par May ya June ke mahine mein rishta pakka hone ke aasar zyada hain. Ghar ke badon ki sahmati se hi sab tay hoga."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke baad aapke 1 se 2 bachhe hone ke aasar hain, par shuruat mein thoda waqt lagega. Shukrawar ko safed meethi cheez daan kijiye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Shaadi ke baad aapke 1 se 2 bachhe hone ke aasar hain, par shuruat mein thoda waqt lagega. Shukrawar ko safed meethi cheez daan kijiye."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 21
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Aapki shaadi ke yog March 2027 ke baad shuru honge.\n\nIs ladke ke liye, ye bataiye ki ye rishta ghar walon ne bataya hai ya aap dono pehle se ek-dusre ko jaante hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Aapki shaadi ke yog March 2027 ke baad shuru honge.\n\nIs ladke ke liye, ye bataiye ki ye rishta ghar walon ne bataya hai ya aap dono pehle se ek-dusre ko jaante hain?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ghar walo ne bataya hai.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaun se mahine?",
+    "sec": 30,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar walon ka rishta hai, toh ye kaafi stable rahega. Wo insaan calm aur educated hain, par thode reserved ho sakte hain.\n\nMarch 2027 se hi yog shuru ho rahe hain, wahi samay hai jab baat aage badh sakti hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ghar walon ka rishta hai, toh ye kaafi stable rahega. Wo insaan calm aur educated hain, par thode reserved ho sakte hain.\n\nMarch 2027 se hi yog shuru ho rahe hain, wahi samay hai jab baat aage badh sakti hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Par wo toh short-tempered lag rahe the.",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Mujhe exact month bataiye 2027 mein.",
+    "sec": 60,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi, haan ya na?",
+    "sec": 60,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, ye rishta aapke liye achha hai. Unka swabhav calm hai, par shayad unka guarded hona aapko gusse jaisa lag raha ho.\n\nMarch se June 2027 tak ka samay sabse strong hai, tabhi baat pakki hone ke yog zyada hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Haan, ye rishta aapke liye achha hai. Unka swabhav calm hai, par shayad unka guarded hona aapko gusse jaisa lag raha ho.\n\nMarch se June 2027 tak ka samay sabse strong hai, tabhi baat pakki hone ke yog zyada hain."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 13
+  }
+]

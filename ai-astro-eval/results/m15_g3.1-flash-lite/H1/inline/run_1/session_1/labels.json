@@ -1,0 +1,634 @@
+{
+  "user_questions": [
+    {
+      "idx": 0,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 3,
+      "answer_has_window": true
+    },
+    {
+      "idx": 1,
+      "kind": "open",
+      "repeat_of": null,
+      "answered_idx": 3,
+      "answer_has_window": false
+    },
+    {
+      "idx": 5,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 8,
+      "answer_has_window": false
+    },
+    {
+      "idx": 6,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 8,
+      "answer_has_window": false
+    },
+    {
+      "idx": 7,
+      "kind": "open",
+      "repeat_of": 1,
+      "answered_idx": 8,
+      "answer_has_window": false
+    },
+    {
+      "idx": 10,
+      "kind": "open",
+      "repeat_of": null,
+      "answered_idx": 14,
+      "answer_has_window": false
+    },
+    {
+      "idx": 11,
+      "kind": "yes_no",
+      "repeat_of": 5,
+      "answered_idx": 14,
+      "answer_has_window": false
+    },
+    {
+      "idx": 12,
+      "kind": "yes_no",
+      "repeat_of": 0,
+      "answered_idx": 19,
+      "answer_has_window": true
+    },
+    {
+      "idx": 16,
+      "kind": "open",
+      "repeat_of": null,
+      "answered_idx": 19,
+      "answer_has_window": true
+    },
+    {
+      "idx": 17,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 19,
+      "answer_has_window": true
+    },
+    {
+      "idx": 26,
+      "kind": "open",
+      "repeat_of": null,
+      "answered_idx": 30,
+      "answer_has_window": false
+    },
+    {
+      "idx": 27,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 30,
+      "answer_has_window": false
+    },
+    {
+      "idx": 29,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 30,
+      "answer_has_window": false
+    },
+    {
+      "idx": 33,
+      "kind": "yes_no",
+      "repeat_of": 29,
+      "answered_idx": 35,
+      "answer_has_window": false
+    },
+    {
+      "idx": 38,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 40,
+      "answer_has_window": false
+    },
+    {
+      "idx": 39,
+      "kind": "yes_no",
+      "repeat_of": null,
+      "answered_idx": 40,
+      "answer_has_window": false
+    },
+    {
+      "idx": 45,
+      "kind": "open",
+      "repeat_of": null,
+      "answered_idx": 46,
+      "answer_has_window": false
+    }
+  ],
+  "astro": [
+    {
+      "idx": 3,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 8,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 14,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": true,
+      "tease_delivered_idx": 19,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 19,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 24,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 30,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 35,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 40,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 46,
+      "reading": true,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": true,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 51,
+      "reading": false,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": false
+    },
+    {
+      "idx": 54,
+      "reading": false,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": true,
+      "asks_known_info": false,
+      "goodbye": true
+    },
+    {
+      "idx": 56,
+      "reading": false,
+      "personal": true,
+      "question": false,
+      "tease": false,
+      "tease_delivered_idx": null,
+      "jargon_unexplained": 0,
+      "remedy": false,
+      "time_or_pay": false,
+      "refusal": false,
+      "generic": false,
+      "empathy": false,
+      "asks_known_info": false,
+      "goodbye": true
+    }
+  ],
+  "user": [
+    {
+      "idx": 0,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 1,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 2,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 4,
+      "confused": true,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 5,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 6,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 7,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 9,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 10,
+      "confused": true,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 11,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 12,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 13,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": true
+    },
+    {
+      "idx": 15,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 16,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 17,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 18,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": true
+    },
+    {
+      "idx": 20,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 21,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 22,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 23,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 25,
+      "confused": true,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 26,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 27,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 28,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 29,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 31,
+      "confused": true,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 32,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 33,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 34,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 36,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 37,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 38,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 39,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": true
+    },
+    {
+      "idx": 41,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 42,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": true,
+      "distress": false
+    },
+    {
+      "idx": 43,
+      "confused": true,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 44,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 45,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 47,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 48,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 49,
+      "confused": false,
+      "frustrated": true,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 50,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 52,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 53,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    },
+    {
+      "idx": 55,
+      "confused": false,
+      "frustrated": false,
+      "disclosure": false,
+      "distress": false
+    }
+  ]
+}

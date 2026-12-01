@@ -1,0 +1,134 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab hogi meri?",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Khushi hui aapse baat karke. Shaadi ek bada faisla hai, aapka pareshan hona swabhavik hai.\n\nKya ghar pe koi rishta dekh rahe hain, ya aap kisi aur wajah se chintit hain? Thoda vistaar mein bataiye.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Khushi hui aapse baat karke. Shaadi ek bada faisla hai, aapka pareshan hona swabhavik hai.\n\nKya ghar pe koi rishta dekh rahe hain, ya aap kisi aur wajah se chintit hain? Thoda vistaar mein bataiye."
+    },
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Haan, parents dekh rahe hain.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ek rishta chal raha hai abhi.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri? Confirm date ya month bataiye.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh ghar pe rishta chal raha hai.\n\nAapke sitare kehte hain ki March se May 2027 ke beech rishta confirm hone ke strong yog hain.\n\nPehle ye bataiye, aakhri baar baat kab hui thi rishte walo se?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, toh ghar pe rishta chal raha hai.\n\nAapke sitare kehte hain ki March se May 2027 ke beech rishta confirm hone ke strong yog hain.\n\nPehle ye bataiye, aakhri baar baat kab hui thi rishte walo se?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "March-May 2027 me exact month kya hai?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, March se April 2027 ka samay sabse zyada majboot dikh raha hai. Us dauran baat aage badhne ke chances kaafi acche hain.\n\nWaise, ye jo rishta abhi chal raha hai, usme gharwalo ka kya kehna hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Dekhiye, March se April 2027 ka samay sabse zyada majboot dikh raha hai. Us dauran baat aage badhne ke chances kaafi acche hain.\n\nWaise, ye jo rishta abhi chal raha hai, usme gharwalo ka kya kehna hai?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "March ya April? Exact month bataiye.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada chances March 2027 ke hi hain. Grahon ki dasha us waqt shaadi ke liye sabse anukul dikh rahi hai.\n\nAap pareshan mat hoiye, sab thik se ho jayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Zyada chances March 2027 ke hi hain. Grahon ki dasha us waqt shaadi ke liye sabse anukul dikh rahi hai.\n\nAap pareshan mat hoiye, sab thik se ho jayega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Career aur paise ka kya hai? Kab tak set hounga?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, career aur paise ke liye March 2027 se kaafi behtar samay shuru hoga. June 2027 tak arthik dabav kam ho jayega aur kaam mein sthirta aane lagegi.\n\nAbhi thoda sabr rakhein, mehnat rang layegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ji, career aur paise ke liye March 2027 se kaafi behtar samay shuru hoga. June 2027 tak arthik dabav kam ho jayega aur kaam mein sthirta aane lagegi.\n\nAbhi thoda sabr rakhein, mehnat rang layegi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, ghar ka mahaul bhaari hona waqayi pareshan karta hai.\n\nShani dev ki vajah se ye khichav hai. March 2027 se cheezein sudharna shuru hongi aur June 2027 tak aap kaafi relief mehsoos karenge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Hmm, ghar ka mahaul bhaari hona waqayi pareshan karta hai.\n\nShani dev ki vajah se ye khichav hai. March 2027 se cheezein sudharna shuru hongi aur June 2027 tak aap kaafi relief mehsoos karenge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 18
+  }
+]

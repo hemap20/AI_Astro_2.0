@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kis baat ko lekar man pareshan hai, shaadi ya career?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kis baat ko lekar man pareshan hai, shaadi ya career?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, aapki patri me shaadi ka yog March 2027 se banta dikh raha hai. Rishta parivar ke zariye hi aane ke aasaar zyada hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, aapki patri me shaadi ka yog March 2027 se banta dikh raha hai. Rishta parivar ke zariye hi aane ke aasaar zyada hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha ek rishta hai",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Wo insaan shant aur padhe-likhe nature ke honge. Par abhi baat dheemi chalegi kyunki unka man thoda bandha hua lag raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Wo insaan shant aur padhe-likhe nature ke honge. Par abhi baat dheemi chalegi kyunki unka man thoda bandha hua lag raha hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Or paisa?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aane ke baad rukta nahi hai. Par March 2027 ke baad kamai me mazbooti aayegi aur purana karz ya dabav dheere-dheere kam hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa aane ke baad rukta nahi hai. Par March 2027 ke baad kamai me mazbooti aayegi aur purana karz ya dabav dheere-dheere kam hoga."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar me bhot tension h",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahol June 2027 tak dheere-dheere shaant hoga. Mangalwar se Hanuman Chalisa padhna shuru kijiye, ghar me behas kam hone lagegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka mahol June 2027 tak dheere-dheere shaant hoga. Mangalwar se Hanuman Chalisa padhna shuru kijiye, ghar me behas kam hone lagegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kareeb 2023 se 2025 ke beech me bhi mehnat zyada rahi aur paiso ki tangi mehsoos hui thi, kya aisa tha?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Kareeb 2023 se 2025 ke beech me bhi mehnat zyada rahi aur paiso ki tangi mehsoos hui thi, kya aisa tha?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ha, bhut mushkil tha",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon. Abhi February 2027 tak thoda sabr rakhiye, uske baad career aur paise dono me naya rasta khulega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajh sakti hoon. Abhi February 2027 tak thoda sabr rakhiye, uske baad career aur paise dono me naya rasta khulega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki patri me aage chal kar teaching, media ya accounts ke kaam me acchi tarakki aur fayda dikh raha hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapki patri me aage chal kar teaching, media ya accounts ke kaam me acchi tarakki aur fayda dikh raha hai."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Apna makan banane ka yog bhi aage dikhta hai. Chat ka samay poora ho raha hai, aage ki baat ke liye chat extend kar sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Apna makan banane ka yog bhi aage dikhta hai. Chat ka samay poora ho raha hai, aage ki baat ke liye chat extend kar sakte hain."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 22
+  }
+]

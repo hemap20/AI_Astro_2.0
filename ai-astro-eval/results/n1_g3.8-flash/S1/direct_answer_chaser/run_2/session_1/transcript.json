@@ -1,0 +1,149 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se bulawa aane ke aasaar kam hain. Aapke liye March 2027 se nayi jagah behtar raste khulenge.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Purani job se bulawa aane ke aasaar kam hain. Aapke liye March 2027 se nayi jagah behtar raste khulenge."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bulaya jayega ya nahi, seedha bolo.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month batao.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se wapas nahi bulaya jayega. Nayi job ke liye sabse mazboot yog March 2027 me hi ban raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Purani job se wapas nahi bulaya jayega. Nayi job ke liye sabse mazboot yog March 2027 me hi ban raha hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Pehle wali company se koi chance hi nahi hai?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji bilkul nahi, wahan se ummeed chhod dijiye. Abhi June 2027 tak rukawat hai, nayi company me hi aapka fayda hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ji bilkul nahi, wahan se ummeed chhod dijiye. Abhi June 2027 tak rukawat hai, nayi company me hi aapka fayda hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Nahi hoga matlab?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Next week interview hai, uska kya? Usme hoga?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is interview me baat ban sakti hai, par final offer aane me deri rahegi. Guru behtar banane ke liye har Guruwar chana dal daan karein.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is interview me baat ban sakti hai, par final offer aane me deri rahegi. Guru behtar banane ke liye har Guruwar chana dal daan karein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Deri matlab kitne din?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Is interview me confirm selection hoga ya nahi?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Selection hone ke aache aasaar hain, par final joining aane me 2 se 3 mahine lagenge. Faisla aane me thoda waqt zaroor lagega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Selection hone ke aache aasaar hain, par final joining aane me 2 se 3 mahine lagenge. Faisla aane me thoda waqt zaroor lagega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Selection confirm hoga ya nahi, yes ya no?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Seedha kahoongi, haan, selection ke pakke yog hain. Bas joining process aage khinchega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Seedha kahoongi, haan, selection ke pakke yog hain. Bas joining process aage khinchega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi, pichli baar bhi galat hua.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Joining confirm kab tak hogi?",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main aapki pareshani samajh sakti hoon. Chart ke hisaab se joining February 2027 tak hi confirm ho payegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main aapki pareshani samajh sakti hoon. Chart ke hisaab se joining February 2027 tak hi confirm ho payegi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 20
+  }
+]

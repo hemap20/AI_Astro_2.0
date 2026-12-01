@@ -1,0 +1,146 @@
+[
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi, specific year batao.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi career mein thoda heavy time hai, isliye naukri mein rukawat hai. 2027 ke March se 2028 ke September tak acche mauke banenge. 2027 ka saal career mein nayi shuruat ke liye sabse strong hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Abhi career mein thoda heavy time hai, isliye naukri mein rukawat hai. 2027 ke March se 2028 ke September tak acche mauke banenge. 2027 ka saal career mein nayi shuruat ke liye sabse strong hai."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "2027 March me exact month btaiye.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 ke end tak ka time career ke liye sabse strong hai. Is waqt se cheezein track par aane lagengi aur naye raste khulenge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 ke end tak ka time career ke liye sabse strong hai. Is waqt se cheezein track par aane lagengi aur naye raste khulenge."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa haath mein rukna 2027 ke March se shuru hoga. Jab career track par aayega, tabhi aapke debt bhi kam hone lagenge aur financial tension mein kaafi sukoon milega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Paisa haath mein rukna 2027 ke March se shuru hoga. Jab career track par aayega, tabhi aapke debt bhi kam hone lagenge aur financial tension mein kaafi sukoon milega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Puri saal kaisa hoga 2025 mere liye?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "2025 aapke liye kaafi mehnat bhara saal raha hoga. Uss waqt kaam mein bahut zor lagana pada aur paison ko lekar bhi tangi mehsoos hui hogi. Career mein bhi kaafi stress aur dheemi raftaar rahi hogi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "2025 aapke liye kaafi mehnat bhara saal raha hoga. Uss waqt kaam mein bahut zor lagana pada aur paison ko lekar bhi tangi mehsoos hui hogi. Career mein bhi kaafi stress aur dheemi raftaar rahi hogi."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Abhi bache hue mahine kaise rahenge?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi ye saal khatam hone tak ka time thoda heavy hai, thoda stress aur gussa aa sakta hai. Ye waqt 'sahi' se zyada 'sabr' rakhne ka hai, toh koi bhi bada faisla lene se abhi bachiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Abhi ye saal khatam hone tak ka time thoda heavy hai, thoda stress aur gussa aa sakta hai. Ye waqt 'sahi' se zyada 'sabr' rakhne ka hai, toh koi bhi bada faisla lene se abhi bachiye."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka number 9 hai, jiska swami Mangal hai. Isiliye aapke andar energy aur thoda gussa dono zyada hai, aur aap aksar cheezein jaldi aur perfect chahti hain, jo kabhi-kabhi aapko hi pareshan karta hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapka number 9 hai, jiska swami Mangal hai. Isiliye aapke andar energy aur thoda gussa dono zyada hai, aur aap aksar cheezein jaldi aur perfect chahti hain, jo kabhi-kabhi aapko hi pareshan karta hai."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi?",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke liye pehla accha mauka March 2027 se September 2028 ke beech hai. Is dauran rishte ki baat pakki hone ke yog zyada hain, aur rishta kisi jaani-pehchani jagah se hi aane ke chances hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Shaadi ke liye pehla accha mauka March 2027 se September 2028 ke beech hai. Is dauran rishte ki baat pakki hone ke yog zyada hain, aur rishta kisi jaani-pehchani jagah se hi aane ke chances hain."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me pakka hai?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "May 2027 ke aas-paas ka samay shaadi ke liye sabse zyada favourable hai. Us waqt grahon ka asar aisa hai ki rishta pakka hone aur baat aage badhne ke chances kaafi strong hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "May 2027 ke aas-paas ka samay shaadi ke liye sabse zyada favourable hai. Us waqt grahon ka asar aisa hai ki rishta pakka hone aur baat aage badhne ke chances kaafi strong hain."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 19
+  }
+]

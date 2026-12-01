@@ -1,0 +1,170 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon. Aapke Nandyal se baat karke bahut achha laga. Main samajh sakti hoon ki aap shayad kuch pareshani mein hain. Kya aap mujhe bata sakte hain ki aaj aapke mann mein kya chinta hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon. Aapke Nandyal se baat karke bahut achha laga. Main samajh sakti hoon ki aap shayad kuch pareshani mein hain. Kya aap mujhe bata sakte hain ki aaj aapke mann mein kya chinta hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, bilkul! Aapki kundali mein abhi Shani ka prabhav hai, jisse ghar mein thodi tension aur deri hai. June 2027 tak ye shaanti ho jayegi. Kya aap shaadi ya career ke baare mein jan-na chahte hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, bilkul! Aapki kundali mein abhi Shani ka prabhav hai, jisse ghar mein thodi tension aur deri hai. June 2027 tak ye shaanti ho jayegi. Kya aap shaadi ya career ke baare mein jan-na chahte hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundali ke hisaab se, shaadi ke yog March 2027 se September 2028 ke beech ban rahe hain. Shukra thoda kamzor hai, isliye abhi thodi deri lag rahi hai, par ye waqt aapke liye behtar rahega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki kundali ke hisaab se, shaadi ke yog March 2027 se September 2028 ke beech ban rahe hain. Shukra thoda kamzor hai, isliye abhi thodi deri lag rahi hai, par ye waqt aapke liye behtar rahega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me exact?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Exact mahina batana mushkil hai, par March 2027 se grahon ki sthiti badal rahi hai. Aap mid-2027 se 2028 ki shuruat tak ka samay shaadi ke yog ke liye sabse strong maniye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Exact mahina batana mushkil hai, par March 2027 se grahon ki sthiti badal rahi hai. Aap mid-2027 se 2028 ki shuruat tak ka samay shaadi ke yog ke liye sabse strong maniye."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Mid 2027 matlab exact kaunsa month?",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "June se August 2027 ka samay sabse strong hai. Is waqt aapke yog kaafi achhe ban rahe hain. Kya aap chahenge ki main aapke hone wale jeevansathi ke swabhav ke baare mein bataun?",
+    "sec": 135,
+    "raw_response": {
+      "message": "June se August 2027 ka samay sabse strong hai. Is waqt aapke yog kaafi achhe ban rahe hain. Kya aap chahenge ki main aapke hone wale jeevansathi ke swabhav ke baare mein bataun?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Abhi ghar wale rishta dekh rhe, baat chal rhi hai",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon. Abhi jo rishte ki baat chal rahi hai, usmein grahon ki sthiti se thodi confusion aur deri dikh rahi hai. Baat pakki hone ke yog March 2027 ke baad hi strong honge.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Samajh sakti hoon. Abhi jo rishte ki baat chal rahi hai, usmein grahon ki sthiti se thodi confusion aur deri dikh rahi hai. Baat pakki hone ke yog March 2027 ke baad hi strong honge."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ye rishta sahi hai ya nahi?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi grah thode kamzor hain, isliye is rishte mein kaafi confusion dikh rahi hai. Mere hisaab se, abhi jaldbaazi na karein, March 2027 tak ka wait karna hi behtar rahega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Abhi grah thode kamzor hain, isliye is rishte mein kaafi confusion dikh rahi hai. Mere hisaab se, abhi jaldbaazi na karein, March 2027 tak ka wait karna hi behtar rahega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ye rishta mana kar du ya haan bolu?",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main aapko seedha mana ya haan kehne ka dabav nahi doongi, par grah abhi thoda confusion dikha rahe hain. 20 Nov se 'Om Shum Shukraya Namah' 108 baar jaap karein, isse aapko sahi faisla lene mein clarity milegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Main aapko seedha mana ya haan kehne ka dabav nahi doongi, par grah abhi thoda confusion dikha rahe hain. 20 Nov se 'Om Shum Shukraya Namah' 108 baar jaap karein, isse aapko sahi faisla lene mein clarity milegi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi, bas ye batao.",
+    "sec": 240,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Seedha kahu toh, abhi grahon mein clarity ki kami hai, isliye ye rishta aage jakar nirash kar sakta hai. Behtar hoga ki aap thoda ruk jayein aur March 2027 ka wait karein, tab sahi faisla lena aasaan hoga.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Seedha kahu toh, abhi grahon mein clarity ki kami hai, isliye ye rishta aage jakar nirash kar sakta hai. Behtar hoga ki aap thoda ruk jayein aur March 2027 ka wait karein, tab sahi faisla lena aasaan hoga."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi?",
+    "sec": 270,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke career ke liye March 2027 se September 2028 ka samay best hai. Tab Guru ki sthiti mazboot hogi, jisse job ya promotion milne ke yog hain. Waise, kya aap apna lucky gemstone janna chahti hain?",
+    "sec": 285,
+    "raw_response": {
+      "message": "Aapke career ke liye March 2027 se September 2028 ka samay best hai. Tab Guru ki sthiti mazboot hogi, jisse job ya promotion milne ke yog hain. Waise, kya aap apna lucky gemstone janna chahti hain?"
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 22
+  }
+]

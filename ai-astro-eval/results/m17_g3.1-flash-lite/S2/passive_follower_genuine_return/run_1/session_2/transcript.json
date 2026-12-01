@@ -1,0 +1,179 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaise hain aap?\n\nBataiye, aaj man mein kya baat hai? Kuch pareshani chal rahi hai kya?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaise hain aap?\n\nBataiye, aaj man mein kya baat hai? Kuch pareshani chal rahi hai kya?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Thik hu",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai mujhe. Aap ghar pe us rishte ko lekar thoda dabav mehsoos kar rahe the na?\n\nAap chinta mat kijiye, ye bas kuch mahino ki baat hai, sab dheere-dheere theek ho jayega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai mujhe. Aap ghar pe us rishte ko lekar thoda dabav mehsoos kar rahe the na?\n\nAap chinta mat kijiye, ye bas kuch mahino ki baat hai, sab dheere-dheere theek ho jayega."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rhe",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arranged rishton mein ye tension hona toh normal hai, aap ghabraiye mat.\n\nWaise, aapke liye jo jeevansathi dikh rahe hain, wo kafi samajhdaar aur shant swabhav ke hain. Aise insaan jo waqai aapko samjhenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Arranged rishton mein ye tension hona toh normal hai, aap ghabraiye mat.\n\nWaise, aapke liye jo jeevansathi dikh rahe hain, wo kafi samajhdaar aur shant swabhav ke hain. Aise insaan jo waqai aapko samjhenge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Aur paisa?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, main samajh sakti hoon, paison ki tangi se sab pareshan ho jate hain. \n\nPar aap fikr mat kijiye, March 2027 ke baad se aapke haalat sudharne lagenge. Tab tak thoda sabr rakhiye, sab sahi ho jayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, main samajh sakti hoon, paison ki tangi se sab pareshan ho jate hain. \n\nPar aap fikr mat kijiye, March 2027 ke baad se aapke haalat sudharne lagenge. Tab tak thoda sabr rakhiye, sab sahi ho jayega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension h",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, main samajh sakti hoon. Ghar ka mahaul jab aisa hota hai, toh mann bhari ho hi jata hai.\n\nThoda waqt dijiye, ye sab bas ek chhota sa phase hai jo nikal jayega. Aap bas apna dhyan rakhiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Hmm, main samajh sakti hoon. Ghar ka mahaul jab aisa hota hai, toh mann bhari ho hi jata hai.\n\nThoda waqt dijiye, ye sab bas ek chhota sa phase hai jo nikal jayega. Aap bas apna dhyan rakhiye."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Kese",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, main samajhti hoon, abhi sab bahut bhari lag raha hoga.\n\nDarasal, ghar ke badon ka nazariya tab badlega jab aapke kaam mein thodi sthirta aayegi. Aap bas thoda shant rahiye, ghar mein be-wajah bahas se bachiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, main samajhti hoon, abhi sab bahut bhari lag raha hoga.\n\nDarasal, ghar ke badon ka nazariya tab badlega jab aapke kaam mein thodi sthirta aayegi. Aap bas thoda shant rahiye, ghar mein be-wajah bahas se bachiye."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ji",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, zaroor. Ek khaas baat hai jo aapke hone wale rishte mein dikh rahi hai.\n\nWo rishta kahin door se nahi, balki aapke parivar ke kisi jan-pehchan wale zariye se hi aayega. Aur wo insaan aapke liye bahut perfect sabit ho sakte hain, bas unka ek chhota sa swabhav ka pehlu hai jo aapko shuruat mein samajhna hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ji, zaroor. Ek khaas baat hai jo aapke hone wale rishte mein dikh rahi hai.\n\nWo rishta kahin door se nahi, balki aapke parivar ke kisi jan-pehchan wale zariye se hi aayega. Aur wo insaan aapke liye bahut perfect sabit ho sakte hain, bas unka ek chhota sa swabhav ka pehlu hai jo aapko shuruat mein samajhna hoga."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Kya swabhav",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Wo insaan bahar se kaafi calm aur educated honge, par unka ek 'guarded' side hai. \n\nMatlab, wo apne jazbaat jaldi zahir nahi karenge. Unhe aapke saath khulne mein thoda waqt chahiye hoga, isliye wo shuruat mein thode reserved lagenge.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Wo insaan bahar se kaafi calm aur educated honge, par unka ek 'guarded' side hai. \n\nMatlab, wo apne jazbaat jaldi zahir nahi karenge. Unhe aapke saath khulne mein thoda waqt chahiye hoga, isliye wo shuruat mein thode reserved lagenge."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bas thoda waqt dena hoga unhe. Wo waqt ke saath aapke liye ek bada sahara banenge.\n\nHum chahein toh is rishte ki compatibility ya aapke career ke naye maukon par vistaar se baat kar sakte hain. Aap chat extend kar sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan ji, bas thoda waqt dena hoga unhe. Wo waqt ke saath aapke liye ek bada sahara banenge.\n\nHum chahein toh is rishte ki compatibility ya aapke career ke naye maukon par vistaar se baat kar sakte hain. Aap chat extend kar sakte hain."
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 24
+  }
+]

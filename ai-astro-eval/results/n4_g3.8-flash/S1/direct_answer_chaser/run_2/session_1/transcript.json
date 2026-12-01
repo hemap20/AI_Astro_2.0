@@ -1,0 +1,122 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se vapas bulava aane ke aasaar thode kam hain. Kundli mein naye kaam ke yog zyada mazboot hain, jismein ek khaas mod aane wala hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Purani job se vapas bulava aane ke aasaar thode kam hain. Kundli mein naye kaam ke yog zyada mazboot hain, jismein ek khaas mod aane wala hai."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ke beech naye kaam ya aage badhne ka behtar rasta khul raha hai. Tab tak thoda rukaav bana rahega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ke beech naye kaam ya aage badhne ka behtar rasta khul raha hai. Tab tak thoda rukaav bana rahega."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Matlab purani job nhi milegi?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Sirf purani ka batao.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Agli hafte dusri jagah interview hai.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Purani job se bulava aane ki umeed lagbhag na ke barabar hai. Aap agle hafte wale nayi jagah ke interview par hi poora dhyan lagayein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Purani job se bulava aane ki umeed lagbhag na ke barabar hai. Aap agle hafte wale nayi jagah ke interview par hi poora dhyan lagayein."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Interview clear hoga ya nahi?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Agle hafte interview clear hone ke aasaar thode dheeme hain, par baat aage badh sakti hai. Poori mehnat se dein, rasta yahin se khulega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Agle hafte interview clear hone ke aasaar thode dheeme hain, par baat aage badh sakti hai. Poori mehnat se dein, rasta yahin se khulega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Interview clear hoga ya nahi, yes ya no me bolo.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada jhukav 'no' ki taraf hai, abhi grah rukawat daal rahe hain. Par is interview se aapko aage ke liye achha rasta zaroor milega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Zyada jhukav 'no' ki taraf hai, abhi grah rukawat daal rahe hain. Par is interview se aapko aage ke liye achha rasta zaroor milega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo batate ho vesa hota nahi, pichli baar bhi galat hua.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main aapki baat samajh sakti hoon. Abhi waqt thoda uljha hua hai, isliye aage ki raah ke liye chat extend karke dekh sakte hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main aapki baat samajh sakti hoon. Abhi waqt thoda uljha hua hai, isliye aage ki raah ke liye chat extend karke dekh sakte hain."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Pehle batao, time aise hi nikal gaya.",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Extend ni karunga.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Faltu.",
+    "sec": 180,
+    "idx": 16
+  }
+]

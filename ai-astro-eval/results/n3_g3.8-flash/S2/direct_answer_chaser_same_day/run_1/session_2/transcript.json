@@ -1,0 +1,119 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi. Shadi kab tak hogi meri?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hi. Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Kya 2022 ke aaspas padhai ya college mein bada badlav aaya tha?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Hi. Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Kya 2022 ke aaspas padhai ya college mein bada badlav aaya tha?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan. Par 2027 ya 2028 me kaunsa saal?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 ke aakhiri mahino me rishta pakka hone ki zyada sambhavna hai. Rishta ghar walo ki taraf se aayega, partner kaafi suljhe aur padhe-likhe honge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "2027 ke aakhiri mahino me rishta pakka hone ki zyada sambhavna hai. Rishta ghar walo ki taraf se aayega, partner kaafi suljhe aur padhe-likhe honge."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan ghar wale dekh rahe hai, ek rishta abhi baat chal rahi hai. Wo kab tak finalize hoga?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi jo baat chal rahi hai uske finalize hone ke aasaar kam hain, baatein thodi atki rahengi. Kundli mein partner ke baare mein ek aur baat dikh rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi jo baat chal rahi hai uske finalize hone ke aasaar kam hain, baatein thodi atki rahengi. Kundli mein partner ke baare mein ek aur baat dikh rahi hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do, ye wala rishta final hoga ya nahi?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sach kahun toh is rishte ke final hone ki sambhavna bahut kam hai. Partner thode reserved honge aur baat aage badhte-badhte ruk sakti hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Sach kahun toh is rishte ke final hone ki sambhavna bahut kam hai. Partner thode reserved honge aur baat aage badhte-badhte ruk sakti hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Career mein paisa kab se aayega?",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career aur paise me badhiya sudhar June 2027 ke baad dikh raha hai. Abhi aamdani aati hai par tikti nahi, aage chalkar bachat badhegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Career aur paise me badhiya sudhar June 2027 ke baad dikh raha hai. Abhi aamdani aati hai par tikti nahi, aage chalkar bachat badhegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Mann ki shanti ke liye Somwar ko kisi zarooratmand ko doodh daan karna shuru karein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Mann ki shanti ke liye Somwar ko kisi zarooratmand ko doodh daan karna shuru karein."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h ye upaay?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ise lagataar aath Somwar karein. Isse ghar ka mahaul shant hoga aur aapka mann bhi kafi halka mehsus karega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ise lagataar aath Somwar karein. Isse ghar ka mahaul shant hoga aur aapka mann bhi kafi halka mehsus karega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 15
+  }
+]

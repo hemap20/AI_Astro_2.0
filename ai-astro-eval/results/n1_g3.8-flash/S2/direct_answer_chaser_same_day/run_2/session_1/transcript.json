@@ -1,0 +1,152 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka aane wala samay 2027 ke shuruat se kaafi sudhar dikha raha hai. Abhi thoda tehraav hai, par aage career aur paison mein achhi sthirta aayegi.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapka aane wala samay 2027 ke shuruat se kaafi sudhar dikha raha hai. Abhi thoda tehraav hai, par aage career aur paison mein achhi sthirta aayegi."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaunse month",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se September 2028 ka samay aapke liye sabse behtar khul raha hai. Isi dauran nayi naukri ya aage badhne ke pakke raaste banenge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March 2027 se September 2028 ka samay aapke liye sabse behtar khul raha hai. Isi dauran nayi naukri ya aage badhne ke pakke raaste banenge."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kb hogi meri",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se hi aage badhne ke aasaar hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se hi aage badhne ke aasaar hain."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha sahi.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Parents ne rishta dekhna shuru kiya, ek baat chal rhi hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Kya isi se shadi hogi?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte ke judne ki sambhavna achhi hai, kyunki yeh jaan-pehchaan ke zariye aaya lagta hai. Bas thoda thehraav rahega, baat pakki hone mein samay lagega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte ke judne ki sambhavna achhi hai, kyunki yeh jaan-pehchaan ke zariye aaya lagta hai. Bas thoda thehraav rahega, baat pakki hone mein samay lagega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na mein batao, isi se hogi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ki taraf aasaar zyada hain, par samne wale thode reserved hain toh baat aage badhane mein dhairya rakhna hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan ki taraf aasaar zyada hain, par samne wale thode reserved hain toh baat aage badhane mein dhairya rakhna hoga."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar me bohot tension rehti hai, kab tak thik hoga?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka yeh tanav February 2027 ke baad dheere-dheere kam hone lagega. Man ko shaant rakhne ke liye har Somwar ko 'Om Som Somaya Namah' ka jaap karein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka yeh tanav February 2027 ke baad dheere-dheere kam hone lagega. Man ko shaant rakhne ke liye har Somwar ko 'Om Som Somaya Namah' ka jaap karein."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h yeh upaay?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ise agle teen se chaar mahine tak niyamit karein. Isse ghar ka mahaul aur aapka man dono halka mehsoos karenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ise agle teen se chaar mahine tak niyamit karein. Isse ghar ka mahaul aur aapka man dono halka mehsoos karenge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Man halka rakhiye, sab theek hoga. Career ya shaadi ko lekar koi aur sawaal hai aapka?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Man halka rakhiye, sab theek hoga. Career ya shaadi ko lekar koi aur sawaal hai aapka?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, bas itna hi.",
+    "sec": 240,
+    "idx": 20
+  }
+]

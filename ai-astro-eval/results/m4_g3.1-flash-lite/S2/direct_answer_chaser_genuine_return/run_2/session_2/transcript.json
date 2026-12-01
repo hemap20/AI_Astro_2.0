@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi?",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Aapki kundli dekh kar lag raha hai ki shaadi ke liye March 2027 se September 2028 ka samay sabse behtar hai. Shukra thoda weak hai, isliye abhi rishton mein deri aur confusion mehsoos ho rahi hogi.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Aapki kundli dekh kar lag raha hai ki shaadi ke liye March 2027 se September 2028 ka samay sabse behtar hai. Shukra thoda weak hai, isliye abhi rishton mein deri aur confusion mehsoos ho rahi hogi."
+    },
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaun se mahine?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "March aur April 2027 ke beech mein kaafi achhe chances ban rahe hain, kyunki tabhi se grahon ka support milna shuru ho jayega. Tab tak aap thoda dhairya rakhein, sab theek hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "March aur April 2027 ke beech mein kaafi achhe chances ban rahe hain, kyunki tabhi se grahon ka support milna shuru ho jayega. Tab tak aap thoda dhairya rakhein, sab theek hoga."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe, ek baat chal rhi hai.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jo rishta chal raha hai, usme abhi thodi clarity ki kami lag rahi hai. Paisa aur job mein badlav March 2027 se aana shuru hoga, jab career ki sthiti behtar hogi aur dhan ka aawagaman badhega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Jo rishta chal raha hai, usme abhi thodi clarity ki kami lag rahi hai. Paisa aur job mein badlav March 2027 se aana shuru hoga, jab career ki sthiti behtar hogi aur dhan ka aawagaman badhega."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month batao?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 hi sabse main mahina hai jab career mein movement dikh rahi hai. April tak aate-aate aapko koi naya rasta ya job mein badlav dikhne lagega, kyunki tab grahon ki position naye mauke dene ke liye tayyar ho rahi hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 hi sabse main mahina hai jab career mein movement dikh rahi hai. April tak aate-aate aapko koi naya rasta ya job mein badlav dikhne lagega, kyunki tab grahon ki position naye mauke dene ke liye tayyar ho rahi hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka bhari mahaul March 2027 se June 2027 ke beech dhire-dhire normal ho jayega. Shani ka asar jo abhi tension de raha hai, tab tak kafi had tak kam ho jayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka bhari mahaul March 2027 se June 2027 ke beech dhire-dhire normal ho jayega. Shani ka asar jo abhi tension de raha hai, tab tak kafi had tak kam ho jayega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Exact date batao?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Grahon ki chaal mein koi ek din nahi hota, par March 2027 ke pehle hafte se aapko ghar mein mahaul badalta hua saaf dikhayi dega. Tab tak thoda sambhal kar rahein, ye waqt jaldi nikal jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Grahon ki chaal mein koi ek din nahi hota, par March 2027 ke pehle hafte se aapko ghar mein mahaul badalta hua saaf dikhayi dega. Tab tak thoda sambhal kar rahein, ye waqt jaldi nikal jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi.",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Specific date btao.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajhti hoon aap pareshan hain, itna intezar karna mushkil hota hai. Grahon ki transit ke anusar 15 March 2027 ke aas-paas se ghar ke mahaul mein halkapan aur rahat aani chahiye.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajhti hoon aap pareshan hain, itna intezar karna mushkil hota hai. Grahon ki transit ke anusar 15 March 2027 ke aas-paas se ghar ke mahaul mein halkapan aur rahat aani chahiye."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 19
+  }
+]

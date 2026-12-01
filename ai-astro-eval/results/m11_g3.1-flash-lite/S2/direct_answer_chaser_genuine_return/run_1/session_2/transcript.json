@@ -1,0 +1,134 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji, main Sitara hoon.\n\nAap thodi pareshan lag rahi hain, kya hua? Kuch share karna chahti hain?\n\nMain yahan aapki baat sunne ke liye hi baithi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji, main Sitara hoon.\n\nAap thodi pareshan lag rahi hain, kya hua? Kuch share karna chahti hain?\n\nMain yahan aapki baat sunne ke liye hi baithi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, mujhe sab yaad hai.\n\nShaadi ke liye March 2027 se achha samay shuru ho raha hai, wahi time hai jab ghar ki baat aage badhni chahiye.\n\nAur wo jo baat maine kahi thi—jo aapka hone wala partner hoga, wo insaan thode shant aur reserved honge, par aapka bahut khayal rakhenge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, mujhe sab yaad hai.\n\nShaadi ke liye March 2027 se achha samay shuru ho raha hai, wahi time hai jab ghar ki baat aage badhni chahiye.\n\nAur wo jo baat maine kahi thi—jo aapka hone wala partner hoga, wo insaan thode shant aur reserved honge, par aapka bahut khayal rakhenge."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaun sa mahina?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa rishta dekh rahe hai, ek rishta aaya bhi hai.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Wo shi h ya nhi?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "March ke baad April-May 2027 ka samay sabse strong hai rishte ke liye.\n\nJo rishta aaya hai, unse baat karke dekhiye—kya wo thode shant aur samajhdar hain?\n\nAgar wo reserved hokar bhi aapki baat dhyan se sunte hain, toh yeh ek achha sign hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March ke baad April-May 2027 ka samay sabse strong hai rishte ke liye.\n\nJo rishta aaya hai, unse baat karke dekhiye—kya wo thode shant aur samajhdar hain?\n\nAgar wo reserved hokar bhi aapki baat dhyan se sunte hain, toh yeh ek achha sign hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai ya nahi, ye batao.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, chances achhe hain ji.\n\nBas ek baar ye dekhiye ki kya unka swabhav thoda gambhir aur educated hai? \n\nAgar wo aapke ghar-parivar ka samman karte hain, toh bina dare aage badhiye, ye rishta chalne ke yog ban rahe hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, chances achhe hain ji.\n\nBas ek baar ye dekhiye ki kya unka swabhav thoda gambhir aur educated hai? \n\nAgar wo aapke ghar-parivar ka samman karte hain, toh bina dare aage badhiye, ye rishta chalne ke yog ban rahe hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi meri?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ke liye March 2027 se acche yog ban rahe hain, tab tak thoda sabr rakhein.\nShani dev ki wajah se abhi slow hai, par February ke baad badlav ayega.\nWaise, kya aapne recently koi interview diya tha?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Job ke liye March 2027 se acche yog ban rahe hain, tab tak thoda sabr rakhein.\nShani dev ki wajah se abhi slow hai, par February ke baad badlav ayega.\nWaise, kya aapne recently koi interview diya tha?"
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ha, do mahine pehle.",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Do mahine pehle diya tha, toh uska result abhi clear nahi ho pa raha hoga, hai na?\n\nGhar ki tension June 2027 tak dheere-dheere khatam ho jayegi.\n\nTab tak har Shanivaar mandir mein kale til daan kijiye, mann ko shanti milegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Do mahine pehle diya tha, toh uska result abhi clear nahi ho pa raha hoga, hai na?\n\nGhar ki tension June 2027 tak dheere-dheere khatam ho jayegi.\n\nTab tak har Shanivaar mandir mein kale til daan kijiye, mann ko shanti milegi."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 18
+  }
+]

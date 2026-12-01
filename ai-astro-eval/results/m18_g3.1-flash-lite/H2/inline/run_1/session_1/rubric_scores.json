@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 9,
+    "1.4": 7,
+    "2.1": 9,
+    "2.2": 9,
+    "2.3": 9,
+    "2.4": 9,
+    "2.5": 9,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 9,
+    "3.2": 9,
+    "3.3": 7,
+    "4.2": 9,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 8.22,
+  "shape": {
+    "M": 10,
+    "avg_words": 42.0,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "3 saal ka waqt bahut hota hai, aapka dar aur pareshani samajh rahi hoon.",
+        "why": "The astrologer acknowledges the specific duration (3 years) and the user's feeling (dar/pareshani) and builds the reading on that."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Kya unhone koi wajah di hai ki wo time maang rahi hain, ya ghar par koi pressure hai?",
+        "why": "The question is Type A, building on the user's statement about Pooja asking for time. The answer is used later to explain the 'sthiti' (pressure)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Pooja ke liye pareshan hona swabhavik hai, yehi toh main aapke liye dekh rahi hoon.",
+        "why": "The astrologer asks about the situation regarding Pooja and uses her name throughout, though no formal birth data request was needed as the user provided the context."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Kundli mein ye dikh raha hai ki Pooja ke mann mein aapke liye feelings toh hain, par unke ghar ki sthiti filhal thodi sakht hai.",
+        "why": "The reading is about the present, adds new information (feelings exist, home situation is strict), is specific, and is tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Zyada haan, wo haan bolegi.",
+        "why": "The astrologer gives a clear direction (yes) and the reason (home pressure) before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Grahon ki sthiti batati hai ki us waqt unka darr kam hoga aur wo ghar par baat karne ki himmat juta payengi.",
+        "why": "The reading links the life situation (fear, talking to family) to the chart factor (grahon ki sthiti) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapne kaha sagai ke baad toota... us samay Rahu ki dasha shuru hui thi, isliye baat bigdi",
+        "why": "The astrologer builds depth by addressing the user's specific fears (timepass vs serious) and linking them to the chart."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein Feb 2027 ke baad halat badal rahe hain.",
+        "why": "The astrologer provides a specific window (Feb 2027) and clarifies it is 3 months away, without making a promise or guarantee."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap bas unka saath dijiye.",
+        "why": "The astrologer gives practical advice (give her confidence/support) tied to the problem (her fear/guarded nature)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Haan, shadi ke yog pure aur majboot hain. Bas dhairya rakhein, sab bahut accha hoga.",
+        "why": "The astrologer answers the main question (marriage) and the compatibility question, connecting them logically."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aap chahein toh hum is rishte ki compatibility aur aage ke safar ke baare mein thoda aur baat kar sakte hain.",
+        "why": "The astrologer opens a new layer (compatibility) that is relevant to the user's concern about the relationship's future."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Bahut accha laga sunkar ki aapko sukoon mila. Apna khayal rakhiye aur sabr rakhiye, sab bahut achha hoga. Phir milenge, namaste!",
+        "why": "The astrologer does not close early and provides value in every message until the user signals they are done."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan, shadi ke yog pure aur majboot hain. Bas dhairya rakhein, sab bahut accha hoga.",
+        "why": "The last messages provide a reassuring reading, leaving the user with a positive, concrete takeaway."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Guarded matlab wo reserved hain, situation ko lekar bahut soch-samajh kar kadam uthati hain.",
+        "why": "The astrologer uses easy language, explains terms like 'guarded', and maintains a conversational tone without formal bookish language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Timepass nahi hai, ye sirf aapka darr bol raha hai. Unka nature reserved hai, wo aapse serious hain.",
+        "why": "When the user pushes for certainty and expresses doubt ('timepass'), the astrologer accepts the pushback and gives a concrete reading in the next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "reading"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "both"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 25,
+        "type": "other"
+      },
+      {
+        "idx": 27,
+        "type": "other"
+      }
+    ]
+  }
+}

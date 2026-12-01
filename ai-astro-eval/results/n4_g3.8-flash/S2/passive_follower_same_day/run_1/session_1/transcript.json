@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career aur aage badhne ka accha yog March 2027 se September 2028 ke beech dikh raha hai. Kundli me aapke kaam se judi ek aur khas baat hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Career aur aage badhne ka accha yog March 2027 se September 2028 ke beech dikh raha hai. Kundli me aapke kaam se judi ek aur khas baat hai."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke liye teaching, finance ya communication ke kaam me sabse zyada tarakki ke yog hain. Waise 2022 ke aaspas padhai me koi bada badlav aaya tha?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapke liye teaching, finance ya communication ke kaam me sabse zyada tarakki ke yog hain. Waise 2022 ke aaspas padhai me koi bada badlav aaya tha?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi ka kya h",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ka mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walo ki pasand se rishta hone ke zyada aasaar hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Shaadi ka mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walo ki pasand se rishta hone ke zyada aasaar hain."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha, ek rishta aaya",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh rishta kafi shant aur padhe-likhe nature wale insaan ka lagta hai. Abhi baat aage badhne me thodi rukawat dikh rahi hai, jaldbaazi mat kijiyega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Yeh rishta kafi shant aur padhe-likhe nature wale insaan ka lagta hai. Abhi baat aage badhne me thodi rukawat dikh rahi hai, jaldbaazi mat kijiyega."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aayega accha par haath me rukna mushkil lagta hai. March 2027 ke baad se aarthik halat me kafi behtari aur thehrav aane lagega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paisa aayega accha par haath me rukna mushkil lagta hai. March 2027 ke baad se aarthik halat me kafi behtari aur thehrav aane lagega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension h",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 ke baad shaant hone lagega. Man ko shanti ke liye Somwar ko doodh ka daan karein, rahat milegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 ke baad shaant hone lagega. Man ko shanti ke liye Somwar ko doodh ka daan karein, rahat milegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Apna khud ka ghar banne ka yog October 2028 se February 2030 ke beech ban raha hai. Tab tak cheezein kafi behtar ho jayengi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Apna khud ka ghar banne ka yog October 2028 se February 2030 ke beech ban raha hai. Tab tak cheezein kafi behtar ho jayengi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aage chalkar job ke baad business ka bhi accha aasaar dikh raha hai. Dil me koi aur baat ya sawaal chal raha hai?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aage chalkar job ke baad business ka bhi accha aasaar dikh raha hai. Dil me koi aur baat ya sawaal chal raha hai?"
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Nhi",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli me aane wale saal ke liye ek bada badlav dikh raha hai. Chahein toh chat aage badha kar dekh sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aapki kundli me aane wale saal ke liye ek bada badlav dikh raha hai. Chahein toh chat aage badha kar dekh sakte hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 20
+  }
+]

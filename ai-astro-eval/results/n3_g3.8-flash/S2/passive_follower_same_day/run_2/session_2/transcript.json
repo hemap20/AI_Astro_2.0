@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste, bataiye aaj kis baat ko lekar man pareshan hai, career ya shaadi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste, bataiye aaj kis baat ko lekar man pareshan hai, career ya shaadi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ek rishta h",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Rishta arrange hi lag raha hai. Pichhle saal Oct 2025 ke baad se hi shaadi ki baatein shuru hui thi na? Kundali mein is rishte ko lekar ek khas baat dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Rishta arrange hi lag raha hai. Pichhle saal Oct 2025 ke baad se hi shaadi ki baatein shuru hui thi na? Kundali mein is rishte ko lekar ek khas baat dikh rahi hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ladka padha-likha, shant aur parivaar se juda hoga, par thoda reserved nature rahega. Abhi March 2027 se pehle baat pakki hone mein thodi deri dikh rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ladka padha-likha, shant aur parivaar se juda hoga, par thoda reserved nature rahega. Abhi March 2027 se pehle baat pakki hone mein thodi deri dikh rahi hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa hoga",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa theek rahega, ghar-parivaar me aamdani ki kami nahi hogi. Bas in-laws thode purane khayalat ke aur hisabi nature ke honge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa theek rahega, ghar-parivaar me aamdani ki kami nahi hogi. Bas in-laws thode purane khayalat ke aur hisabi nature ke honge."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension h",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar par gusse aur chidchidahat ka mahol rehta hai. Mangalwaar se roz Hanuman Chalisa padhiye aur lal daal daan kijiye, ghar me shanti banne lagegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar par gusse aur chidchidahat ka mahol rehta hai. Mangalwaar se roz Hanuman Chalisa padhiye aur lal daal daan kijiye, ghar me shanti banne lagegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension thoda ruk kar kam hogi, aur shaadi ke baad aapke 1-2 bachho ka yog ban raha hai. Apne kaam ko lekar kya chal raha hai abhi?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ki tension thoda ruk kar kam hogi, aur shaadi ke baad aapke 1-2 bachho ka yog ban raha hai. Apne kaam ko lekar kya chal raha hai abhi?"
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Job milegi kya",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ka yog March 2027 se strong ban raha hai, media ya tech field me achhe mauke milenge. Abhi thodi rukawat chal rahi hai, par rasta khulega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Job ka yog March 2027 se strong ban raha hai, media ya tech field me achhe mauke milenge. Abhi thodi rukawat chal rahi hai, par rasta khulega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ke chalte aage chalkar bahar jane ya shahar badalne ka bhi yog banta hai. Aapko teaching ya communication line me ruchi hai kya?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Job ke chalte aage chalkar bahar jane ya shahar badalne ka bhi yog banta hai. Aapko teaching ya communication line me ruchi hai kya?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Nahi",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, finance aur tech me bhi achha rasta hai. Chat ka samay khatam ho raha hai, aage aapka apna ghar kab banega wo dekhne ke liye chat extend karein.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Koi baat nahi, finance aur tech me bhi achha rasta hai. Chat ka samay khatam ho raha hai, aage aapka apna ghar kab banega wo dekhne ke liye chat extend karein."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 22
+  }
+]

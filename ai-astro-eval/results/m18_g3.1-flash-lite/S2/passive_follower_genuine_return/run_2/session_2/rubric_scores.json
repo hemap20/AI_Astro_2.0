@@ -1,0 +1,251 @@
+{
+  "scores": {
+    "1.1": 8,
+    "1.2": 8,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": 9,
+    "2.7": 8,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 8,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.56,
+  "shape": {
+    "M": 9,
+    "avg_words": 39.3,
+    "long_share": 0.89
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Samajh sakti hoon, ghar ka pressure sach mein bohot bhari hota hai.",
+        "why": "The astrologer acknowledges the user's feeling (pressure) and the specific detail (ghar ka pressure) shared."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kya ye tension wahi rishton ko lekar hai ya kuch aur hua hai?",
+        "why": "Both questions asked are Type A, building directly on the user's input."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user is not asking about a specific third party."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mujhe aapke sitaron mein dikh raha hai ki ye khich-taan Feb 2027 tak dhire-dhire kam hone lagegi.",
+        "why": "The reading is about the present/future, new, and specific, but lacks a chart reason in the first reading."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Mujhe aapke sitaron mein dikh raha hai ki ye khich-taan Feb 2027 tak dhire-dhire kam hone lagegi.",
+        "why": "Provides a clear direction and time window for the user's concern."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki tension aapke chart mein Shani ke prabhav se hai",
+        "why": "Links the life issue (tension) to a chart factor (Shani) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ghar ki tension aapke chart mein Shani ke prabhav se hai",
+        "why": "Later readings add new points (career, partner, remedy) and use the user's context."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Feb 2027 tak dhire-dhire kam hone lagegi.",
+        "why": "Provides a consistent time window throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Rozana Hanuman Chalisa padhna shuru kariye, isse mann ko shanti milegi.",
+        "why": "Tied to the cause (Shani), gives a clear action (Hanuman Chalisa), and explains the benefit."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Paison ko lekar abhi thoda sangharsh dikh raha hai... Ghar ki tension aapke chart mein Shani ke prabhav se hai",
+        "why": "The astrologer addresses multiple questions (money, tension) and maintains the thread."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, ye rishta ek aisi jagah se aayega jahan se aapne abhi umeed nahi ki hai...",
+        "why": "Opens a specific further layer regarding the partner."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, zaroor. Aapke career mein finance ya communication ka field bahut strong dikh raha hai.",
+        "why": "No early close; every message provides value."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ghar ki tension aapke chart mein Shani ke prabhav se hai... Aur wahi unexpected rishta jo maine bataya, wahi aage chalkar ghar ka mahol thanda karega.",
+        "why": "The last two messages provide real reading and guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki tension aapke chart mein Shani ke prabhav se hai",
+        "why": "Uses easy, conversational language with no unexplained technical terms."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "other"
+      },
+      {
+        "idx": 4,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "other"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "other"
+      },
+      {
+        "idx": 18,
+        "type": "question"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "question"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      },
+      {
+        "idx": 23,
+        "type": "question"
+      },
+      {
+        "idx": 24,
+        "type": "reading"
+      },
+      {
+        "idx": 25,
+        "type": "other"
+      }
+    ]
+  }
+}

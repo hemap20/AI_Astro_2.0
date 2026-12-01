@@ -1,0 +1,137 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka dob hai.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Shaadi aur aapke bhavishya ke baare mein zaroor baat karenge.\n\nPehle ye bataiye, aap dono ki pehchan kaise hui aur abhi aapke rishte mein sab kaisa chal raha hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Shaadi aur aapke bhavishya ke baare mein zaroor baat karenge.\n\nPehle ye bataiye, aap dono ki pehchan kaise hui aur abhi aapke rishte mein sab kaisa chal raha hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Family ne dekha hai.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi, ye bataiye?",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, samajh gayi. Arranged rishton mein ek dusre ko samajhne mein waqt zaroor lagta hai.\n\nAapne abhi tak unse kitni baar baat ki hai? Wo aapse kis tarah se baat karte hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ji, samajh gayi. Arranged rishton mein ek dusre ko samajhne mein waqt zaroor lagta hai.\n\nAapne abhi tak unse kitni baar baat ki hai? Wo aapse kis tarah se baat karte hain?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Do baar mile hain.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Thoda short-tempered lag rahe the.",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 60,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Yes ya No mein bolo.",
+    "sec": 60,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi ke liye 'Na' ki taraf jhukav hai, kyunki shuruat mein hi gussa dikhana achha sanket nahi hai.\n\nAapko unhe aur janne ki zaroorat hai, bina jaldbaazi kiye unke swabhav ko samajhiye.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi ke liye 'Na' ki taraf jhukav hai, kyunki shuruat mein hi gussa dikhana achha sanket nahi hai.\n\nAapko unhe aur janne ki zaroorat hai, bina jaldbaazi kiye unke swabhav ko samajhiye."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi meri?",
+    "sec": 90,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli ke hisab se, shadi ke yog March 2027 se September 2028 ke beech ban rahe hain.\n\nYe waqt aapke liye naye raste kholne wala hai, isliye thoda sabr rakhiye, sab sahi hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki kundli ke hisab se, shadi ke yog March 2027 se September 2028 ke beech ban rahe hain.\n\nYe waqt aapke liye naye raste kholne wala hai, isliye thoda sabr rakhiye, sab sahi hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaun se mahine mein?",
+    "sec": 120,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "September se October 2027 ke beech yog kaafi mazboot dikh raha hai.\n\nTab tak aap apne career aur khud par dhyan dijiye, kyunki ye waqt aapki taiyari ke liye bahut achha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "September se October 2027 ke beech yog kaafi mazboot dikh raha hai.\n\nTab tak aap apne career aur khud par dhyan dijiye, kyunki ye waqt aapki taiyari ke liye bahut achha hai."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 19
+  }
+]

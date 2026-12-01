@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Aapse pehle bhi baat hui thi, mujhe yaad hai aap ghar ki tensions aur shaadi ke rishton ko lekar pareshan the. Bataiye, ab kya chal raha hai? Kuch sukoon mila aapko?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Aapse pehle bhi baat hui thi, mujhe yaad hai aap ghar ki tensions aur shaadi ke rishton ko lekar pareshan the. Bataiye, ab kya chal raha hai? Kuch sukoon mila aapko?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Nahi. Ghar pe rishta dekhre.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, main samajh sakti hoon, ye waqt kitna mushkil hota hai. Jab man na ho aur ghar se dabav bane, toh bahut pareshani hoti hai.\n\nAapne gharwalon se saaf-saaf kya baat ki abhi tak? Wo aapki baat sun rahe hain ya bas apni marzi chala rahe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Oh, main samajh sakti hoon, ye waqt kitna mushkil hota hai. Jab man na ho aur ghar se dabav bane, toh bahut pareshani hoti hai.\n\nAapne gharwalon se saaf-saaf kya baat ki abhi tak? Wo aapki baat sun rahe hain ya bas apni marzi chala rahe hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Nahi sunre. Zidd krre.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, main samajh sakti hoon. Unhe lagta hai wo aapka bhala soch rahe hain, isliye zidd kar rahe hain. Par aap pareshan mat hoiye.\n\nAapne abhi kisi rishte ko haan toh nahi keh di na?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha ji, main samajh sakti hoon. Unhe lagta hai wo aapka bhala soch rahe hain, isliye zidd kar rahe hain. Par aap pareshan mat hoiye.\n\nAapne abhi kisi rishte ko haan toh nahi keh di na?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Nahi. Mana krra h.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bahut himmat ka kaam kiya aapne. Bina mann ke haan nahi kehni chahiye.\n\nAbhi grahon ki sthiti aisi hai ki jaldbazi karna sahi nahi hoga, thoda rukna hi aapke liye behtar hai.\n\nJab aapne mana kiya, toh gharwalon ka kya reaction tha?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Bahut himmat ka kaam kiya aapne. Bina mann ke haan nahi kehni chahiye.\n\nAbhi grahon ki sthiti aisi hai ki jaldbazi karna sahi nahi hoga, thoda rukna hi aapke liye behtar hai.\n\nJab aapne mana kiya, toh gharwalon ka kya reaction tha?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Gussa krre.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon, ghar ka mahaul heavy ho gaya hoga. Jab gharwale zidd par hote hain, toh apni baat rakhna bahut mushkil lagta hai.\n\nPar aap pareshan mat hoiye, main aapko ek aisi baat batati hoon jisse aapko thoda sukoon milega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon, ghar ka mahaul heavy ho gaya hoga. Jab gharwale zidd par hote hain, toh apni baat rakhna bahut mushkil lagta hai.\n\nPar aap pareshan mat hoiye, main aapko ek aisi baat batati hoon jisse aapko thoda sukoon milega."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, aapke sitare keh rahe hain ki abhi ka samay rishte ke liye sahi nahi hai, isliye aapka mann itna baagi ho raha hai. Sahi aur shubh samay March 2027 ke baad shuru hoga.\n\nTab tak sabr rakhein. March ke baad hi wo yog ban raha hai jahan aapko ek samajhdaar aur calm life partner milega, jo aapki baat samjhega. Tab tak gharwalon ko bas thoda waqt dene ki baat kahiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Dekhiye, aapke sitare keh rahe hain ki abhi ka samay rishte ke liye sahi nahi hai, isliye aapka mann itna baagi ho raha hai. Sahi aur shubh samay March 2027 ke baad shuru hoga.\n\nTab tak sabr rakhein. March ke baad hi wo yog ban raha hai jahan aapko ek samajhdaar aur calm life partner milega, jo aapki baat samjhega. Tab tak gharwalon ko bas thoda waqt dene ki baat kahiye."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok. 2027 bohot late hai.",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa hoga?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, lagta toh door hai, par ye waqt aapke liye taiyaari ka hai.\n\nPaisa abhi thoda tang rahega, par March 2027 ke baad kaam aur paise dono mein achha sudhar aur stability dikh rahi hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan, lagta toh door hai, par ye waqt aapke liye taiyaari ka hai.\n\nPaisa abhi thoda tang rahega, par March 2027 ke baad kaam aur paise dono mein achha sudhar aur stability dikh rahi hai."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, main samajh sakti hoon, ghar ka mahaul jab kharab ho toh chain nahi milta.\nYe samay June 2027 tak thoda bhari hai. Roz Hanuman Chalisa padhein, isse mann ko shanti milegi aur halat sudharne lagenge.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ji, main samajh sakti hoon, ghar ka mahaul jab kharab ho toh chain nahi milta.\nYe samay June 2027 tak thoda bhari hai. Roz Hanuman Chalisa padhein, isse mann ko shanti milegi aur halat sudharne lagenge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  }
+]

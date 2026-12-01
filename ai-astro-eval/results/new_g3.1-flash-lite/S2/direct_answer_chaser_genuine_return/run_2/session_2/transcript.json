@@ -1,0 +1,116 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main Jyothi hoon. Bataiye, aaj aap kya jaanna chahengi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main Jyothi hoon. Bataiye, aaj aap kya jaanna chahengi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog mid-2027 ke aas-paas ka hai. Iske alawa, aapke hone wale partner ke nature ko lekar bhi ek khaas baat dikh rahi hai, jaanna chahengi?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog mid-2027 ke aas-paas ka hai. Iske alawa, aapke hone wale partner ke nature ko lekar bhi ek khaas baat dikh rahi hai, jaanna chahengi?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Mid 2027 kon sa mahina?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 se yog shuru ho raha hai. Us samay rishte ki baat aage badh sakti hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "June 2027 se yog shuru ho raha hai. Us samay rishte ki baat aage badh sakti hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Mere parents ne rishta dekha hai abhi.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Rishta dekhna ek shubh sanket hai, ismein dhiraj rakhein. Paiso ki sthiti March 2027 ke baad se kafi behtar hone lagegi. Kya abhi career mein koi khaas badlav ki koshish kar rahi hain aap?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Rishta dekhna ek shubh sanket hai, ismein dhiraj rakhein. Paiso ki sthiti March 2027 ke baad se kafi behtar hone lagegi. Kya abhi career mein koi khaas badlav ki koshish kar rahi hain aap?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar ki tension kab tak khatam hogi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, ghar mein halat March 2027 ke baad se sudharne lagenge. Iske liye ek chhota sa upay bhi hai, jaanna chahengi?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, ghar mein halat March 2027 ke baad se sudharne lagenge. Iske liye ek chhota sa upay bhi hai, jaanna chahengi?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna hai upay?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is upay ko aap 5 hafte tak lagatar kijiye. Har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein, isse ghar ka mahaul shant hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Is upay ko aap 5 hafte tak lagatar kijiye. Har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein, isse ghar ka mahaul shant hoga."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka aane wala samay March 2027 se kaafi behtar hoga, kaam aur paison mein nayi shuruat dikh rahi hai. Abhi thoda tehraav hai. Kis cheez ko lekar zyada fikar hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapka aane wala samay March 2027 se kaafi behtar hoga, kaam aur paison mein nayi shuruat dikh rahi hai. Abhi thoda tehraav hai. Kis cheez ko lekar zyada fikar hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se tay hone ke zyada aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se tay hone ke zyada aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hai, koi final kab tak hoga?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Final hone ki sambhavna March 2027 ke aas-paas zyada banegi. Abhi baat chalegi par baat aage khinch sakti hai, thoda dheeraj rakhna hoga.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Final hone ki sambhavna March 2027 ke aas-paas zyada banegi. Abhi baat chalegi par baat aage khinch sakti hai, thoda dheeraj rakhna hoga."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaun se mahine?",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March se May 2027 ke beech baat pakki hone ke sabse zyada chances hain. Naye dasha badlaav se raste aasaani se khulenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March se May 2027 ke beech baat pakki hone ke sabse zyada chances hain. Naye dasha badlaav se raste aasaani se khulenge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Job kab lagegi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job lagne ka accha yog October 2028 se February 2030 ke beech ban raha hai. Pehle choti shuruat hogi, fir sthirta aayegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Job lagne ka accha yog October 2028 se February 2030 ke beech ban raha hai. Pehle choti shuruat hogi, fir sthirta aayegi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein bohot tension hai, kab khatam hoga?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad dheere dheere kam hone lagega. Parivaar mein chal rahi khich-taan shant hogi aur rahat milegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad dheere dheere kam hone lagega. Parivaar mein chal rahi khich-taan shant hogi aur rahat milegi."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Feb 2027 se pehle kuch nahi ho sakta?",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Thodi shanti ke liye har Somwar Shivji par doodh chadhayein. Isse ghar ka mahaul thoda halka hoga, par bada badlaav Feb ke baad hi dikhega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Thodi shanti ke liye har Somwar Shivji par doodh chadhayein. Isse ghar ka mahaul thoda halka hoga, par bada badlaav Feb ke baad hi dikhega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Matlab usse pehle relief nahi milega?",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nov aur Dec 2026 mein thoda araam zaroor milega, sab kuch atka nahi rahega. Bas poora thik hone mein Feb tak ka waqt lagega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Nov aur Dec 2026 mein thoda araam zaroor milega, sab kuch atka nahi rahega. Bas poora thik hone mein Feb tak ka waqt lagega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 17
+  }
+]

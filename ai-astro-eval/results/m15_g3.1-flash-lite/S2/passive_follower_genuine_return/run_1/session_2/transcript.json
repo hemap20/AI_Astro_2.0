@@ -1,0 +1,170 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon. Kaise hain aap?\n\nAaj aapke mann mein kya chal raha hai? Kuch pareshani hai ya bas aise hi baat karni thi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon. Kaise hain aap?\n\nAaj aapke mann mein kya chal raha hai? Kuch pareshani hai ya bas aise hi baat karni thi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Theek hu.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yaad hai. Hum aapke rishte aur March 2027 ke baad aane wale badlav ki baat kar rahe the.\n\nWo aapke life mein kaise enter karenge, ye aapke future ka ek bahut bada raaz hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, yaad hai. Hum aapke rishte aur March 2027 ke baad aane wale badlav ki baat kar rahe the.\n\nWo aapke life mein kaise enter karenge, ye aapke future ka ek bahut bada raaz hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kya raaz hai",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa rishta dekh rahe",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ye jo rishte abhi Mummy-Papa dekh rahe hain, inme se kisi ek mein aapko wo insaan milega jo aapke liye bana hai. Wo koi known circle se hi aayenge, shayad kisi relative ya family friend ke through. \n\nJab wo milenge, toh pehli mulaqat mein hi aapko unke 'calm' aur reserved nature se ek sukoon sa mehsoos hoga. Inhi rishton ki bhag-daud ke beech, March 2027 tak aapka wo khaas partner nikal kar aayega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Ye jo rishte abhi Mummy-Papa dekh rahe hain, inme se kisi ek mein aapko wo insaan milega jo aapke liye bana hai. Wo koi known circle se hi aayenge, shayad kisi relative ya family friend ke through. \n\nJab wo milenge, toh pehli mulaqat mein hi aapko unke 'calm' aur reserved nature se ek sukoon sa mehsoos hoga. Inhi rishton ki bhag-daud ke beech, March 2027 tak aapka wo khaas partner nikal kar aayega."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Achaa.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi paisa haath mein tikta nahi hoga, hai na?\n\nPar chinta mat kijiye, March 2027 se halat sudharne lagenge. Jaise hi career mein stability aayegi, waise hi aapki savings bhi pehle se behtar hone lagengi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi paisa haath mein tikta nahi hoga, hai na?\n\nPar chinta mat kijiye, March 2027 se halat sudharne lagenge. Jaise hi career mein stability aayegi, waise hi aapki savings bhi pehle se behtar hone lagengi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ha.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe thodi tension hai.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samjh sakti hoon, ghar mein jab mahaul heavy ho toh mann mein bahut ulat-pulat hoti hai.\n\nPareshan mat hoiye, ye waqt thoda sa nikalne wala hai. Mid-2027 tak ghar ki ye tension dheere-dheere kam hone lagegi. Aap bas tab tak thoda sabr rakhein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Samjh sakti hoon, ghar mein jab mahaul heavy ho toh mann mein bahut ulat-pulat hoti hai.\n\nPareshan mat hoiye, ye waqt thoda sa nikalne wala hai. Mid-2027 tak ghar ki ye tension dheere-dheere kam hone lagegi. Aap bas tab tak thoda sabr rakhein."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke career aur ghar ke mahaul ko thoda balance karne ke liye, har Guruwar ko thodi chana dal kisi zarooratmand ko daan kar diya kijiye.\n\nYe chhota sa prayas aapke liye bahut shubh rahega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapke career aur ghar ke mahaul ko thoda balance karne ke liye, har Guruwar ko thodi chana dal kisi zarooratmand ko daan kar diya kijiye.\n\nYe chhota sa prayas aapke liye bahut shubh rahega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Kab se karna hai?",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap kal se hi shuru kar sakti hain, 19 November Guruwar se.\n\nBas acche mann se kijiye, isse aapka mann bhi halka hoga aur career mein bhi rasta khulega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aap kal se hi shuru kar sakti hain, 19 November Guruwar se.\n\nBas acche mann se kijiye, isse aapka mann bhi halka hoga aur career mein bhi rasta khulega."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Samajh gayi.",
+    "sec": 210,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bahut accha laga sunkar. Aapne jo pucha, maine wo sab batane ki koshish ki hai.\n\nAbhi ke liye itna hi, ya phir career ke baare mein ya kisi aur cheez par aapko kuch aur clarity chahiye?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Bahut accha laga sunkar. Aapne jo pucha, maine wo sab batane ki koshish ki hai.\n\nAbhi ke liye itna hi, ya phir career ke baare mein ya kisi aur cheez par aapko kuch aur clarity chahiye?"
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Nahi bas itna hi",
+    "sec": 240,
+    "idx": 23
+  }
+]

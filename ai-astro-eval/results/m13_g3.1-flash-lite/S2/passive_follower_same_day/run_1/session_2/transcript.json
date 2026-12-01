@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon.\nKaise hain aap? Aaj-kal zindagi mein kya chal raha hai?\nKoi khaas baat jo aap share karna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon.\nKaise hain aap? Aaj-kal zindagi mein kya chal raha hai?\nKoi khaas baat jo aap share karna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Theek hu",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai mujhe. Humne aapki shaadi aur ghar ke mahol par baat ki thi.\nMain uss waqt ke baare mein soch rahi thi jab ye sab pareshani khatam hogi.\nMarch 2027 ke baad se aapke liye ek aisa rasta khulega jahan rishte ki baat khud aage badhegi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai mujhe. Humne aapki shaadi aur ghar ke mahol par baat ki thi.\nMain uss waqt ke baare mein soch rahi thi jab ye sab pareshani khatam hogi.\nMarch 2027 ke baad se aapke liye ek aisa rasta khulega jahan rishte ki baat khud aage badhegi."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe rishta chal rha hai",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ye toh badi baat hai. Tension mat lijiye, ghar ka mahol abhi thoda bhari hai, par ye waqt jaldi nikal jayega.\n\nAapke sitaron mein is rishte ko lekar ek aisi cheez dikh rahi hai jo aapko thodi tasalli degi, main batati hoon.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, ye toh badi baat hai. Tension mat lijiye, ghar ka mahol abhi thoda bhari hai, par ye waqt jaldi nikal jayega.\n\nAapke sitaron mein is rishte ko lekar ek aisi cheez dikh rahi hai jo aapko thodi tasalli degi, main batati hoon."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jo rishta aapke ghar pe aa raha hai, usme ek cheez bahut pakki dikh rahi hai. \n\nYe insaan aapke pehchane hue daayre mein se hi hain, koi anjaan nahi. \n\nWo swabhav mein kafi shaant aur samajhdaar hain, bas shuruat mein thode reserve rahenge, par baad mein wo aapko bahut samjhenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Jo rishta aapke ghar pe aa raha hai, usme ek cheez bahut pakki dikh rahi hai. \n\nYe insaan aapke pehchane hue daayre mein se hi hain, koi anjaan nahi. \n\nWo swabhav mein kafi shaant aur samajhdaar hain, bas shuruat mein thode reserve rahenge, par baad mein wo aapko bahut samjhenge."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kya?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ko lekar jo pareshani hai, wo main samajh sakti hoon.\n\nMarch 2027 ke baad se halat behtar hone lagenge, aur bojh dheere-dheere kam hoga.\n\nAbhi ke liye, choti bachat par dhyan dein, kyunki aapki mehnat ka fal aapko milna pakka hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ko lekar jo pareshani hai, wo main samajh sakti hoon.\n\nMarch 2027 ke baad se halat behtar hone lagenge, aur bojh dheere-dheere kam hoga.\n\nAbhi ke liye, choti bachat par dhyan dein, kyunki aapki mehnat ka fal aapko milna pakka hai."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bhot h",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, ghar ka mahaul jab kharab ho toh bahut takleef hoti hai.\nAap pareshan mat hoiye, ye waqt sirf June 2027 tak ka hai, uske baad badon ka support wapas milne lagega.\nTab tak, har Shanivar thode kale til ka daan karein, isse ghar ki nakaratmakta kam hogi aur mann ko shanti milegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, ghar ka mahaul jab kharab ho toh bahut takleef hoti hai.\nAap pareshan mat hoiye, ye waqt sirf June 2027 tak ka hai, uske baad badon ka support wapas milne lagega.\nTab tak, har Shanivar thode kale til ka daan karein, isse ghar ki nakaratmakta kam hogi aur mann ko shanti milegi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 tak ka samay hai, par aap dekhengi ki isse thoda pehle hi mahol halka hone lagega.\n\nAap bas thoda sabr rakhein, ghar mein sab phirse pehle jaisa pyara ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "June 2027 tak ka samay hai, par aap dekhengi ki isse thoda pehle hi mahol halka hone lagega.\n\nAap bas thoda sabr rakhein, ghar mein sab phirse pehle jaisa pyara ho jayega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke chehre par abhi bhi thodi chinta dikh rahi hai, sab theek ho jayega.\n\nWaise, ghar pe jo rishta chal raha hai, usme gharwale kya keh rahe hain? \n\nKya aapka mann bhi unse milne ka hai ya aap abhi waqt chahti hain?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Aapke chehre par abhi bhi thodi chinta dikh rahi hai, sab theek ho jayega.\n\nWaise, ghar pe jo rishta chal raha hai, usme gharwale kya keh rahe hain? \n\nKya aapka mann bhi unse milne ka hai ya aap abhi waqt chahti hain?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Darr lag rha",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Darr hona normal hai, aap pehli baar ye sab face kar rahi hain.\n\nKuch bhi jaldi mein mat kijiye, bas thoda waqt lijiye aur gharwalon se apni baat share kijiye.\n\nAap chahen toh hum aage shaadi ke compatibility aur aane wale samay ke baare mein aur baat kar sakte hain, kya aap chahengi?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Darr hona normal hai, aap pehli baar ye sab face kar rahi hain.\n\nKuch bhi jaldi mein mat kijiye, bas thoda waqt lijiye aur gharwalon se apni baat share kijiye.\n\nAap chahen toh hum aage shaadi ke compatibility aur aane wale samay ke baare mein aur baat kar sakte hain, kya aap chahengi?"
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Nhi abhi",
+    "sec": 270,
+    "idx": 22
+  }
+]

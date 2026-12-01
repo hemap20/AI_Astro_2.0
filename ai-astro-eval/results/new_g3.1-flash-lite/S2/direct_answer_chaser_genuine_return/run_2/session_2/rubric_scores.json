@@ -1,0 +1,205 @@
+{
+  "scores": {
+    "1.1": 3,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 6,
+    "2.2": 6,
+    "2.3": 3,
+    "2.4": 4,
+    "2.5": 4,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 6,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.31,
+  "shape": {
+    "M": 6,
+    "avg_words": 23.3,
+    "long_share": 0.17
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Aapki shaadi ka yog mid-2027 ke aas-paas ka hai.",
+        "why": "The user asked about a previous reading, but the astrologer ignored it completely and jumped to the marriage question."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya abhi career mein koi khaas badlav ki koshish kar rahi hain aap?",
+        "why": "The questions asked are generic Type B questions that could be asked to any user."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user did not ask about a specific person with a name or birth details."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki shaadi ka yog mid-2027 ke aas-paas ka hai.",
+        "why": "The reading is about the future (not now), it is new, but it is not specific and lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "June 2027 se yog shuru ho raha hai.",
+        "why": "The user had to repeat the question to get a specific month."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Aapki shaadi ka yog mid-2027 ke aas-paas ka hai.",
+        "why": "No chart reasons (grah, dasha, etc.) are provided for any of the readings."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 4,
+        "quote": "ghar mein halat March 2027 ke baad se sudharne lagenge.",
+        "why": "The reading about home tension is new and uses the user's detail, but the previous reading about money did not use any user detail."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "June 2027 se yog shuru ho raha hai.",
+        "why": "The astrologer gives a specific month (June 2027) rather than a window."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein, isse ghar ka mahaul shant hoga.",
+        "why": "A remedy is provided for the stated problem (home tension) with how and when to do it."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paiso ki sthiti March 2027 ke baad se kafi behtar hone lagegi.",
+        "why": "The astrologer answers the questions about marriage, money, and home tension in order."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Iske alawa, aapke hone wale partner ke nature ko lekar bhi ek khaas baat dikh rahi hai, jaanna chahengi?",
+        "why": "The astrologer opens a specific next layer regarding the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is upay ko aap 5 hafte tak lagatar kijiye.",
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Is upay ko aap 5 hafte tak lagatar kijiye.",
+        "why": "The last message provides a concrete remedy."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap karein",
+        "why": "No technical terms used and no formal language."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "both"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      }
+    ]
+  }
+}

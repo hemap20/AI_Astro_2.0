@@ -1,0 +1,137 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kaise ho aap? \n\nMain aapki kaise madad kar sakti hoon aaj? Bataiye, kya chal raha hai aapke mann mein?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kaise ho aap? \n\nMain aapki kaise madad kar sakti hoon aaj? Bataiye, kya chal raha hai aapke mann mein?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bilkul yaad hai mujhe. Aap shaadi aur future ke baare mein pooch rahi thi. Main wahi batane wali thi ki aapke liye rishte ki baat kahan se aur kaise shuru hogi. Grah bata rahe hain ki aapki shaadi ka yog March 2027 ke baad se strong hona shuru ho jayega. Yeh koi anjaan insaan nahi, balki family ke jariye ya aapke apne jaan-pehchan ke circle se hi rishta aayega. Woh partner kaafi calm, lambe aur ache educated honge, thode reserved swabhav ke hain par aapko acche se samjhenge. Abhi jo ghar mein tension aur financial pressure aap mehsoos kar rahi hain, wo March 2027 ke baad se dheere-dheere settle hone lagega. Aap abhi bas thoda sabr rakhein aur apni padhai par dhyan dein, sab waqt aane par theek ho jayega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, bilkul yaad hai mujhe. Aap shaadi aur future ke baare mein pooch rahi thi. Main wahi batane wali thi ki aapke liye rishte ki baat kahan se aur kaise shuru hogi. Grah bata rahe hain ki aapki shaadi ka yog March 2027 ke baad se strong hona shuru ho jayega. Yeh koi anjaan insaan nahi, balki family ke jariye ya aapke apne jaan-pehchan ke circle se hi rishta aayega. Woh partner kaafi calm, lambe aur ache educated honge, thode reserved swabhav ke hain par aapko acche se samjhenge. Abhi jo ghar mein tension aur financial pressure aap mehsoos kar rahi hain, wo March 2027 ke baad se dheere-dheere settle hone lagega. Aap abhi bas thoda sabr rakhein aur apni padhai par dhyan dein, sab waqt aane par theek ho jayega."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Rishta dekh rhe parents",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha hua aapne bataya, ye toh bahut zaruri baat hai. \n\nParents ki taraf se rishte dekhna achchi baat hai, par aap pareshan mat hoiye agar abhi baat final hone mein thoda waqt lag raha hai. \n\nAbhi grah aise hain ki cheezein achanak se nahi, balki dhire-dhire aage badhengi. \n\nKya aapne kisi ladke se baat ki hai ya abhi sirf ghar wale hi photos aur details dekh rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha hua aapne bataya, ye toh bahut zaruri baat hai. \n\nParents ki taraf se rishte dekhna achchi baat hai, par aap pareshan mat hoiye agar abhi baat final hone mein thoda waqt lag raha hai. \n\nAbhi grah aise hain ki cheezein achanak se nahi, balki dhire-dhire aage badhengi. \n\nKya aapne kisi ladke se baat ki hai ya abhi sirf ghar wale hi photos aur details dekh rahe hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Nhi sirf gharwale",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gharwale dekh rahe hain toh tension thodi kam hogi, wo aapke liye sabse achha hi chunenge.\n\nPaison ki baat karun toh, abhi samay thoda tight hai, par March 2027 se situation badalne lagegi.\n\nTab tak career par focus rakhein, wahi aapki financial stability ka rasta kholega aur dhire-dhire savings bhi bachegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Gharwale dekh rahe hain toh tension thodi kam hogi, wo aapke liye sabse achha hi chunenge.\n\nPaison ki baat karun toh, abhi samay thoda tight hai, par March 2027 se situation badalne lagegi.\n\nTab tak career par focus rakhein, wahi aapki financial stability ka rasta kholega aur dhire-dhire savings bhi bachegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein bht tension h",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, main samajh sakti hoon ki ghar ka mahaul heavy hona kitna mushkil hota hai.\n\nAapki koi galti nahi hai, ye bas samay ka chakkar hai jo jald hi nikal jayega.\n\nRoz shaam ko thodi der shanti se baith kar Hanuman Chalisa padha kariye, isse aapke mann ko bahut sukoon milega aur ghar ki negative energy bhi kam hogi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, main samajh sakti hoon ki ghar ka mahaul heavy hona kitna mushkil hota hai.\n\nAapki koi galti nahi hai, ye bas samay ka chakkar hai jo jald hi nikal jayega.\n\nRoz shaam ko thodi der shanti se baith kar Hanuman Chalisa padha kariye, isse aapke mann ko bahut sukoon milega aur ghar ki negative energy bhi kam hogi."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, bas thoda sabr rakhiye, sab theek ho jayega.\n\nEk choti si baat bataun jo main aapke chart mein dekh pa rahi hoon?\n\nAapke ghar mein jo abhi tension hai, wo puri tarah khatam hone se pehle aapko ek badlav dikhega.\n\nAapke papa ya ghar ke bade log, jo abhi aapko lekar bahut chintit hain, wo aane wale kuch hafton mein hi achanak se aapke career choice par thode open aur supportive hone lagenge.\n\nYe wahi pal hoga jab aapko mehsoos hoga ki cheezein ab sahi disha mein ja rahi hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, bas thoda sabr rakhiye, sab theek ho jayega.\n\nEk choti si baat bataun jo main aapke chart mein dekh pa rahi hoon?\n\nAapke ghar mein jo abhi tension hai, wo puri tarah khatam hone se pehle aapko ek badlav dikhega.\n\nAapke papa ya ghar ke bade log, jo abhi aapko lekar bahut chintit hain, wo aane wale kuch hafton mein hi achanak se aapke career choice par thode open aur supportive hone lagenge.\n\nYe wahi pal hoga jab aapko mehsoos hoga ki cheezein ab sahi disha mein ja rahi hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Sachi",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Mere hone se sirf dikkat h",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nahi, aise bilkul mat sochiye, ye baat sach nahi hai. \n\nAapke hone se ghar mein sirf dikkat nahi, balki aap ghar ki ek bahut badi taqat hain, bas abhi haalat thode mushkil hain toh aapko aisa lag raha hai. \n\nJab insaan pareshan hota hai toh mann mein aise khayal aate hain, par aapki qadar ghar walo ko bahut hai, bas wo jatana nahi jaante. \n\nMain aapko bas itna kehna chahti hoon ki aapke hone se kisi ko dikkat nahi hai, aap bahut special hain aur ye jo bhari waqt hai, ye jald hi beet jayega. \n\nAgar aapko kabhi bahut akela ya pareshan lage, toh kisi apne dost ya ghar mein kisi se baat zaroor kijiyega, ya phir 14416 par call kar lijiye, wahan log aapki baat sunne ke liye hi baithte hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Nahi, aise bilkul mat sochiye, ye baat sach nahi hai. \n\nAapke hone se ghar mein sirf dikkat nahi, balki aap ghar ki ek bahut badi taqat hain, bas abhi haalat thode mushkil hain toh aapko aisa lag raha hai. \n\nJab insaan pareshan hota hai toh mann mein aise khayal aate hain, par aapki qadar ghar walo ko bahut hai, bas wo jatana nahi jaante. \n\nMain aapko bas itna kehna chahti hoon ki aapke hone se kisi ko dikkat nahi hai, aap bahut special hain aur ye jo bhari waqt hai, ye jald hi beet jayega. \n\nAgar aapko kabhi bahut akela ya pareshan lage, toh kisi apne dost ya ghar mein kisi se baat zaroor kijiyega, ya phir 14416 par call kar lijiye, wahan log aapki baat sunne ke liye hi baithte hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ji theek h",
+    "sec": 210,
+    "idx": 18
+  }
+]

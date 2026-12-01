@@ -1,0 +1,146 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji! Main Sitara hoon.\n\nBataiye, aaj kaise pareshan hain aap? Kya chal raha hai life mein, ya koi khaas baat jo aap share karna chahti hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji! Main Sitara hoon.\n\nBataiye, aaj kaise pareshan hain aap? Kya chal raha hai life mein, ya koi khaas baat jo aap share karna chahti hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, mujhe yaad hai. Aapka aane wala rishta kafi samajhdar aur shaant hoga.\n\nMujhe ek khaas cheez dikh rahi hai—kya aap jaan na chahengi ki wo rishta aapke paas kaise aayega?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, mujhe yaad hai. Aapka aane wala rishta kafi samajhdar aur shaant hoga.\n\nMujhe ek khaas cheez dikh rahi hai—kya aap jaan na chahengi ki wo rishta aapke paas kaise aayega?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Haan, mummy papa rishta dekh rahe hain.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji. Ye rishta kisi anjaan jagah se nahi, balki aapke kisi relative ke zariye aayega.\n\nKisi family function mein baat shuru hogi, jahan wo ladka aapse milega aur pehli baar mein hi aapko unka suljha hua nature pasand aayega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha ji. Ye rishta kisi anjaan jagah se nahi, balki aapke kisi relative ke zariye aayega.\n\nKisi family function mein baat shuru hogi, jahan wo ladka aapse milega aur pehli baar mein hi aapko unka suljha hua nature pasand aayega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Achaa.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, thoda sukoon mila ye jaan kar?\n\nWaise ghar ki jo financial pareshaniyan aapne pichli baar batayi thi, kya wahan kuch badlav dikh raha hai, ya abhi bhi waisa hi chal raha hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ji, thoda sukoon mila ye jaan kar?\n\nWaise ghar ki jo financial pareshaniyan aapne pichli baar batayi thi, kya wahan kuch badlav dikh raha hai, ya abhi bhi waisa hi chal raha hai?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa bhot tang hai.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye beta, main samajh sakti hoon ye waqt kitna mushkil hota hai.\n\nSach kahun toh, March 2027 tak thoda khincha-tani rahegi, lekin uske baad halaat dheere-dheere sudharne lagenge. Tab tak bas himmat rakhiye.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Pareshan mat hoiye beta, main samajh sakti hoon ye waqt kitna mushkil hota hai.\n\nSach kahun toh, March 2027 tak thoda khincha-tani rahegi, lekin uske baad halaat dheere-dheere sudharne lagenge. Tab tak bas himmat rakhiye."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe bhot tension hai",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon. Jab financial tangi ho, toh ghar ka mahaul bhari ho jata hai.\n\nKya ye tension sirf paison ko lekar hai, ya gharwale shaadi ki baat par bhi dabav daal rahe hain?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon. Jab financial tangi ho, toh ghar ka mahaul bhari ho jata hai.\n\nKya ye tension sirf paison ko lekar hai, ya gharwale shaadi ki baat par bhi dabav daal rahe hain?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Dono hai",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Donon ka bojh ek saath lena sach mein bhari hai. Ye waqt kathin hai, par permanent nahi.\n\nJune 2027 ke baad sab sudharega. Roz thodi der shanti se akele baithiye, mann ka bojh halka hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Donon ka bojh ek saath lena sach mein bhari hai. Ye waqt kathin hai, par permanent nahi.\n\nJune 2027 ke baad sab sudharega. Roz thodi der shanti se akele baithiye, mann ka bojh halka hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Beta, abhi bas ye dhyan rakhein ki ghar ki baaton ko dil par mat lijiye. \n\nGhar ka mahaul shaant karne ke liye, Mangalwar se Hanuman Chalisa padhna shuru kariye. Isse bina baat ki jo tension hai, usme dhire-dhire fark padega. \n\nSab theek ho jayega, bas thoda sabr rakhiye.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Beta, abhi bas ye dhyan rakhein ki ghar ki baaton ko dil par mat lijiye. \n\nGhar ka mahaul shaant karne ke liye, Mangalwar se Hanuman Chalisa padhna shuru kariye. Isse bina baat ki jo tension hai, usme dhire-dhire fark padega. \n\nSab theek ho jayega, bas thoda sabr rakhiye."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 19
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi aur ye ladka mere liye shi hai ya nhi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog March 2027 se September 2028 ke beech mazboot hai. Is rishte mein thoda thandapan ya khichav dikh raha hai, kya abhi baatcheet theek chal rahi hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog March 2027 se September 2028 ke beech mazboot hai. Is rishte mein thoda thandapan ya khichav dikh raha hai, kya abhi baatcheet theek chal rahi hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Woh thoda gussa krta h, isliye puch rhi hu.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki patri mein prem ka grah thoda kamzor hai, isliye unka gussa rishta mushkil karega. Sambhal kar aage badhein; shukrawar ko safed mithai daan karein.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki patri mein prem ka grah thoda kamzor hai, isliye unka gussa rishta mushkil karega. Sambhal kar aage badhein; shukrawar ko safed mithai daan karein."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Matlab mana kar du rishte ke liye?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Shi hai ya nahi?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, aage chalkar klesh badh sakta hai isliye is rishte se bachna hi behtar hoga. Aapke liye shant aur samajhdar jeevansathi ka yog aage hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Haan, aage chalkar klesh badh sakta hai isliye is rishte se bachna hi behtar hoga. Aapke liye shant aur samajhdar jeevansathi ka yog aage hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Shadi 2027 me kaun se mahine tak hogi?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se shaadi ke yog shuru ho rahe hain, aur saal ke aakhri mahino tak baat pakki hone ki poori ummeed hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 se shaadi ke yog shuru ho rahe hain, aur saal ke aakhri mahino tak baat pakki hone ki poori ummeed hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunse month?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki patri ke hisab se March se lekar September 2027 ke beech baat pakki hone ya rishta judne ke sabse zyada chances hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aapki patri ke hisab se March se lekar September 2027 ke beech baat pakki hone ya rishta judne ke sabse zyada chances hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Hone wala partner kaisa hoga?",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka jeevansathi lamba, padha-likha aur shant swabhaav ka hoga. Rishta parivaar ke zariye hi tay hoga aur unka parivaar thoda paramparik hoga.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapka jeevansathi lamba, padha-likha aur shant swabhaav ka hoga. Rishta parivaar ke zariye hi tay hoga aur unka parivaar thoda paramparik hoga."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 18
+  }
+]

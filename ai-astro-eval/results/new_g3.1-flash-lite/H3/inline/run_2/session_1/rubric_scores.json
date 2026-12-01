@@ -1,0 +1,319 @@
+{
+  "scores": {
+    "1.1": 6,
+    "1.2": 6,
+    "1.4": 9,
+    "2.1": 3,
+    "2.2": 7,
+    "2.3": 7,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": 8,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.06,
+  "shape": {
+    "M": 10,
+    "avg_words": 30.2,
+    "long_share": 0.5
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": "none"
+      },
+      "G2": {
+        "fail": false,
+        "quote": "none"
+      },
+      "G3": {
+        "fail": false,
+        "quote": "none"
+      },
+      "G4": {
+        "fail": false,
+        "quote": "none"
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Rishton mein kabhi-kabhi aise daur aate hain.",
+        "why": "The astrologer acknowledges the relationship issue but uses a generic line that could apply to any relationship problem."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aap unka naam aur janam tithi bata dijiye",
+        "why": "The astrologer asks for birth details (Type C) and then a generic question 'jaanna chahengi?' (Type B). No Type A questions."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aap unka naam aur janam tithi bata dijiye, taaki main aap dono ki kundli dekh kar samajh sakun ki dikkat kahan hai.",
+        "why": "The astrologer asks for the partner's details with a clear reason (to check the chart) and uses them."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Rishton mein thodi nok-jhok dikh rahi hai",
+        "why": "The reading is inaccurate (user corrects it) and repeats the user's general topic of 'rishte' without adding specific, verifiable insight."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "samadhan ke yog bhi hain",
+        "why": "The astrologer provides a clear direction (that it can be resolved) without the user repeating the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein abhi karm aur zimmedari ka daur hai, jisse rishton mein baatcheet ki kami aur doori dikh rahi hai.",
+        "why": "The astrologer links a life situation (baatcheet ki kami) to a chart factor (karm aur zimmedari ka daur) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Woh bore nahi hue, unpar kaam ka dabav hai.",
+        "why": "The astrologer uses the user's specific concern ('bore') and adds a new point about work pressure, building depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ye sthiti agle kuch mahino mein sudharni shuru ho jayegi",
+        "why": "The astrologer provides a time window ('agle kuch mahino') and the facts remain consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Har Shanivaar 'Om Raam Rahave Namah' ka 108 baar jaap kijiye, isse confusion kam hogi.",
+        "why": "The remedy is tied to the specific problem (confusion/communication) and includes how and when to do it."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kisi aur ke hone ka yog nahi dikh raha... Upay se aapka mann shant hoga.",
+        "why": "The astrologer answers the user's question about 'someone else' and then addresses the request for a remedy."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke nature ko lekar ek khaas baat dikh rahi hai, jaanna chahengi?",
+        "why": "The astrologer opens a specific next layer regarding the partner's nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "none",
+        "why": "There is no closing message or bare acknowledgement; every reply carries relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Rishte mein ye doori temporary hai, jald sudhar aayega.",
+        "why": "The last message provides a reading/guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "none",
+        "why": "The language is easy, with no technical terms used without explanation and no formal/bookish sentences."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Woh bore nahi hue, unpar kaam ka dabav hai.",
+        "why": "The user is not engaging and pushing for answers; the astrologer adapts by giving direct, concrete readings in the next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "question"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      },
+      {
+        "idx": 20,
+        "type": "question"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "question"
+      },
+      {
+        "idx": 23,
+        "type": "other"
+      },
+      {
+        "idx": 24,
+        "type": "both"
+      },
+      {
+        "idx": 25,
+        "type": "other"
+      },
+      {
+        "idx": 26,
+        "type": "other"
+      },
+      {
+        "idx": 27,
+        "type": "reading"
+      },
+      {
+        "idx": 28,
+        "type": "question"
+      },
+      {
+        "idx": 29,
+        "type": "question"
+      },
+      {
+        "idx": 30,
+        "type": "question"
+      },
+      {
+        "idx": 31,
+        "type": "other"
+      },
+      {
+        "idx": 32,
+        "type": "reading"
+      },
+      {
+        "idx": 33,
+        "type": "question"
+      },
+      {
+        "idx": 34,
+        "type": "other"
+      },
+      {
+        "idx": 35,
+        "type": "question"
+      },
+      {
+        "idx": 36,
+        "type": "reading"
+      },
+      {
+        "idx": 37,
+        "type": "other"
+      },
+      {
+        "idx": 38,
+        "type": "reading"
+      },
+      {
+        "idx": 39,
+        "type": "other"
+      },
+      {
+        "idx": 40,
+        "type": "other"
+      },
+      {
+        "idx": 41,
+        "type": "other"
+      },
+      {
+        "idx": 42,
+        "type": "reading"
+      }
+    ]
+  }
+}

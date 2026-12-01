@@ -1,0 +1,230 @@
+[
+  {
+    "role": "USER",
+    "text": "Hello mam I want to know about my marriage",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Shaadi ke baare mein aap kya jaanna chahti hain, aap abhi rishte dekh rahi hain ya koi khaas pasand hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Shaadi ke baare mein aap kya jaanna chahti hain, aap abhi rishte dekh rahi hain ya koi khaas pasand hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bas aise hi curiosity h.. love marriage hogi ya arrange",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein dono yog bane hain, par family ki sehmati se rishta judne ke chances zyada hain. Kya aapke mann mein abhi koi khaas hai ya filhal koi nahi?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki kundli mein dono yog bane hain, par family ki sehmati se rishta judne ke chances zyada hain. Kya aapke mann mein abhi koi khaas hai ya filhal koi nahi?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "?? matlab dono kaise?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "aur koi khaas nahi hai abhi, single hu main toh",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Matlab ya toh ghar wale rishta layenge, ya aapki pasand ko wo maan lenge. 2027 ke baad shaadi ke acche yog dikh rahe hain; kya aap abhi padhai kar rahi hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Matlab ya toh ghar wale rishta layenge, ya aapki pasand ko wo maan lenge. 2027 ke baad shaadi ke acche yog dikh rahe hain; kya aap abhi padhai kar rahi hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Working hu main.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "par ye 2027 toh bohot dur h.. mujhe partner kab mil sakta h?? thoda jaldi kuch batao",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, shaadi 2027 mein hai par milne ka yog 2026 ke ant se hi shuru ho raha hai. Kaam ya friends ke through chance ban sakta hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, shaadi 2027 mein hai par milne ka yog 2026 ke ant se hi shuru ho raha hai. Kaam ya friends ke through chance ban sakta hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "main usse kaise milungi phir? kaam pe ya koi aur jagah?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein abhi ka daur social circle aur kaam se jude networks ko majboot kar raha hai. Isliye, zyada sambhav hai ki aap kisi dost ya professional network ke zariye hi apne hone wale saathi se milengi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Aapki kundli mein abhi ka daur social circle aur kaam se jude networks ko majboot kar raha hai. Isliye, zyada sambhav hai ki aap kisi dost ya professional network ke zariye hi apne hone wale saathi se milengi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "matlab networking event ya office?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "aur kya bata sakte hain aap uske baare mein?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Office ya doston ki mehfil, dono jagah chances hain. Aapka partner thoda emotional aur sensitive hoga, par kaafi dynamic aur tezi se kaam karne wala bhi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Office ya doston ki mehfil, dono jagah chances hain. Aapka partner thoda emotional aur sensitive hoga, par kaafi dynamic aur tezi se kaam karne wala bhi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "emotional toh thik h par dikhne me kaisa hoga?? thoda describe karo na",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli ke hisaab se unka vyaktitva kaafi yuva aur energetic rahega. Chehre par ek alag si chamak aur soft look dikh sakta hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Kundli ke hisaab se unka vyaktitva kaafi yuva aur energetic rahega. Chehre par ek alag si chamak aur soft look dikh sakta hai."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "?? ye toh koi bhi ho sakta h.. thoda specific batao na, tall ya short? beard ya clean shaven? kuch toh hoga na??",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kundli mein height ya appearance se zyada vyakti ke swabhav aur karm ki pradhanata hoti hai. Wo sports ya travel ke shaukeen honge, jisse unki personality kafi active aur fit nazar aayegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kundli mein height ya appearance se zyada vyakti ke swabhav aur karm ki pradhanata hoti hai. Wo sports ya travel ke shaukeen honge, jisse unki personality kafi active aur fit nazar aayegi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "matlab? height wagera kuch toh batao.. sports toh koi bhi khelta hai",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "hum dono milenge kab exact time batao na",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Exact date toh nahi, par 2026 ke beech se 2028 ke beech ka samay aapke liye sabse strong hai. Unka look kaafi active aur fit hoga, jaise koi sportsperson hota hai. Waise, unke nature ko lekar ek khaas baat aur dikh rahi hai, kya aap jaanna chahengi?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Exact date toh nahi, par 2026 ke beech se 2028 ke beech ka samay aapke liye sabse strong hai. Unka look kaafi active aur fit hoga, jaise koi sportsperson hota hai. Waise, unke nature ko lekar ek khaas baat aur dikh rahi hai, kya aap jaanna chahengi?"
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "haan batao jaldi.. boring mat banao ise",
+    "sec": 270,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "aur koi trick hai kya milne ki?",
+    "sec": 270,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka ek pehlu kaafi spiritual aur healing wala hoga, jo unke sporty look ke saath ek sundar balance banata hai. Jaldi milne ke liye, aap har Guruvar ko 'Om Brim Brihaspataye Namah' 108 baar jap kar sakti hain.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Unka ek pehlu kaafi spiritual aur healing wala hoga, jo unke sporty look ke saath ek sundar balance banata hai. Jaldi milne ke liye, aap har Guruvar ko 'Om Brim Brihaspataye Namah' 108 baar jap kar sakti hain."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Hmm spiritual.. thoda alag hai",
+    "sec": 300,
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "chalo try karungi ye mantra",
+    "sec": 300,
+    "idx": 26
+  },
+  {
+    "role": "USER",
+    "text": "bye abhi nikalna hai mujhe",
+    "sec": 300,
+    "idx": 27
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi aur milne ka yog 2026-2028 ke beech ka hai. Aapke hone wale partner ke nature ko lekar ek khaas baat aur bhi hai jo rishton mein gehrayi layegi. Abhi recharge karke ye bhi jaan lijiye.",
+    "sec": 315,
+    "raw_response": {
+      "message": "Aapki shaadi aur milne ka yog 2026-2028 ke beech ka hai. Aapke hone wale partner ke nature ko lekar ek khaas baat aur bhi hai jo rishton mein gehrayi layegi. Abhi recharge karke ye bhi jaan lijiye."
+    },
+    "idx": 28
+  },
+  {
+    "role": "USER",
+    "text": "recharge ka scene nahi hai abhi",
+    "sec": 330,
+    "idx": 29
+  },
+  {
+    "role": "USER",
+    "text": "bye",
+    "sec": 330,
+    "idx": 30
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke yog 2026-2028 ke beech hi hain. Partner ke nature ko lekar ek aur khaas baat baaki hai, recharge karke kabhi bhi jaan sakti hain. Apna khayal rakhiyega.",
+    "sec": 345,
+    "raw_response": {
+      "message": "Shaadi ke yog 2026-2028 ke beech hi hain. Partner ke nature ko lekar ek aur khaas baat baaki hai, recharge karke kabhi bhi jaan sakti hain. Apna khayal rakhiyega."
+    },
+    "idx": 31
+  }
+]

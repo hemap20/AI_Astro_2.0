@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main dekh rahi hoon ki pichle kuch samay se ghar ki tension aur future ko lekar aap kaafi uljhan mein hain. Kya khaas baat hai jo aaj aapne mujhe yaad kiya? Mann mein kya chal raha hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main dekh rahi hoon ki pichle kuch samay se ghar ki tension aur future ko lekar aap kaafi uljhan mein hain. Kya khaas baat hai jo aaj aapne mujhe yaad kiya? Mann mein kya chal raha hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan tension hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nandyal mein baithkar ghar ki ye pareshani aur shaadi ki chinta ne aapko andar se thaka diya hoga. Sabke sawaal aur family ka pressure... thoda aur batayengi ki kya shaadi ke rishte ko lekar ghar par baat badh gayi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Nandyal mein baithkar ghar ki ye pareshani aur shaadi ki chinta ne aapko andar se thaka diya hoga. Sabke sawaal aur family ka pressure... thoda aur batayengi ki kya shaadi ke rishte ko lekar ghar par baat badh gayi hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha rishta dekh rhe h",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, rishte dekhne ka pressure alag hi hota hai. Aapki kundli mein arrange marriage ke yog acche hain, par abhi thoda sabr chahiye. March 2027 ke baad hi baat pakki hone ke acche chances banenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Samajh sakti hoon, rishte dekhne ka pressure alag hi hota hai. Aapki kundli mein arrange marriage ke yog acche hain, par abhi thoda sabr chahiye. March 2027 ke baad hi baat pakki hone ke acche chances banenge."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi thodi tangi toh rahegi, savings mushkil hoti hai, main samajh sakti hoon. Par March 2027 ke baad halat sudharne lagenge aur paisa rukne lagega. Tab tak thoda kharcha sambhal kar chalna hi behtar hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi thodi tangi toh rahegi, savings mushkil hoti hai, main samajh sakti hoon. Par March 2027 ke baad halat sudharne lagenge aur paisa rukne lagega. Tab tak thoda kharcha sambhal kar chalna hi behtar hoga."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bht h",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahaul jab shant na ho, toh insaan andar se thak jata hai. Abhi mangal aur shani ke asar se ghar mein kalesh aur behas zyada hai, isliye aapko itna pressure feel ho raha hai. Roz Hanuman Chalisa padhna shuru kariye, isse mann ko shanti milegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka mahaul jab shant na ho, toh insaan andar se thak jata hai. Abhi mangal aur shani ke asar se ghar mein kalesh aur behas zyada hai, isliye aapko itna pressure feel ho raha hai. Roz Hanuman Chalisa padhna shuru kariye, isse mann ko shanti milegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein ek cheez saaf dikh rahi hai—aapka hone wala partner kaafi educated aur samajhdar hoga, par wo nature mein thode reserved honge. Shayad isiliye aapko lag raha hai ki connection banne mein waqt lagega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Aapki kundli mein ek cheez saaf dikh rahi hai—aapka hone wala partner kaafi educated aur samajhdar hoga, par wo nature mein thode reserved honge. Shayad isiliye aapko lag raha hai ki connection banne mein waqt lagega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Waqt lagega?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, March 2027 tak ka wait toh hai, par ye waqt bekar nahi jayega. Iske baad hi rishte ki baat aage badhegi, aur tab tak ghar ka mahaul bhi pehle se behtar ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan, March 2027 tak ka wait toh hai, par ye waqt bekar nahi jayega. Iske baad hi rishte ki baat aage badhegi, aur tab tak ghar ka mahaul bhi pehle se behtar ho jayega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Okk",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Sahi hai",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sahi hai ki aapne ye baat samjh li, ab aapka mann thoda halka hua hoga. Tension kam karne ke liye bas Saturday ko 'Om Sham Shanaishcharaya Namah' 108 baar bolna shuru kijiye, isse aapke mind ko bahut sukoon milega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Sahi hai ki aapne ye baat samjh li, ab aapka mann thoda halka hua hoga. Tension kam karne ke liye bas Saturday ko 'Om Sham Shanaishcharaya Namah' 108 baar bolna shuru kijiye, isse aapke mind ko bahut sukoon milega."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ek aur baat, aapki kundli mein 2027 ke baad career aur financial growth ka ek khaas connection aapke hone wale partner se bhi jud raha hai. Kya aap jaanna chahengi ki kaise ye badlav aapke liye aayega? Aap chat extend karke mujhse aur detail mein puch sakti hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ek aur baat, aapki kundli mein 2027 ke baad career aur financial growth ka ek khaas connection aapke hone wale partner se bhi jud raha hai. Kya aap jaanna chahengi ki kaise ye badlav aapke liye aayega? Aap chat extend karke mujhse aur detail mein puch sakti hain."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 23
+  }
+]

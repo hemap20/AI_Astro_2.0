@@ -1,0 +1,140 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Aap pareshan mat hoiye, thodi deri zaroor hai par sab achcha hoga.\nMarch 2027 se September 2028 ke beech aapke shaadi ke mazboot yog ban rahe hain.\nAapka life partner bahut calm aur supportive hoga, jo aapka poora khayal rakhega.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Aap pareshan mat hoiye, thodi deri zaroor hai par sab achcha hoga.\nMarch 2027 se September 2028 ke beech aapke shaadi ke mazboot yog ban rahe hain.\nAapka life partner bahut calm aur supportive hoga, jo aapka poora khayal rakhega."
+    },
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Konse month mein confirm hai?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Exact date batana mushkil hai, par March 2027 ka samay sabse zyada strong hai.\nUs waqt se rishte ki baat aage badhne ke chances bahut zyada hain.\nAap bas thoda sabr rakhiye, sab aapke liye behtar hi hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Exact date batana mushkil hai, par March 2027 ka samay sabse zyada strong hai.\nUs waqt se rishte ki baat aage badhne ke chances bahut zyada hain.\nAap bas thoda sabr rakhiye, sab aapke liye behtar hi hoga."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega? Job kab milegi?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job aur paison ki sthiti mein bhi March 2027 se bada badlav aayega.\nUsi samay aapke career mein naye avsar milenge aur financial stress kam hoga.\nAap jo mehnat kar rahi hain, uska phal milne ka samay ab paas hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Job aur paison ki sthiti mein bhi March 2027 se bada badlav aayega.\nUsi samay aapke career mein naye avsar milenge aur financial stress kam hoga.\nAap jo mehnat kar rahi hain, uska phal milne ka samay ab paas hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Aur ghar ki tension kab khatam hogi?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, aapke hone wale partner ke bare mein bata rahi thi.\nWo kafi tall aur shaant swabhav ke honge, jo aapko bahut samjhenge aur aapka khayal rakhenge.\nGhar ki tension bhi June 2027 ke baad dheere-dheere kam hone lagegi, aap bas himmat rakhein.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, aapke hone wale partner ke bare mein bata rahi thi.\nWo kafi tall aur shaant swabhav ke honge, jo aapko bahut samjhenge aur aapka khayal rakhenge.\nGhar ki tension bhi June 2027 ke baad dheere-dheere kam hone lagegi, aap bas himmat rakhein."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rahe hain.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ek baat chal rahi hai.",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Kya usse baat banegi?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ye jo rishte ki baat chal rahi hai, uska result kaisa rahega, ye aapke chart mein saaf dikh raha hai.\nAgar wo insaan aapse thoda kam bolte hain par aapki har choti baat ko dhyan se sunte aur yaad rakhte hain, toh samjhiye baat wahi hai jo aapki zindagi badal sakti hai.\nAapko kya lagta hai, kya wo aapki baaton ko itni gehrai se samajhte hain?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, ye jo rishte ki baat chal rahi hai, uska result kaisa rahega, ye aapke chart mein saaf dikh raha hai.\nAgar wo insaan aapse thoda kam bolte hain par aapki har choti baat ko dhyan se sunte aur yaad rakhte hain, toh samjhiye baat wahi hai jo aapki zindagi badal sakti hai.\nAapko kya lagta hai, kya wo aapki baaton ko itni gehrai se samajhte hain?"
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Nahi pata.",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Baat banegi ya nahi?",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, puri sambhavna hai ki baat ban jayegi.\nAbhi shuruati daur hai, isliye aapko thoda confusion lag raha hai.\nDheere-dheere jab aap aur baat karengi, toh aapko khud hi samajh aane lagega ki ye rishta aapke liye kitna sahi hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, puri sambhavna hai ki baat ban jayegi.\nAbhi shuruati daur hai, isliye aapko thoda confusion lag raha hai.\nDheere-dheere jab aap aur baat karengi, toh aapko khud hi samajh aane lagega ki ye rishta aapke liye kitna sahi hai."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 19
+  }
+]

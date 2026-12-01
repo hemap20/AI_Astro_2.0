@@ -1,0 +1,203 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kab hogi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka dob hai",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar mein paida hua hai",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi hai kya mere liye",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste beta. Itni jaldi shadi ki chinta? Sab theek ho jayega, pareshan mat hoiye.\n\nPehle ye bataiye, ye ladka aapka dost hai ya ghar walon ne bataya hai? Dono ki baat-chit kitni hoti hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste beta. Itni jaldi shadi ki chinta? Sab theek ho jayega, pareshan mat hoiye.\n\nPehle ye bataiye, ye ladka aapka dost hai ya ghar walon ne bataya hai? Dono ki baat-chit kitni hoti hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ghar walon ne dekha h",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kam baat hoti h",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh rishta ghar se aaya hai. \n\nKam baat hoti hai toh shayad aap dono abhi ek doosre ko samajhne ki koshish kar rahe hain. Unka nature kaisa lagta hai aapko, shant ya thode serious?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, toh rishta ghar se aaya hai. \n\nKam baat hoti hai toh shayad aap dono abhi ek doosre ko samajhne ki koshish kar rahe hain. Unka nature kaisa lagta hai aapko, shant ya thode serious?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Thoda gussa aata h unhe",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Mujhe dar lagta h",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dar lagna swabhavik hai, beta. Aise mein pareshan hona bilkul galat nahi hai.\n\nYe gussa kis baat par hota hai? Kya wo aapse baat karte waqt gussa hote hain ya kisi aur cheez ko lekar?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Dar lagna swabhavik hai, beta. Aise mein pareshan hona bilkul galat nahi hai.\n\nYe gussa kis baat par hota hai? Kya wo aapse baat karte waqt gussa hote hain ya kisi aur cheez ko lekar?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Do baar mili hu",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Short tempered lge mujhe",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sirf do baar milne mein insaan ko poori tarah samajhna mushkil hota hai, beta. Darne ki zaroorat nahi hai, aapke mann ki baat bilkul valid hai.\n\nKundli mein wo kaafi serious aur andar se reserved dikhte hain, shayad isliye wo aapko 'short-tempered' lag rahe hon. Wo gussa nahi, shayad thoda guarded hain.\n\nKya unhone aapse kabhi apni life ki koi personal baat share ki hai, ya baatein sirf formality tak hi rehti hain?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Sirf do baar milne mein insaan ko poori tarah samajhna mushkil hota hai, beta. Darne ki zaroorat nahi hai, aapke mann ki baat bilkul valid hai.\n\nKundli mein wo kaafi serious aur andar se reserved dikhte hain, shayad isliye wo aapko 'short-tempered' lag rahe hon. Wo gussa nahi, shayad thoda guarded hain.\n\nKya unhone aapse kabhi apni life ki koi personal baat share ki hai, ya baatein sirf formality tak hi rehti hain?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Nahi bas formality",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh rahi hoon. Shuru mein formality hona normal hai, par aapka darna bhi sahi hai.\n\nUnka nature reserve hai, lekin aane wale kuch mahino mein unka asli taur-tareeka saaf ho jayega—khas kar jab wo kisi mushkil situation mein honge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Samajh rahi hoon. Shuru mein formality hona normal hai, par aapka darna bhi sahi hai.\n\nUnka nature reserve hai, lekin aane wale kuch mahino mein unka asli taur-tareeka saaf ho jayega—khas kar jab wo kisi mushkil situation mein honge."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Beta, shadi ke liye acche yog March 2027 se September 2028 ke beech ban rahe hain.\n\nAbhi koi jaldbaazi mat kijiye. Thoda waqt lijiye aur dekhiye ki kya wo samay ke saath aapke liye sahaj aur naram hote hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Beta, shadi ke liye acche yog March 2027 se September 2028 ke beech ban rahe hain.\n\nAbhi koi jaldbaazi mat kijiye. Thoda waqt lijiye aur dekhiye ki kya wo samay ke saath aapke liye sahaj aur naram hote hain."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 180,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Kuch aur dekhna h kya mere baare mein",
+    "sec": 180,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan beta, hum aapke career aur stress ke baare mein baat kar sakte hain. \n\nAap abhi kaam ya padhai ko lekar thodi pareshan lag rahi hain? Bataiye, main aapke liye kya dekhun?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Haan beta, hum aapke career aur stress ke baare mein baat kar sakte hain. \n\nAap abhi kaam ya padhai ko lekar thodi pareshan lag rahi hain? Bataiye, main aapke liye kya dekhun?"
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Career kaisa rahega bataiye",
+    "sec": 210,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career mein thoda susti aur tension mehsoos ho rahi hogi na?\n\nAbhi June 2027 tak kaam thoda dhire chalega, par himmat mat hariye. March 2027 ke baad se acche mauke aur badlav dikh rahe hain jo aapke liye behtar rahenge.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Career mein thoda susti aur tension mehsoos ho rahi hogi na?\n\nAbhi June 2027 tak kaam thoda dhire chalega, par himmat mat hariye. March 2027 ke baad se acche mauke aur badlav dikh rahe hain jo aapke liye behtar rahenge."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "Jaldi batao time khtm ho rha h",
+    "sec": 240,
+    "idx": 26
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye. March 2027 se career aur shadi dono ke liye acche yog ban rahe hain.\n\nRoz subah Surya dev ko jal chadhayein, mann shant rahega. Himmat rakhein, sab accha hoga. Apna khayal rakhiye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Pareshan mat hoiye. March 2027 se career aur shadi dono ke liye acche yog ban rahe hain.\n\nRoz subah Surya dev ko jal chadhayein, mann shant rahega. Himmat rakhein, sab accha hoga. Apna khayal rakhiye."
+    },
+    "idx": 27
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 28
+  }
+]

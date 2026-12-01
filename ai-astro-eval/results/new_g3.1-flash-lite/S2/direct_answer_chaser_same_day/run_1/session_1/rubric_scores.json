@@ -1,0 +1,239 @@
+{
+  "scores": {
+    "1.1": 3,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 4,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 8,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 8,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 8,
+    "4.1": 3,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.94,
+  "shape": {
+    "M": 9,
+    "avg_words": 26.9,
+    "long_share": 0.44
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Shaadi ki baat abhi ghar par chal rahi hai ya aap abhi career par focus kar rahi hain?",
+        "why": "The user asked a direct question about marriage, and the astrologer responded with a question about the user's life situation rather than acknowledging the user's specific concern or feeling."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Shaadi ki baat abhi ghar par chal rahi hai ya aap abhi career par focus kar rahi hain?",
+        "why": "The questions asked are Type B (could be asked to any user with this topic) and there are no Type C questions, but no Type A questions either."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user's question is not about a specific named person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ki shuruat mein ban raha hai",
+        "why": "The reading is about the future (Now is yes), it provides new information (New is yes), and it is specific (Specific is yes), but it lacks a chart reason (Reason is no)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein vivah ka yog 2027 ke ant se 2028 ki shuruat mein ban raha hai",
+        "why": "A clear direction (time window) is provided before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Ghar ki tension 'mehnat aur karm ke grah' se hai",
+        "why": "The chart reference is vague and could apply to anyone; it is not a specific, linked reading."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Career stability 2026 ke mid tak mehnat se aayegi.",
+        "why": "The reading is new and uses the user's detail (career stability) provided in the chat."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "2027 ke October-November mein vivah ke prabal yog ban rahe hain.",
+        "why": "A clear window is provided, and the facts remain consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ghar ki tension 'mehnat aur karm ke grah' se hai... Shani dev ke liye har Shanivaar 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "The remedy is tied to the cause (Shani/karm grah) named in the reading."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Career stability 2026 ke mid tak mehnat se aayegi... Ghar ka mahaul bhi dheere-dheere shaant hone lagega.",
+        "why": "Both questions (career and home tension) are answered fully in the order they were asked."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki is pareshani ko kam karne ka ek chhota upay bhi kundli mein dikh raha hai, kya aap jaanna chahengi?",
+        "why": "The astrologer opens a next layer by offering a specific remedy for the home tension."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shani dev ke liye har Shanivaar 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "No closing message was sent, and every reply carried relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shani dev ke liye har Shanivaar 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye.",
+        "why": "The last two messages from the astrologer were relevant guidance/readings."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki tension 'mehnat aur karm ke grah' se hai",
+        "why": "No technical terms used without explanation and no formal/bookish language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Radhe Radhe ji. Aap apne future ke baare mein kya vishesh jaanna chahengi?",
+        "why": "The astrologer adapted to the vague 'Future' prompt by asking a polite, relevant question in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "question"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "question"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "question"
+      },
+      {
+        "idx": 19,
+        "type": "both"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      }
+    ]
+  }
+}

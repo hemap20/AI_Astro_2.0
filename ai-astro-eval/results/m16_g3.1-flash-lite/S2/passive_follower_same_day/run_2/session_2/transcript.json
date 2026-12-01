@@ -1,0 +1,185 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon. Kaise hain aap? Bataiye, aaj kya chal raha hai aapke mann mein? Koi khaas pareshani hai ya bas kuch sawaal hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon. Kaise hain aap? Bataiye, aaj kya chal raha hai aapke mann mein? Koi khaas pareshani hai ya bas kuch sawaal hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Thik hu.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai mujhe. Pichli baar humne aapke career aur ghar ke mahol ke baare mein baat ki thi, jahan March 2027 se badlav dikh rahe the.\n\nAbhi ghar pe rishton ka kya haal hai? Kuch behtar hua ya wahi tension chal rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai mujhe. Pichli baar humne aapke career aur ghar ke mahol ke baare mein baat ki thi, jahan March 2027 se badlav dikh rahe the.\n\nAbhi ghar pe rishton ka kya haal hai? Kuch behtar hua ya wahi tension chal rahi hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Wahi hai tension.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, main samajh sakti hoon. Jab ghar mein pehle se hi tension ho, toh ye rishton ki baatein aur zyada bojh lagti hain.\n\nAapko kya lag raha hai? Aapne abhi tak koi ladka dekha ya bas ghar wale hi pressure daal rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, main samajh sakti hoon. Jab ghar mein pehle se hi tension ho, toh ye rishton ki baatein aur zyada bojh lagti hain.\n\nAapko kya lag raha hai? Aapne abhi tak koi ladka dekha ya bas ghar wale hi pressure daal rahe hain?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ek rishta aaya hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji. Rishton ko lekar aisi ghabrahat hona bilkul normal hai, khaas karke jab aapne abhi us ladke se baat bhi na ki ho.\n\nYe rishta ghar walon ne apne kisi janne wale ke through bataya hai, ya kahin aur se aaya hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Achcha ji. Rishton ko lekar aisi ghabrahat hona bilkul normal hai, khaas karke jab aapne abhi us ladke se baat bhi na ki ho.\n\nYe rishta ghar walon ne apne kisi janne wale ke through bataya hai, ya kahin aur se aaya hai?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Jan pehchan wale hai",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh known circles se hai. Ye toh thoda sukoon dene wali baat hai.\n\nWaise, jo rishta aage chal kar banega, wo kafi samajhdaar aur shant swabhav ke honge. Kya aapne unse baat karne ka mauka dhoondha ya abhi bas family ki baatein sun rahe hain?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, toh known circles se hai. Ye toh thoda sukoon dene wali baat hai.\n\nWaise, jo rishta aage chal kar banega, wo kafi samajhdaar aur shant swabhav ke honge. Kya aapne unse baat karne ka mauka dhoondha ya abhi bas family ki baatein sun rahe hain?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Nahi baat ki.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Bas sun rhi hu.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, jaldi kya hai? Abhi aapka samay thoda dheraj rakhne ka hai.\n\nAapka hone wala partner kafi suljha hua aur warm insaan hoga.\n\nLekin abhi jo aapko ye bhari-pan aur confusion mehsoos ho rahi hai, ye bas ek temporary daur hai—aur iske piche ek khaas wajah hai...",
+    "sec": 165,
+    "raw_response": {
+      "message": "Koi baat nahi, jaldi kya hai? Abhi aapka samay thoda dheraj rakhne ka hai.\n\nAapka hone wala partner kafi suljha hua aur warm insaan hoga.\n\nLekin abhi jo aapko ye bhari-pan aur confusion mehsoos ho rahi hai, ye bas ek temporary daur hai—aur iske piche ek khaas wajah hai..."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Kya?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko le k bhi tension h.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Wo bhari-pan isliye hai kyunki abhi aapke chart mein grahon ki sthiti thoda mental pressure bana rahi hai, jo June 2027 tak hat jayega. \n\nPaison ko lekar tension mat lijiye, March 2027 se career mein naye raaste khul rahe hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Wo bhari-pan isliye hai kyunki abhi aapke chart mein grahon ki sthiti thoda mental pressure bana rahi hai, jo June 2027 tak hat jayega. \n\nPaison ko lekar tension mat lijiye, March 2027 se career mein naye raaste khul rahe hain."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension?",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ka main karan arthik sthiti aur career ka dabav hai. March 2027 ke baad jab kaam mein naye mauke milenge, tab ghar ka mahol apne aap shaant hone lagega. Thoda sabr rakhiye, sab thik hoga.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ghar ki tension ka main karan arthik sthiti aur career ka dabav hai. March 2027 ke baad jab kaam mein naye mauke milenge, tab ghar ka mahol apne aap shaant hone lagega. Thoda sabr rakhiye, sab thik hoga."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Achaa.",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 23
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, thoda sabr rakhiye, sab theek ho jayega. \n\nAgar aap chahein toh hum shaadi ke liye compatibility ya career growth ke raaston par aur detail mein baat kar sakte hain. Kuch aur poochne ka mann ho toh bataiye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan ji, thoda sabr rakhiye, sab theek ho jayega. \n\nAgar aap chahein toh hum shaadi ke liye compatibility ya career growth ke raaston par aur detail mein baat kar sakte hain. Kuch aur poochne ka mann ho toh bataiye."
+    },
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, itna hi.",
+    "sec": 270,
+    "idx": 25
+  }
+]

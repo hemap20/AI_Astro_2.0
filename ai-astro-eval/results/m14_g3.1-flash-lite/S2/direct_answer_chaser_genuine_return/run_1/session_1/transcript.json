@@ -1,0 +1,155 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste.\nFuture ke baare mein janna hai toh bohot kuch hai.\n\nWaise, aaj kal aapka dhyan zyada career ko lekar hai ya phir ghar par shaadi-rishton ki baatein chal rahi hain?\n\nJo bhi aapke mann mein hai, khul kar batayein, hum milkar dekhte hain kya raste khul rahe hain.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste.\nFuture ke baare mein janna hai toh bohot kuch hai.\n\nWaise, aaj kal aapka dhyan zyada career ko lekar hai ya phir ghar par shaadi-rishton ki baatein chal rahi hain?\n\nJo bhi aapke mann mein hai, khul kar batayein, hum milkar dekhte hain kya raste khul rahe hain."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hai, ek aaya bhi hai.",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak hogi?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, rishta aaya hai... ye toh achi baat hai.\n\nAapke sitaron ke hisaab se, shaadi ke yog March 2027 ke baad se kaafi mazboot ho rahe hain, jo September 2028 tak chalenge.\n\nJo rishta abhi aaya hai, kya aapne usse baat ki hai ya abhi sirf ghar walon ki taraf se baat aayi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, rishta aaya hai... ye toh achi baat hai.\n\nAapke sitaron ke hisaab se, shaadi ke yog March 2027 ke baad se kaafi mazboot ho rahe hain, jo September 2028 tak chalenge.\n\nJo rishta abhi aaya hai, kya aapne usse baat ki hai ya abhi sirf ghar walon ki taraf se baat aayi hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaun se mahine mein fix ho sakti hai?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se hi darwaze khulne lagenge.\n\nMujhe March se June ke beech ka samay kaafi acha dikh raha hai baat pakki hone ke liye.\n\nIs beech aapke ghar mein khushi ka mahaul ban sakta hai, bas thoda sabr rakhein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 se hi darwaze khulne lagenge.\n\nMujhe March se June ke beech ka samay kaafi acha dikh raha hai baat pakki hone ke liye.\n\nIs beech aapke ghar mein khushi ka mahaul ban sakta hai, bas thoda sabr rakhein."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega? Job lagegi ya business?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa thoda ruk-ruk kar aa raha hai, main samajh sakti hun ki ye tension deti hai.\n\nAbhi ke liye aapko job par hi focus karna chahiye, business abhi thoda door hai.\n\nMarch 2027 ke baad se job aur paise dono ke yog kaafi acche ban rahe hain.\n\nAur ek baat, ye naukri aapko kisi purane connection ya baat-cheet ke zariye hi milegi, toh logo se jude rehna.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Paisa thoda ruk-ruk kar aa raha hai, main samajh sakti hun ki ye tension deti hai.\n\nAbhi ke liye aapko job par hi focus karna chahiye, business abhi thoda door hai.\n\nMarch 2027 ke baad se job aur paise dono ke yog kaafi acche ban rahe hain.\n\nAur ek baat, ye naukri aapko kisi purane connection ya baat-cheet ke zariye hi milegi, toh logo se jude rehna."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension aur mann ka bojh, main samajh rahi hoon, abhi kaafi bhari lag raha hai.\nFeb 2027 ke baad se dheere-dheere halat badalne lagenge, aur June 2027 aate-aate ghar ka mahaul kaafi shaant ho jayega.\nEk khaas baat hai—abhi ghar mein jisse aapko sabse zyada tension mil rahi hai, unka swabhav bhi March ke baad badalne wala hai.\nKya aap batana chahengi ki abhi ghar mein sabse zyada kisse aapki bani nahi rahi hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ki tension aur mann ka bojh, main samajh rahi hoon, abhi kaafi bhari lag raha hai.\nFeb 2027 ke baad se dheere-dheere halat badalne lagenge, aur June 2027 aate-aate ghar ka mahaul kaafi shaant ho jayega.\nEk khaas baat hai—abhi ghar mein jisse aapko sabse zyada tension mil rahi hai, unka swabhav bhi March ke baad badalne wala hai.\nKya aap batana chahengi ki abhi ghar mein sabse zyada kisse aapki bani nahi rahi hai?"
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Mummy se.",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mummy se tension hona sach mein dil dukha deta hai, main samajh sakti hoon.\n\nDekhiye, abhi unke aur aapke beech jo ye takrar hai, ye zyada din nahi rahegi. March 2027 ke aas-paas jab aapki job aur career ki cheezein set hone lagenge, tab Mummy ka nazariya aapke liye badal jayega. Wo khud aage badhkar aapki baat samjhengi, aur shaadi ke mamle mein bhi wo aapki pasand ko zyada ehmiyat dengi.\n\nBas tab tak thoda sabr rakhein aur roz subah Suryadev ko jal chadhayein, isse mann ka bojh kam hoga aur ghar mein positivity aayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Mummy se tension hona sach mein dil dukha deta hai, main samajh sakti hoon.\n\nDekhiye, abhi unke aur aapke beech jo ye takrar hai, ye zyada din nahi rahegi. March 2027 ke aas-paas jab aapki job aur career ki cheezein set hone lagenge, tab Mummy ka nazariya aapke liye badal jayega. Wo khud aage badhkar aapki baat samjhengi, aur shaadi ke mamle mein bhi wo aapki pasand ko zyada ehmiyat dengi.\n\nBas tab tak thoda sabr rakhein aur roz subah Suryadev ko jal chadhayein, isse mann ka bojh kam hoga aur ghar mein positivity aayegi."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Kitne din tak karna hoga?",
+    "sec": 180,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Isse aap kam se kam June 2027 tak kijiye.\nTab tak grahon ka jo dawab abhi aap par hai, wo kaafi kam ho jayega.\nRoz subah bas 2 minute ka samay nikal kar ise kijiye, aur phir dekhiye kaise aapke mann mein aur ghar mein dhire-dhire badlav aata hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Isse aap kam se kam June 2027 tak kijiye.\nTab tak grahon ka jo dawab abhi aap par hai, wo kaafi kam ho jayega.\nRoz subah bas 2 minute ka samay nikal kar ise kijiye, aur phir dekhiye kaise aapke mann mein aur ghar mein dhire-dhire badlav aata hai."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 21
+  }
+]

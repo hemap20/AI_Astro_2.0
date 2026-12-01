@@ -1,0 +1,187 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": 9,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 8,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 8
+  },
+  "gate_fail": [],
+  "overall": 7.47,
+  "shape": {
+    "M": 10,
+    "avg_words": 37.5,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 3
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Ji, main aapki kundli mein yahi dekh rahi hoon ki kya purani job se wapas call aayega.",
+        "why": "The astrologer acknowledges the user's specific question about the old job in the first reply."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ye samajhne ke liye bas ye bataiye, aapne wahan se job chhori kyun thi ya kaise exit hua tha?",
+        "why": "The questions are relevant and build on the user's input (Type A)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": null
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Purani jagah wapas bulane ke chances kam hain, kyunki exit thoda tough tha.",
+        "why": "The reading is about the present/past, new information, specific, and tied to the user's situation."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Purani jagah wapas bulane ke chances kam hain... Par contacts ke through nayi naukri milne ke yog strong hain.",
+        "why": "The astrologer answers the main question about the old job directly."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi Shani ka prabhav thoda stress de raha hai",
+        "why": "The astrologer links the stress to Shani in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Woh role aapke purane kaam jaisa hi hoga, par usmein communication ya coordination zyada hoga.",
+        "why": "The reading adds new information about the potential job role."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "savings badhne mein March 2027 ke baad hi asli rahat dikh rahi hai",
+        "why": "Provides a clear window without promising a specific date or outcome."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Interview ke liye bas ek chhota sa sujhaav hai. Jaane se pehle thoda gud (jaggery) kha kar nikalna.",
+        "why": "The remedy is tied to the interview, with a specific action and timing."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Par abhi toh aapka interview hai, us par dhyaan dete hain.",
+        "why": "The astrologer prioritizes the current interview question while acknowledging the previous context."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agar aap chahein, toh hum baad mein aapke marriage aur life ke agle phases ke baare mein vistaar se baat kar sakte hain.",
+        "why": "Opens a new layer regarding marriage and life phases."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, aap bas puri himmat se interview dijiye. Agar aap chahein, toh hum baad mein aapke marriage aur life ke agle phases ke baare mein vistaar se baat kar sakte hain. All the best!",
+        "why": "No closing message that forces the user out; the astrologer remains open."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ji, aap bas puri himmat se interview dijiye.",
+        "why": "The last message provides encouragement and a reading-related sentiment."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Abhi Shani ka prabhav thoda stress de raha hai",
+        "why": "Uses easy language and explains the astrology term (Shani) in the context of the user's stress."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, main samajh sakti hoon aapki pareshani. Zindagi mein kabhi-kabhi cheezein umeed se thoda aage-peeche ho jaati hain. Par abhi toh aapka interview hai, us par dhyaan dete hain.",
+        "why": "The astrologer accepts the user's pushback about wrong dates and immediately pivots to the current interview."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      }
+    ]
+  }
+}

@@ -138,6 +138,11 @@ class AstroBot:
 
     def _assemble_prompt(self):
         parsed_value = self.user_profile.get("parsed", self._default_parsed)
+        # DATA_DELAY_REPLIES=N simulates prod, where the chart arrives mid-chat:
+        # the first N bot replies of every session see "DATA_UNAVAILABLE".
+        delay = int(os.environ.get("DATA_DELAY_REPLIES", "0") or 0)
+        if delay and sum(1 for h in self._history if h["role"] == "model") < delay:
+            parsed_value = "DATA_UNAVAILABLE"
         memory_text = self._memory_summary_text()
         values = _SafeFormatDict(
             current_date=self.user_profile.get("current_date", datetime.date.today().isoformat()),

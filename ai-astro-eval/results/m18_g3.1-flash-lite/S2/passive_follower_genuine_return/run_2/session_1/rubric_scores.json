@@ -1,0 +1,187 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 6,
+    "1.4": 1,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 9,
+    "2.5": 4,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 7,
+    "1.3": 4,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.24,
+  "shape": {
+    "M": 10,
+    "avg_words": 36.9,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Arre, pareshan mat hoiye. Ghar ki tension ka asar toh sabse zyada mann par hi padta hai.",
+        "why": "The astrologer acknowledges the user's specific worry about home tension and validates the feeling."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Waise, abhi aap kya kar rahe hain? Studies mein hain ya kaam shuru kar diya hai?",
+        "why": "No Type C questions, but more than half are Type B (generic questions that could be asked to anyone)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Shaadi ki baat karein toh arrange marriage ka yog hai",
+        "why": "The astrologer never asks for the partner's name or birth details, reading only the user's chart."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shaadi ki baat karein toh arrange marriage ka yog hai, family ya jaan-pehchan ke through rishta aayega.",
+        "why": "The reading is about the future/present, new to the user, and specific, but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shaadi ki baat karein toh arrange marriage ka yog hai, family ya jaan-pehchan ke through rishta aayega.",
+        "why": "Provides a clear direction (arrange marriage) before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Aapki kundli mein abhi thoda heavy phase hai",
+        "why": "No clear chart reason provided; 'heavy phase' is too vague to count as a linked reading."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Paison ko lekar abhi thoda utaar-chadhaav rahega... Ghar ki tension ka asar toh sabse zyada mann par hi padta hai.",
+        "why": "Two later readings (money and home tension) are both New and Uses details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "March 2027 se sthiti behtar hone lagegi.",
+        "why": "Gives a single date/month (March 2027) repeatedly."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No remedy or practical advice given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Shaadi ki baat karein... Paison ko lekar... Ghar ki tension...",
+        "why": "Both questions (marriage, money, tension) get full answers in a logical flow."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aap chahenge ki main aapke hone wale partner ke saath compatibility aur future par thodi aur baat karein?",
+        "why": "A generic permission question."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, zaroor. Aapke partner calm aur samajhdaar honge.",
+        "why": "No closing message and no empty acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ji, zaroor. Aapke partner calm aur samajhdaar honge.",
+        "why": "One of the last two messages is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein abhi thoda heavy phase hai",
+        "why": "U is 0 and F is 0."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Namaste ji. Future ke baare mein sochna toh natural hai. Aaj kal kya chal raha hai aapki life mein?",
+        "why": "The user opened with 'Future' (vague). The astrologer changed approach within two replies by asking a soft question and then providing a reading."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "question"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "both"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "both"
+      },
+      {
+        "idx": 23,
+        "type": "both"
+      }
+    ]
+  }
+}

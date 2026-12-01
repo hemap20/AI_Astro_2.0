@@ -1,0 +1,175 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": 1,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 1,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 6.24,
+  "shape": {
+    "M": 7,
+    "avg_words": 41.0,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Achcha, ghar par baat ho gayi hai, ye toh achi shuruat hai.",
+        "why": "The astrologer acknowledges the user's detail about the family knowing about the relationship."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aap dono ki mulaqat kaise hui aur kitne samay se baat kar rahe hain?",
+        "why": "Most questions are Type B (generic life questions) rather than building on specific user details."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 1,
+        "quote": null,
+        "why": "The astrologer never asks for the other person's name or birth details to perform a proper match reading."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapke chart mein ek calm aur educated partner ka yog hai.",
+        "why": "The reading is about the present and uses a chart reason, but it is generic and could apply to almost anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Sahi toh hain, bas aapko unke gusse ke waqt thoda dhairya rakhna hoga.",
+        "why": "The astrologer gives a clear direction ('Sahi toh hain') regarding the user's main question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart mein ek calm aur educated partner ka yog hai.",
+        "why": "The astrologer links a life statement (partner's nature) to a chart factor (yog) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agar gussa zyada hai, toh ho sakta hai wo apni baatein khul kar keh nahi paate",
+        "why": "The reading uses the user's detail ('gussa') and adds a new point about his communication style."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se September 2028 ke beech bahut ache yog ban rahe hain.",
+        "why": "The astrologer provides a clear time window for the event."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "aapko unke gusse ke waqt thoda dhairya rakhna hoga.",
+        "why": "The astrologer provides a practical step ('dhairya rakhna') for the stated problem (his anger)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Shadi ke liye aapke chart mein March 2027 se September 2028 ke beech bahut ache yog ban rahe hain.",
+        "why": "The astrologer answers the new question about marriage while maintaining the context of the previous relationship reading."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": null,
+        "why": "No further layer or specific insight is opened after the main questions are answered."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "There is no closing message, and every reply carries relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Sabse zyada chances March se lekar June 2027 ke beech ban rahe hain",
+        "why": "The last messages provide a concrete reading about the timing of the marriage."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": null,
+        "why": "The language is simple and conversational with no technical jargon."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "both"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "both"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      }
+    ]
+  }
+}

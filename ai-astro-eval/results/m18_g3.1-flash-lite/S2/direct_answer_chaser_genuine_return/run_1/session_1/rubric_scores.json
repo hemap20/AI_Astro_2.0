@@ -1,0 +1,177 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 4,
+    "2.5": 9,
+    "2.6": 4,
+    "2.7": 9,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": null,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 6.53,
+  "shape": {
+    "M": 9,
+    "avg_words": 35.6,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Arey, shaadi ki chinta toh sabko hoti hai, bilkul normal hai.",
+        "why": "The astrologer acknowledges the user's concern about marriage, which was the first specific topic raised."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap batayiye, kya aap kisi ko pasand karte hain ya phir ghar wale rishta dekh rahe hain?",
+        "why": "The questions are Type A (building on the user's topic of marriage) and Type B (life context). No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap batayiye, kya aap kisi ko pasand karte hain ya phir ghar wale rishta dekh rahe hain?",
+        "why": "The astrologer asks about the relationship status to understand the context of the marriage question."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Ji, shaadi ke yog March 2027 se strong ban rahe hain.",
+        "why": "The reading is about the future, not the present/past, and is generic."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ji, shaadi ke yog March 2027 se strong ban rahe hain.",
+        "why": "The astrologer provides a clear direction (March 2027) for the marriage question without needing a counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": null,
+        "why": "No chart reasons (e.g., dasha, grah) are provided in the readings."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Money situation mein sudhaar March 2027 ke baad se hi dikh raha hai",
+        "why": "The reading about money is new, but it does not use any specific details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March aur April 2027 ka samay aisa hai jab kaam-kaaj mein badlav aayega",
+        "why": "The astrologer provides a clear window (March-April 2027) without promising a specific date, and maintains consistency."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Tab tak thoda sabr rakhein, sab theek ho jayega.",
+        "why": "The advice is generic and not linked to a specific cause or practical step."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Money situation mein sudhaar March 2027 ke baad se hi dikh raha hai... Ghar ki tension kab khatam hogi? ... Ye heavy phase June 2027 tak dheere-dheere kam ho jayega.",
+        "why": "The astrologer answers multiple questions (marriage, money, family tension) in order without needing reminders."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": null,
+        "why": "No further layers are opened after answering the questions."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing messages were sent, and every reply carried relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Poori rahat June 2027 tak aayegi, par Feb se aapko mahaul mein kaafi farq dikhne lagega.",
+        "why": "The last message provides a concrete reading/guidance."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Lekin aap bataiye, abhi aapke life mein kya chal raha hai?",
+        "why": "The user opened with a vague 'Future' trigger. The astrologer immediately asked a soft question to guide the user, adapting to the vague input."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "reading"
+      }
+    ]
+  }
+}

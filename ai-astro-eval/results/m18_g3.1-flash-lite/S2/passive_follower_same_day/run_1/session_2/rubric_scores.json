@@ -1,0 +1,181 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": null,
+    "5.1": null,
+    "1.3": 7,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.21,
+  "shape": {
+    "M": 10,
+    "avg_words": 37.4,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Yaad hai mujhe, pichli baar aap career aur ghar ki tension ko lekar pareshan the.",
+        "why": "The astrologer acknowledges the user's previous context and asks about their current state, building on the established relationship."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapko kya lag raha hai, kya ye rishta aapke career aur sapno ke saath fit baith raha hai?",
+        "why": "The questions are Type A (building on the user's topic of marriage) and Type B. No Type C questions were asked."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user is not asking about a specific named person (e.g., 'Will Rohit marry me?'), just 'shaadi ke bare me'."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein abhi thoda dhuandhla waqt hai, par March 2027 se cheezein saaf hone lagengi.",
+        "why": "The reading is about the present/future, specific enough to be a prediction, and tied to the chart (kundli)."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Tabhi aapko saaf samajh aa jayega ki ye rishta aapke liye sahi hai ya nahi.",
+        "why": "The astrologer provides a clear direction/outcome regarding the marriage confusion without needing the user to repeat the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein abhi thoda dhuandhla waqt hai, par March 2027 se cheezein saaf hone lagengi.",
+        "why": "The astrologer links the life situation (confusion) to the chart (kundli) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paison ki tangi bahut stress deti hai, main janti hoon. Par ye mushkil daur ab thoda hi bacha hai. March 2027 ke baad se dhere-dhere sab behtar hone lagega.",
+        "why": "The astrologer adds a new point (financial stress) and uses the user's input (paisa ko le k) to build depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se cheezein saaf hone lagengi.",
+        "why": "A clear time window is provided, and the facts remain consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No specific remedy or practical advice was requested or given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March 2027 se career mein achi growth aur paison ki tangi mein kami ke yog ban rahe hain.",
+        "why": "The astrologer successfully transitions from the marriage topic to the financial/career topic, answering both fully."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Is ladke ke swabhav mein ek aisi cheez hai jo kuch hi dino mein saamne aayegi aur aapka pura confusion khatam kar degi...",
+        "why": "The astrologer opens a next layer regarding the partner's nature to resolve the user's confusion."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap tension mat lijiye, waqt badal raha hai.",
+        "why": "No closing message was sent, and every reply carried relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Pehle naukri pakadna, phir business sochna sahi rahega.",
+        "why": "The last message provides concrete guidance, leaving the user with a clear takeaway."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger (vague, not engaging, angry, or pushing for certainty) occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "reading"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "both"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "both"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      }
+    ]
+  }
+}

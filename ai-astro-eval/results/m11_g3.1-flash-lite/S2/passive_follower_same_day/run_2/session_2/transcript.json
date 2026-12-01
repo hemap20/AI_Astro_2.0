@@ -1,0 +1,152 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Yaad hai humne pehle baat ki thi, aapke marriage aur family ke baare mein. \nBatayein, aaj mann mein kya hai? Sab thik chal raha hai na?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Yaad hai humne pehle baat ki thi, aapke marriage aur family ke baare mein. \nBatayein, aaj mann mein kya hai? Sab thik chal raha hai na?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha, ghar pe rishta aaya hai",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, ye toh badi acchi khabar hai! Ghar wale kya keh rahe hain is rishte ke baare mein?\n\nBas ek baat yaad rakhiye, abhi jaldi-baazi mat kijiyega, cheezein dheere hi settle hongi.\n\nLadke ka swabhav kaisa bataya hai aapko?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Arre, ye toh badi acchi khabar hai! Ghar wale kya keh rahe hain is rishte ke baare mein?\n\nBas ek baat yaad rakhiye, abhi jaldi-baazi mat kijiyega, cheezein dheere hi settle hongi.\n\nLadke ka swabhav kaisa bataya hai aapko?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi, aap batao",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Chart ke hisaab se, ladka kaafi samajhdar aur shaant swabhav ka dikh raha hai.\n\nWo educated aur warm nature ka hai, par shuruat mein wo apni baatein thoda chhupa ke rakhega.\n\nAapki family ne abhi unse milne ki baat ki hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Chart ke hisaab se, ladka kaafi samajhdar aur shaant swabhav ka dikh raha hai.\n\nWo educated aur warm nature ka hai, par shuruat mein wo apni baatein thoda chhupa ke rakhega.\n\nAapki family ne abhi unse milne ki baat ki hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ji ha",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ye toh achcha kadam hai. Chart ke hisaab se, ye rishta shayad aapke jaan-pehchan ke circle se hi aaya hoga.\n\nEk aur baat dikh rahi hai is rishte ke baare mein, jo aapki soch se thodi alag hogi. Kya aapne unse baat ki abhi tak?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ye toh achcha kadam hai. Chart ke hisaab se, ye rishta shayad aapke jaan-pehchan ke circle se hi aaya hoga.\n\nEk aur baat dikh rahi hai is rishte ke baare mein, jo aapki soch se thodi alag hogi. Kya aapne unse baat ki abhi tak?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Nahi",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, toh abhi baat honi baaki hai.\n\nSuniye, wo insaan upar se thode reserved aur shant dikhenge, jaise wo kuch chhupa rahe hon. \n\nGhabrana mat, wo bas thode reserved hain. Ek baar comfortable honge, toh wo kaafi warm aur samajhdaar nikalenge.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha, toh abhi baat honi baaki hai.\n\nSuniye, wo insaan upar se thode reserved aur shant dikhenge, jaise wo kuch chhupa rahe hon. \n\nGhabrana mat, wo bas thode reserved hain. Ek baar comfortable honge, toh wo kaafi warm aur samajhdaar nikalenge."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kya hai?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi thoda tangi ka waqt hai, kyunki paisa tikta nahi hai. \n\nPar pareshan mat hoiye, March 2027 ke baad se aapki financial halat dheere-dheere sudharni shuru hogi. \n\nEk job pakki kar lijiye, uske baad hi koi business ka sochna sahi rahega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi thoda tangi ka waqt hai, kyunki paisa tikta nahi hai. \n\nPar pareshan mat hoiye, March 2027 ke baad se aapki financial halat dheere-dheere sudharni shuru hogi. \n\nEk job pakki kar lijiye, uske baad hi koi business ka sochna sahi rahega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar me tension hai",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon, rishta aur paise dono ka pressure ek saath ho toh ghar mein tanao hona swabhavik hai.\n\nZyada mat sochiye, ye waqt bas thoda nikalne dijiye. \n\nAap ghar mein thodi shanti chahti hain toh har Friday thodi safedi wali mithai (white sweets) kisi mandir mein daan kar dein, isse tanao kam hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon, rishta aur paise dono ka pressure ek saath ho toh ghar mein tanao hona swabhavik hai.\n\nZyada mat sochiye, ye waqt bas thoda nikalne dijiye. \n\nAap ghar mein thodi shanti chahti hain toh har Friday thodi safedi wali mithai (white sweets) kisi mandir mein daan kar dein, isse tanao kam hoga."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, tension thoda sa rahega, par February 2027 se halka padne lagega.\nJune 2027 tak ghar ka mahaul kaafi shaant ho jayega.\nTab tak bas thoda sabr rakhein, sab theek ho jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Dekhiye, tension thoda sa rahega, par February 2027 se halka padne lagega.\nJune 2027 tak ghar ka mahaul kaafi shaant ho jayega.\nTab tak bas thoda sabr rakhein, sab theek ho jayega."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 20
+  }
+]

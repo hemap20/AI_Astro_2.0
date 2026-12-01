@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": 9,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 9,
+    "2.6": null,
+    "2.7": 7,
+    "3.1": 6,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 6,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.53,
+  "shape": {
+    "M": 9,
+    "avg_words": 25.9,
+    "long_share": 0.11
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Anjali ji, aap dono ki rashi ka milaan achha hai",
+        "why": "The astrologer acknowledges the user's question about the boy being right for her by providing a direct answer based on the chart matching."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "kya aap jaanna chahengi?",
+        "why": "The astrologer asks for names (Type C, but necessary) and one generic tease question (Type B). No Type C questions that were already answered."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Anjali ji, aap dono ki rashi ka milaan achha hai",
+        "why": "The astrologer asks for the name, uses it, and provides a reading about the match."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Anjali ji, aap dono ki rashi ka milaan achha hai, par rishte mein thodi aur baatcheet badhane ki zaroorat hai.",
+        "why": "The reading is about the present, new to the user, and specific, but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haan, aapke grah is rishte ke liye positive dikh rahe hain.",
+        "why": "A clear direction is given before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unki rashi par mangal ka prabhav hai, jo kabhi-kabhi baaton mein tezi lata hai.",
+        "why": "A life statement (short-tempered) is linked to a chart factor (Mangal) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan Anjali ji, kundli mein ye tezi saaf dikh rahi hai. Unki rashi par mangal ka prabhav hai",
+        "why": "The reading uses the user's detail (short-tempered) and adds a new point with a chart reason."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "September se November 2026 ke beech ka samay rishte ke liye sabse anukul hai.",
+        "why": "A clear three-month window is provided as what the chart shows, with no promise."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or practical advice was given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan Anjali ji, kundli mein ye tezi saaf dikh rahi hai.",
+        "why": "The astrologer answers the marriage question and then addresses the new question about the boy's nature."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Rishte ko lekar kundli mein ek khaas baat bhi dikh rahi hai, kya aap jaanna chahengi?",
+        "why": "A generic pointer/tease is used."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haan Anjali ji, kundli mein ye tezi saaf dikh rahi hai. Unki rashi par mangal ka prabhav hai, jo kabhi-kabhi baaton mein tezi lata hai.",
+        "why": "No closing message and every reply carries a reading or relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan Anjali ji, kundli mein ye tezi saaf dikh rahi hai. Unki rashi par mangal ka prabhav hai, jo kabhi-kabhi baaton mein tezi lata hai.",
+        "why": "The last message is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unki rashi par mangal ka prabhav hai, jo kabhi-kabhi baaton mein tezi lata hai.",
+        "why": "No technical terms used without explanation and no formal/bookish language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Haan, aapke grah is rishte ke liye positive dikh rahe hain.",
+        "why": "The user pushed for a direct answer, and the astrologer provided it in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 26,
+        "type": "reading"
+      }
+    ]
+  }
+}

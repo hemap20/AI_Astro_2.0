@@ -1,0 +1,189 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 3,
+    "2.4": 9,
+    "2.5": 1,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 4,
+    "3.2": 7,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 4,
+    "4.1": 1,
+    "4.3": 7
+  },
+  "gate_fail": [],
+  "overall": 5.88,
+  "shape": {
+    "M": 10,
+    "avg_words": 38.3,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 1,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": "Mann bhari ho toh kisi apne se baat karein ya 14416 par call karein."
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Oh, ye toh bahut badi chinta ki baat hai. Shop ka band hona poore ghar ke liye ek bada jhatka hai, main samajh sakti hoon aapke papa par kya beet rahi hogi.",
+        "why": "The astrologer acknowledges the specific detail (shop closing) and the feeling (chinta/jhatka) and builds the next part of the reading on it."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya ye tension career aur paison ko lekar hai, ya ghar par koi aur baat chal rahi hai?",
+        "why": "No Type C questions, but the majority of questions are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "The user's main question is not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke career aur earning mein sahi sudhaar March 2027 ke baad se shuru hoga.",
+        "why": "The reading is about the future/present, new, and specific (March 2027), but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapke career aur earning mein sahi sudhaar March 2027 ke baad se shuru hoga.",
+        "why": "A clear direction (March 2027) is given before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 3,
+        "quote": "kaafi achhe yog ban rahe hain",
+        "why": "No specific chart reference is provided; 'yog' is used as a generic term without explanation or linkage to a specific factor."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Shop ka band hona poore ghar ke liye ek bada jhatka hai... Aap bas apne kaam par dhyan dein, wahi sabse badi madad hogi.",
+        "why": "Two later readings are each New and Uses details provided by the user (shop closing, self-blame)."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Aapke career aur earning mein sahi sudhaar March 2027 ke baad se shuru hoga... agle saal se career mein sudhaar aate hi",
+        "why": "The astrologer contradicts the timeline, stating March 2027 in one message and 'agle saal' in another."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Mann bhari ho toh kisi apne se baat karein ya 14416 par call karein.",
+        "why": "One practical step is provided for the stated problem (distress)."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya ye tension career aur paison ko lekar hai, ya ghar par koi aur baat chal rahi hai?",
+        "why": "The astrologer addresses the new topic (family tension) while maintaining the thread of the previous topic (earning)."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Kuch samay aur lagega par dhire-dhire ghar ki pareshaniyan kam honi shuru ho jayengi.",
+        "why": "Nothing further is opened; the astrologer just repeats the timeline."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Theek hai, apna khayal rakhiyega. Sab kuch jaldi hi behtar hoga, bas himmat mat haariye.",
+        "why": "No closing message before the time ran out, and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 ke baad aapki mehnat rang layegi aur ghar ka bojh halka hoga.",
+        "why": "One of the last two messages is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke career aur earning mein sahi sudhaar March 2027 ke baad se shuru hoga.",
+        "why": "U is 0 and F is 0; the language is simple and conversational."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 5,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "question"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "reading"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      }
+    ]
+  }
+}

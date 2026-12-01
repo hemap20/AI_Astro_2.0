@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe ji. Bataiye, aaj main aapki kis vishay mein sahayata kar sakti hoon?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe ji. Bataiye, aaj main aapki kis vishay mein sahayata kar sakti hoon?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, shaadi ka yog 2026-2028 ke beech ban raha hai. Main aapko ghar ki pareshaniyon aur unhe suljhane ke upay ke baare mein batane wali thi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, shaadi ka yog 2026-2028 ke beech ban raha hai. Main aapko ghar ki pareshaniyon aur unhe suljhane ke upay ke baare mein batane wali thi."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab ayega",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli dikhati hai ki shaadi ke baad hi paise ki sthiti behtar hogi. 2026-2028 ka daur aapke liye dhan aur zimmedariyan dono layega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki kundli dikhati hai ki shaadi ke baad hi paise ki sthiti behtar hogi. 2026-2028 ka daur aapke liye dhan aur zimmedariyan dono layega."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe rishta dekh rhe",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh toh bahut achhi baat hai, parivaar ka saath hona hamesha accha hota hai. Kya abhi kisi rishte ko lekar baat aage badhi hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Yeh toh bahut achhi baat hai, parivaar ka saath hona hamesha accha hota hai. Kya abhi kisi rishte ko lekar baat aage badhi hai?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ha ek baat chal rhi",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh sunkar achha laga, kyunki kundli mein 7th lord aur Shani ka milan hai. Rishta parivaar ki hami se hi aage badhega aur samay sakaratmak hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Yeh sunkar achha laga, kyunki kundli mein 7th lord aur Shani ka milan hai. Rishta parivaar ki hami se hi aage badhega aur samay sakaratmak hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, is rishte ko lekar aapki kundli mein ek khaas baat dikh rahi hai. Aapka hone wala partner kafi samajhdar aur spiritual nature ka ho sakta hai, kya aapko aisa kuch laga?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ji, is rishte ko lekar aapki kundli mein ek khaas baat dikh rahi hai. Aapka hone wala partner kafi samajhdar aur spiritual nature ka ho sakta hai, kya aapko aisa kuch laga?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe tension hai",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension se pareshan mat hoiye, ye aapke 2nd ghar mein baithe Mars ka asar hai, jo thodi nok-jhok deta hai. Kya ye pareshani shaadi ki baaton ke kaaran shuru hui hai?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ki tension se pareshan mat hoiye, ye aapke 2nd ghar mein baithe Mars ka asar hai, jo thodi nok-jhok deta hai. Kya ye pareshani shaadi ki baaton ke kaaran shuru hui hai?"
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Samji nhi",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mars, jo urja ka grah hai, aapke parivaar ke ghar mein hai. Isliye shaadi ki baaton par ghar mein thodi nok-jhok ya tez baatein ho rahi hain.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Mars, jo urja ka grah hai, aapke parivaar ke ghar mein hai. Isliye shaadi ki baaton par ghar mein thodi nok-jhok ya tez baatein ho rahi hain."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh mehnat aur karm ke grah ka prabhav hai jo rishton mein thodi gambhirta aur zimmedari la raha hai. Yeh samay jald hi badlega aur ghar mein shaanti aayegi.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Yeh mehnat aur karm ke grah ka prabhav hai jo rishton mein thodi gambhirta aur zimmedari la raha hai. Yeh samay jald hi badlega aur ghar mein shaanti aayegi."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 23
+  }
+]

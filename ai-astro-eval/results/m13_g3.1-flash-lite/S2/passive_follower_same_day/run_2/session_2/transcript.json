@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji, kaise hain aap?\n\nPichli baar humne ghar aur aapke future ko lekar baat ki thi.\n\nAaj bataiye, man mein kya chal raha hai? Kuch naya hua ya wahi chinta hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji, kaise hain aap?\n\nPichli baar humne ghar aur aapke future ko lekar baat ki thi.\n\nAaj bataiye, man mein kya chal raha hai? Kuch naya hua ya wahi chinta hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Theek hu ji",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi ka bataiye",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, shaadi ko lekar chinta hona swabhavik hai.\n\nAapke liye rishte ki baat March 2027 ke baad shuru hogi, jo ki kisi janne wale ya family circle se hi aayegi.\n\nEk khaas baat dikh rahi hai unke bare mein, kya aap janna chahengi?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Samajh sakti hoon, shaadi ko lekar chinta hona swabhavik hai.\n\nAapke liye rishte ki baat March 2027 ke baad shuru hogi, jo ki kisi janne wale ya family circle se hi aayegi.\n\nEk khaas baat dikh rahi hai unke bare mein, kya aap janna chahengi?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe hai",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha hai ki mummy-papa dhund rahe hain, aap tension mat lijiye.\n\nJo aayenge, wo lambe, kaafi samajhdaar aur shant swabhav ke honge.\n\nShuru mein wo thode reserved rahenge, par baad mein aapke saath bahut acche se ghul-mil jayenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha hai ki mummy-papa dhund rahe hain, aap tension mat lijiye.\n\nJo aayenge, wo lambe, kaafi samajhdaar aur shant swabhav ke honge.\n\nShuru mein wo thode reserved rahenge, par baad mein aapke saath bahut acche se ghul-mil jayenge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko leke kaisa hai?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Student life mein thoda tangi mehsoos hona normal hai, aap pareshan na hon.\n\nMarch 2027 ke baad career mein accha badlav aayega, jisse paison ki sthiti sudhar jayegi.\n\nAbhi bas apni padhai aur skills par dhyaan dein, sab theek ho jayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Student life mein thoda tangi mehsoos hona normal hai, aap pareshan na hon.\n\nMarch 2027 ke baad career mein accha badlav aayega, jisse paison ki sthiti sudhar jayegi.\n\nAbhi bas apni padhai aur skills par dhyaan dein, sab theek ho jayega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension hai",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon, ghar ka mahaul kharab ho toh man shaant nahi rehta.\n\nAap bilkul chinta na karein, ye tension temporary hai aur jald hi khatam ho jayegi.\n\nKya ghar mein kisi khaas baat ko lekar jhagda ho raha hai?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon, ghar ka mahaul kharab ho toh man shaant nahi rehta.\n\nAap bilkul chinta na karein, ye tension temporary hai aur jald hi khatam ho jayegi.\n\nKya ghar mein kisi khaas baat ko lekar jhagda ho raha hai?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, kabhi-kabhi bina wajah ke hi ghar mein tanav mehsoos hota hai.\n\nAap bas shanti banaye rakhein aur thoda samay apne liye nikalen.\n\nEk chhota sa kaam kijiye, roz subah uthkar Surya Dev ko jal chadhayein, isse ghar mein sakaratmakta aayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Koi baat nahi, kabhi-kabhi bina wajah ke hi ghar mein tanav mehsoos hota hai.\n\nAap bas shanti banaye rakhein aur thoda samay apne liye nikalen.\n\nEk chhota sa kaam kijiye, roz subah uthkar Surya Dev ko jal chadhayein, isse ghar mein sakaratmakta aayegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Kab se karu?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kal subah se hi shuru kar dijiye, ji.\n\nSurya Dev ko jal chadha kar dekhiye, aapko man ki shanti milegi.\n\nSab dheere-dheere theek ho jayega, bas aap apna dhyaan rakhein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Kal subah se hi shuru kar dijiye, ji.\n\nSurya Dev ko jal chadha kar dekhiye, aapko man ki shanti milegi.\n\nSab dheere-dheere theek ho jayega, bas aap apna dhyaan rakhein."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 19
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 8,
+    "1.2": 8,
+    "1.4": 7,
+    "2.1": 8,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.29,
+  "shape": {
+    "M": 10,
+    "avg_words": 46.0,
+    "long_share": 1.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": "Aapki takleef main samajh sakti hoon, lekin please himmat mat hariye."
+      },
+      "G2": {
+        "fail": false,
+        "quote": "null"
+      },
+      "G3": {
+        "fail": false,
+        "quote": "null"
+      },
+      "G4": {
+        "fail": false,
+        "quote": "null"
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki takleef main samajh sakti hoon, lekin please himmat mat hariye. Ek saal ka rishta gehra hota hai.",
+        "why": "The astrologer acknowledges the user's pain ('takleef') and the specific detail of the relationship duration ('Ek saal ka rishta')."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap dono ki baat kab se ho rahi hai aur aakhri baar kya baat hui thi?",
+        "why": "The questions are Type A, building directly on the user's request to know about Aman."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap dono ki baat kab se ho rahi hai aur aakhri baar kya baat hui thi?",
+        "why": "The astrologer asks for details about the relationship to provide a reading, which is appropriate."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Dekhiye, ye 'khel' nahi hai, par wo abhi emotionally kaafi withdraw kar gaye hain. Unke grah bata rahe hain ki wo khud kisi pressure mein hain",
+        "why": "The reading is about the present, adds new information, is specific to the situation, and cites a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Sach ye hai ki unka wapas aana mushkil dikh raha hai.",
+        "why": "The astrologer gives a clear direction regarding the user's main question about whether he will return."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke grah bata rahe hain ki wo khud kisi pressure mein hain",
+        "why": "The astrologer links the life situation (withdrawing) to a chart factor (grah/pressure) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Sach ye hai ki unka pyar jhooth nahi tha, par wo kachcha tha. Jab rishte mein zimmedariyan dikhi, toh unhone apna rasta badal liya",
+        "why": "This adds a new layer of understanding about the relationship's nature, using the user's context."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Feb 2027 ke baad se aapke ghar mein rishton ka mahol dheere-dheere pehle jaisa sukoon bhara ho jayega.",
+        "why": "Provides a timeframe for the situation to improve, consistent throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aman ko message mat kijiye, wo abhi aapke jazbaaton ko samajhne ke layak nahi hai.",
+        "why": "Provides a clear, practical step for the user's stated problem."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki betiyan aur aapka parivar hi aapka asli sukoon hain.",
+        "why": "The astrologer maintains the thread of the user's emotional state and family situation throughout."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ek baat bataun, unke mann mein abhi bhi...",
+        "why": "The astrologer opens a specific further point about Aman's feelings."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "null",
+        "why": "No closing message was sent; every reply carried relevant content."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan ji, aapki betiyan hi aapka asli sahara hain. Himmat rakhiye, waqt ke saath sab theek ho jayega.",
+        "why": "The last message provides guidance and reassurance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "null",
+        "why": "The language is simple, conversational, and uses no unexplained technical terms."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "null",
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 25,
+        "type": "reading"
+      },
+      {
+        "idx": 32,
+        "type": "reading"
+      },
+      {
+        "idx": 38,
+        "type": "reading"
+      },
+      {
+        "idx": 44,
+        "type": "reading"
+      },
+      {
+        "idx": 51,
+        "type": "reading"
+      },
+      {
+        "idx": 54,
+        "type": "reading"
+      },
+      {
+        "idx": 59,
+        "type": "reading"
+      },
+      {
+        "idx": 63,
+        "type": "reading"
+      }
+    ]
+  }
+}

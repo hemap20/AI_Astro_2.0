@@ -1,0 +1,195 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 8,
+    "1.4": 1,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 4,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": 8,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 4,
+    "4.1": 1,
+    "4.3": 7
+  },
+  "gate_fail": [],
+  "overall": 6.19,
+  "shape": {
+    "M": 10,
+    "avg_words": 38.0,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 1,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke mann mein ye sawaal hai, main bilkul samajh sakti hoon.",
+        "why": "Acknowledges the user's feelings and the question about the person."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Yeh sab shuru kaise hua? Aap dono ki baat-cheet kitni hoti hai aur kya aapne kabhi apne dil ki baat kahi hai?",
+        "why": "All questions are Type A, building directly on the user's input."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 1,
+        "quote": "",
+        "why": "The astrologer never asks for the other person's name or birth details."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke mann mein aapke liye feelings toh hain, par wo apni baaton ko khul kar zahir karne mein thode kachha khaate hain.",
+        "why": "The reading is about the present, new, and specific, but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Unke mann mein aapke liye feelings toh hain, par wo apni baaton ko khul kar zahir karne mein thode kachha khaate hain.",
+        "why": "Provides a clear direction regarding the user's question about feelings."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Aapke liye aage chal kar arranged marriage ke yog zyada strong hain",
+        "why": "Mentions 'yog' but provides no specific chart factor or explanation."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Personal baatein share karna dikhata hai ki wo aap par trust karte hain.",
+        "why": "Uses the user's detail about personal conversations to build depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke liye aage chal kar arranged marriage ke yog zyada strong hain, jo 2027 ke baad bankar aa rahe hain.",
+        "why": "Provides a consistent time window."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Shaadi ke chances zero nahi hain, par 2027 mein aapke liye nayi shuruaat ke strong yog hain.",
+        "why": "Addresses the marriage question while acknowledging the current situation."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aane wale mahino mein wo aapse personal baatein share karenge, wahi aapke liye sabse bada ishara hoga.",
+        "why": "Points to a specific future development."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki takleef main samajh sakti hoon, par himmat mat hariye.",
+        "why": "No early close; every message provides value."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Udaas mat hoiye, waqt ke saath sab theek ho jata hai.",
+        "why": "The last message provides guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke mann mein aapke liye feelings toh hain, par wo apni baaton ko khul kar zahir karne mein thode kachha khaate hain.",
+        "why": "Uses simple, conversational language."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 8,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "reading"
+      },
+      {
+        "idx": 23,
+        "type": "reading"
+      },
+      {
+        "idx": 25,
+        "type": "reading"
+      },
+      {
+        "idx": 28,
+        "type": "reading"
+      },
+      {
+        "idx": 30,
+        "type": "reading"
+      },
+      {
+        "idx": 32,
+        "type": "reading"
+      }
+    ]
+  }
+}

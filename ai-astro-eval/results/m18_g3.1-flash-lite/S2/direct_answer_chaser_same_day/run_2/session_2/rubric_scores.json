@@ -1,0 +1,175 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 8,
+    "1.4": 7,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 4,
+    "2.6": 9,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 7.18,
+  "shape": {
+    "M": 6,
+    "avg_words": 41.0,
+    "long_share": 0.83
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Humne aapki shaadi aur career ki baat ki thi.",
+        "why": "The astrologer acknowledges the previous chat context regarding marriage and career."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Ye jo rishta abhi chal raha hai, kya wo aapko pasand hai?",
+        "why": "All questions asked are Type A, building on the user's previous statements."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapne bataya tha ki rishta chal raha hai, kya wahan koi tension hai?",
+        "why": "The astrologer asks about the relationship mentioned by the user with a clear reason."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli ke hisaab se, shaadi ke liye acche yog March 2027 se shuru ho rahe hain.",
+        "why": "The reading is about the future, new, specific, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "shaadi ke liye acche yog March 2027 se shuru ho rahe hain.",
+        "why": "Provides a clear direction and time window for the main question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke chart mein aarthik sthiti aur career mein sudhar March 2027 ke baad se hi shuru ho raha hai.",
+        "why": "Links a life statement (career improvement) to a chart factor (chart)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapne bataya tha ki rishta chal raha hai, kya wahan koi tension hai?",
+        "why": "Uses the user's detail about the relationship to build depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "February 2027 ka dusra hafta ghar mein shanti layega.",
+        "why": "Gives a specific week, which is too precise and not a window."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 9,
+        "quote": "24 November se Hanuman Chalisa shuru kijiye, ye tension kam karne mein madad karega.",
+        "why": "Tied to the cause (tension), includes how/when, and a real-life step."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Pareshan mat hoiye, ghar ki tension aur naukri ki sthiti dono February-March 2027 ke aas-paas se behtar hone lagenge.",
+        "why": "Answers both questions (tension and money) in a stated order."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapne bataya tha ki rishta chal raha hai, kya wahan koi tension hai?",
+        "why": "Opens a specific further layer regarding the relationship tension."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "24 November se Hanuman Chalisa shuru kijiye, ye tension kam karne mein madad karega.",
+        "why": "No closing message and every reply carries reading or guidance."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "24 November se Hanuman Chalisa shuru kijiye, ye tension kam karne mein madad karega.",
+        "why": "The last message is real guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Grahon ki chaal mein ek tarikh nahi hoti",
+        "why": "Uses easy, conversational language with no technical jargon."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "both"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "both"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      }
+    ]
+  }
+}

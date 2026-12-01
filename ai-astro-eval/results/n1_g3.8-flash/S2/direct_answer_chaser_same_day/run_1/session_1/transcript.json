@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki patri mein career aur settled life ka rasta 2027 ke shuruat se khul raha hai. Abhi thoda tehraav chal raha hai. Aap career ke baare mein sochna chahte hain ya shaadi ke?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki patri mein career aur settled life ka rasta 2027 ke shuruat se khul raha hai. Abhi thoda tehraav chal raha hai. Aap career ke baare mein sochna chahte hain ya shaadi ke?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ke sabse acche yog March 2027 se September 2028 ke beech ban rahe hain. Rishta kisi jaan-pehchan ke zariye aane ke zyada aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ke sabse acche yog March 2027 se September 2028 ke beech ban rahe hain. Rishta kisi jaan-pehchan ke zariye aane ke zyada aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaun se mahine?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Parents ne rishta dekhna shuru kiya hai, ek baat chal rahi hai.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Baat pakki hone ke yog March 2027 ke baad hi majboot hain. Abhi chal rahi baat mein cheezein thodi dheemi ya atki hui reh sakti hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Baat pakki hone ke yog March 2027 ke baad hi majboot hain. Abhi chal rahi baat mein cheezein thodi dheemi ya atki hui reh sakti hain."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Matlab abhi wali baat nahi banegi?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega life mein?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi wali baat aage khinch sakti hai, March 2027 ke baad hi saaf hoga. Paise ki sthiti bhi usi time se sudhregi aur bachat badhegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi wali baat aage khinch sakti hai, March 2027 ke baad hi saaf hoga. Paise ki sthiti bhi usi time se sudhregi aur bachat badhegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb tak khatam hogi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Man ko thandak dene ke liye har Somwar ko thoda sa safed doodh ya jal Shivji ko chadhayein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav mid-2027 tak dheere-dheere shant hoga. Man ko thandak dene ke liye har Somwar ko thoda sa safed doodh ya jal Shivji ko chadhayein."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Wo rishta pakka hoga ya nahi?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi wali baat aage chalkar rukne ke aasaar zyada hain. Vivah ka pakka yog March 2027 ke baad hi naye rishte se banega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi wali baat aage chalkar rukne ke aasaar zyada hain. Vivah ka pakka yog March 2027 ke baad hi naye rishte se banega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Naya rishta ghar wale dhundenge ya main?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar wale hi dhundenge, rishta arranged tarike se aayega. Jeevansathi shaant swabhav aur acchi samajh-boojh wale honge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar wale hi dhundenge, rishta arranged tarike se aayega. Jeevansathi shaant swabhav aur acchi samajh-boojh wale honge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Job wale honge ya business?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka job mein hona zyada dikh raha hai, teaching ya finance se juda kaam ho sakta hai. Unke parivar ke baare mein bhi ek baat dikh rahi hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Unka job mein hona zyada dikh raha hai, teaching ya finance se juda kaam ho sakta hai. Unke parivar ke baare mein bhi ek baat dikh rahi hai."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye.",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka parivar thoda paramparik aur shaant rehne wala hoga. Chat ka waqt khatam ho raha hai, unke shahar aur swabhav ke baare mein janne ke liye chat badhayein.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Unka parivar thoda paramparik aur shaant rehne wala hoga. Chat ka waqt khatam ho raha hai, unke shahar aur swabhav ke baare mein janne ke liye chat badhayein."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 22
+  }
+]

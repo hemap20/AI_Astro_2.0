@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste, bataiye aap kis baare mein janna chahte hain? Kaam ya shaadi ki baat karein?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste, bataiye aap kis baare mein janna chahte hain? Kaam ya shaadi ki baat karein?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi. Kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta pakka hone ke aasar zyada hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta pakka hone ke aasar zyada hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me final hoga?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa ne rishta dekha hai ek.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Wahi fix hoga ya koi aur?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 ke aas-paas baat pakki hone ki zyada sambhavna hai. Rishta parivar ke zariye hi dikh raha hai, par abhi thoda intezar aur samajhna theek rahega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "March 2027 ke aas-paas baat pakki hone ki zyada sambhavna hai. Rishta parivar ke zariye hi dikh raha hai, par abhi thoda intezar aur samajhna theek rahega."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Wahi wala rishta final hoga ya naya aayega?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Naya rishta aane ki sambhavna zyada hai, kyunki abhi ke rishte mein baatein thodi ulajh sakti hain. Partner shant aur achhi padhai wale milenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Naya rishta aane ki sambhavna zyada hai, kyunki abhi ke rishte mein baatein thodi ulajh sakti hain. Partner shant aur achhi padhai wale milenge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi meri?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ka yog March 2027 se September 2028 ke beech strong ban raha hai. Accounts, tech ya communication se judi line aapke liye behtar rahegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Job ka yog March 2027 se September 2028 ke beech strong ban raha hai. Accounts, tech ya communication se judi line aapke liye behtar rahegi."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me exact?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "March se June 2027 ke dauran offer aane ke sabse tez asar hain. Kaam ke maamle mein chart ek khaas mod bhi dikha raha hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March se June 2027 ke dauran offer aane ke sabse tez asar hain. Kaam ke maamle mein chart ek khaas mod bhi dikha raha hai."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Pichhe kaam ka jo mod dikh raha tha, wo thoda bahar nikalne ka rasta banata hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak dheere-dheere shant hoga. Pichhe kaam ka jo mod dikh raha tha, wo thoda bahar nikalne ka rasta banata hai."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Theek hai.",
+    "sec": 210,
+    "idx": 19
+  }
+]

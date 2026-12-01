@@ -1,0 +1,137 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaise hain aap?\n\nAaj kal kya chal raha hai aapki life mein? Kuch khaas pareshani ya koi sawal jo aapke mann mein hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaise hain aap?\n\nAaj kal kya chal raha hai aapki life mein? Kuch khaas pareshani ya koi sawal jo aapke mann mein hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Thik hu. Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai mujhe. Aap ghar ki tension aur shaadi ke yog ko lekar chintit the.\n\nMain wahi dekh rahi hoon—March 2027 se aapke liye rishte aur financial halat, dono mein kafi sudhar dikh raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai mujhe. Aap ghar ki tension aur shaadi ke yog ko lekar chintit the.\n\nMain wahi dekh rahi hoon—March 2027 se aapke liye rishte aur financial halat, dono mein kafi sudhar dikh raha hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me shaadi pakki hogi?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rahe, ek abhi chal bhi raha h.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada chances hain ki usi samay baat aage badhe. March ke aas-paas yog bahut strong ban rahe hain.\n\nJo rishta abhi ghar par chal raha hai, uske baare mein kya lagta hai aapko? Aapki usse baat hui ya abhi sirf gharwale hi dekh rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Zyada chances hain ki usi samay baat aage badhe. March ke aas-paas yog bahut strong ban rahe hain.\n\nJo rishta abhi ghar par chal raha hai, uske baare mein kya lagta hai aapko? Aapki usse baat hui ya abhi sirf gharwale hi dekh rahe hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month kaunsa hai?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, baat nahi hui.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "March se yog shuru ho rahe hain, par April-May 2027 ka samay zyada strong hai jab baat pakki ho sakti hai.\n\nAbhi baat nahi hui toh chinta mat kijiye, ye normal hai. Grah badalte hi gharwale bhi aapse baat karne ke liye kahenge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March se yog shuru ho rahe hain, par April-May 2027 ka samay zyada strong hai jab baat pakki ho sakti hai.\n\nAbhi baat nahi hui toh chinta mat kijiye, ye normal hai. Grah badalte hi gharwale bhi aapse baat karne ke liye kahenge."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "April ya May, exact kaunsa mahina?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "April ka mahina zyada strong dikh raha hai. Us samay grah-nakshatra aise hain ki rishte mein baat pakki hone ke yog sabse zyada banenge. Aap bas thoda sabr rakhein, sab theek hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "April ka mahina zyada strong dikh raha hai. Us samay grah-nakshatra aise hain ki rishte mein baat pakki hone ke yog sabse zyada banenge. Aap bas thoda sabr rakhein, sab theek hoga."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "March-April 2027 se hi financial flow aur career mein sudhar dikh raha hai. Naye moke isi dauran banenge.\n\nThoda sabr rakhein, aapki mehnat rang layegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "March-April 2027 se hi financial flow aur career mein sudhar dikh raha hai. Naye moke isi dauran banenge.\n\nThoda sabr rakhein, aapki mehnat rang layegi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kb tak khatam hogi?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ko lekar pareshan mat hoiye.\n\nFebruary 2027 se mahaul dhire-dhire shant hone lagega aur June tak aapko puri tarah se rahat mil jayegi. Sab sambhal jayega, bas thoda sabr rakhein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Ghar ki tension ko lekar pareshan mat hoiye.\n\nFebruary 2027 se mahaul dhire-dhire shant hone lagega aur June tak aapko puri tarah se rahat mil jayegi. Sab sambhal jayega, bas thoda sabr rakhein."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  }
+]

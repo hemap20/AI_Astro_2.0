@@ -1,0 +1,83 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi aur ye ladka mere liye shi h ya nhi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka dob h.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Kundali arranged rishte ki taraf zyada ishara karti hai, is ladke ke sath thoda ruk kar soch samajhkar faisla lein.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Kundali arranged rishte ki taraf zyada ishara karti hai, is ladke ke sath thoda ruk kar soch samajhkar faisla lein."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Matlab shi hai ya nahi?",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Maine do baar mila h, bahut gussa karta hai.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ye ladka sahi hai mere liye ya nahi?",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Nahi, ye ladka aapke liye theek nahi lag raha. Gussa aage badh sakta hai, aur aapko shant nature ka partner milne ke yog hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Nahi, ye ladka aapke liye theek nahi lag raha. Gussa aage badh sakta hai, aur aapko shant nature ka partner milne ke yog hain."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaunse mahine me shadi hogi?",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 me shuruat ke mahine, khaaskar March se June ke beech baat pakki hone ke sabse zyada chances hain. Ghar wale hi rishta layenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Saal 2027 me shuruat ke mahine, khaaskar March se June ke beech baat pakki hone ke sabse zyada chances hain. Ghar wale hi rishta layenge."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 11
+  }
+]

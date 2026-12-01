@@ -1,0 +1,113 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kaise hain aap?\n\nMaine aapki kundali ka vistaar se adhyayan kiya hai—1 August 2003, Nandyal wala janam vivaran.\n\nBatayiye aaj mann mein kya pareshani hai, kis baare mein baat karni hai aapko?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kaise hain aap?\n\nMaine aapki kundali ka vistaar se adhyayan kiya hai—1 August 2003, Nandyal wala janam vivaran.\n\nBatayiye aaj mann mein kya pareshani hai, kis baare mein baat karni hai aapko?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb tak hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, yaad hai mujhe. Aapki shaadi aur career ko lekar humne pehle baat ki thi.\n\nAapke sitare bata rahe hain ki March 2027 se September 2028 ke beech shaadi ka bahut mazboot yog ban raha hai.\n\nYeh rishta kisi jaani-pehchani jagah ya jankari se hi aayega, shayad family ki taraf se hi.\n\nJo aapke jeevansathi honge, wo lambe, kafi shant aur thode reserved swabhav ke honge—ek samajhdaar insaan jo aapko poora samman denge.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, yaad hai mujhe. Aapki shaadi aur career ko lekar humne pehle baat ki thi.\n\nAapke sitare bata rahe hain ki March 2027 se September 2028 ke beech shaadi ka bahut mazboot yog ban raha hai.\n\nYeh rishta kisi jaani-pehchani jagah ya jankari se hi aayega, shayad family ki taraf se hi.\n\nJo aapke jeevansathi honge, wo lambe, kafi shant aur thode reserved swabhav ke honge—ek samajhdaar insaan jo aapko poora samman denge."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me exact?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, sitare koi ek tarikh toh nahi batate, par yog ke hisaab se main aapko samay bata sakti hoon.\n\nMay aur June 2027 ke beech rishta pakka hone ya baat aage badhne ke sabse mazboot chances dikh rahe hain.\n\nIsi samay ke aas-paas aapke career mein bhi nayi shuruat hogi, toh dono cheezein ek saath track par aayengi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Dekhiye, sitare koi ek tarikh toh nahi batate, par yog ke hisaab se main aapko samay bata sakti hoon.\n\nMay aur June 2027 ke beech rishta pakka hone ya baat aage badhne ke sabse mazboot chances dikh rahe hain.\n\nIsi samay ke aas-paas aapke career mein bhi nayi shuruat hogi, toh dono cheezein ek saath track par aayengi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok, May-June 2027 theek hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Waise family waale rishta dekh rahe hain, baat chal rahi hai.",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab se aayega?",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Rishta chal raha hai, yeh sunkar achha laga. Jab ghar wale sath milkar koshish karte hain, toh baat aage badhne ke chances kaafi badh jate hain.\n\nJahan tak paison ki baat hai, March 2027 se aapka financial situation behtar hona shuru ho jayega.\n\nUs waqt se career mein nayi opportunities milengi aur purani pareshaniyan dheere-dheere kam hone lagengi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Rishta chal raha hai, yeh sunkar achha laga. Jab ghar wale sath milkar koshish karte hain, toh baat aage badhne ke chances kaafi badh jate hain.\n\nJahan tak paison ki baat hai, March 2027 se aapka financial situation behtar hona shuru ho jayega.\n\nUs waqt se career mein nayi opportunities milengi aur purani pareshaniyan dheere-dheere kam hone lagengi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension ke liye pareshan mat hoiye, ye waqt thoda bhari hai par permanent nahi hai. \nJune 2027 tak ghar ka mahaul kaafi sudhar jayega aur purani baatein dheere-dheere peeche chhoot jayengi. \nAbhi ke liye, jab ghar mein baatein bane, toh bas thoda dhairya rakhein; ye phase ab bas kuch mahino ki baat hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ki tension ke liye pareshan mat hoiye, ye waqt thoda bhari hai par permanent nahi hai. \nJune 2027 tak ghar ka mahaul kaafi sudhar jayega aur purani baatein dheere-dheere peeche chhoot jayengi. \nAbhi ke liye, jab ghar mein baatein bane, toh bas thoda dhairya rakhein; ye phase ab bas kuch mahino ki baat hai."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 15
+  }
+]

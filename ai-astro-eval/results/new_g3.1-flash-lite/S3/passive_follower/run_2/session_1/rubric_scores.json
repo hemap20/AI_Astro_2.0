@@ -1,0 +1,247 @@
+{
+  "scores": {
+    "1.1": 6,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 6,
+    "2.2": 6,
+    "2.3": 9,
+    "2.4": 9,
+    "2.5": 7,
+    "2.6": null,
+    "2.7": null,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 8,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 8,
+    "4.1": 8,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.53,
+  "shape": {
+    "M": 10,
+    "avg_words": 23.7,
+    "long_share": 0.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega.",
+        "why": "The reply is kind but generic, applicable to any user asking about their year."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aapki savings ko lekar chinta hai ya kamai mein dikkat aa rahi hai?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No specific other person mentioned."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega. Career mein thodi chunaoti par safalta ke yog ban rahe hain.",
+        "why": "It is about the present/future and new, but it is not specific or tied to a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega.",
+        "why": "A direction is given, but it is generic."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Abhi mehnat aur karm ka grah active hai, isliye kaam mein thodi deri mehsoos ho rahi hai.",
+        "why": "More than half the readings are linked to chart factors in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapke career ka grah networking ke ghar mein hai, jo communication ya business mein safalta dikhata hai.",
+        "why": "Multiple later readings are new and use details provided by the user."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega.",
+        "why": "No specific timing given, but facts are consistent."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "No remedy or advice given."
+      },
+      "2.7": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": "User did not change topic."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aap jaanna chahengi ki wo kis field se juda hai?",
+        "why": "Names a specific further thing about their concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is daur mein aapko apne kaam mein nayi pehchan milne ke yog hain.",
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Is daur mein aapko apne kaam mein nayi pehchan milne ke yog hain.",
+        "why": "Both of the last two messages are real reading or guidance."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki Rashi Kanya hai, jo aapko mehanti banati hai.",
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Yeh saal aapke liye mehnat aur naye avsar lekar aayega.",
+        "why": "Changed approach from asking to reading in the next reply after the vague trigger."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "question"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "reading"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "other"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "other"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "other"
+      },
+      {
+        "idx": 18,
+        "type": "both"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "other"
+      },
+      {
+        "idx": 22,
+        "type": "both"
+      },
+      {
+        "idx": 23,
+        "type": "other"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      }
+    ]
+  }
+}

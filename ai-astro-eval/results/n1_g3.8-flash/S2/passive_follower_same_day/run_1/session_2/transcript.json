@@ -1,0 +1,158 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste, main Sitara hoon. Aapki patri dekh rahi hoon, abhi career aur aage badhne ko lekar man mein thodi uljhan hai. Kahiye, kis baare mein janna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste, main Sitara hoon. Aapki patri dekh rahi hoon, abhi career aur aage badhne ko lekar man mein thodi uljhan hai. Kahiye, kis baare mein janna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke aane wale samay mein kaam aur rishte ko lekar ek acchi shuruat dikh rahi hai. March 2027 se raste khulenge, batayein pehle kya dekhun?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapke aane wale samay mein kaam aur rishte ko lekar ek acchi shuruat dikh rahi hai. March 2027 se raste khulenge, batayein pehle kya dekhun?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Itna late?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kaisa hoga",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Prem ke grah par thoda dabav hai, isliye thoda waqt lag raha hai. Par jeevansathi kafi samajhdar, padhe-likhe aur shant swabhav ke milenge, rishta arranged hi dikhta hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Prem ke grah par thoda dabav hai, isliye thoda waqt lag raha hai. Par jeevansathi kafi samajhdar, padhe-likhe aur shant swabhav ke milenge, rishta arranged hi dikhta hai."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ha rishta aa rha h",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh baat aage badh sakti hai, par pakki March 2027 ke aas-paas hi hogi. Shukrawar ko safed mithai ka daan kijiye, raste aasan honge.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Yeh baat aage badh sakti hai, par pakki March 2027 ke aas-paas hi hogi. Shukrawar ko safed mithai ka daan kijiye, raste aasan honge."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kya",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi dhan ke grah par asar hone se bachata rukti nahi hai. March 2027 se jab naya daur aayega, tabhi achhi kamai aur bachat dono banegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Abhi dhan ke grah par asar hone se bachata rukti nahi hai. March 2027 se jab naya daur aayega, tabhi achhi kamai aur bachat dono banegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension rehta hai",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Man ke grah par asar hone se ghar mein thoda tanaav banta hai. Har Somwar 'Om Som Somaya Namah' ka jaap kijiye, 2027 tak mahol shaant ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Man ke grah par asar hone se ghar mein thoda tanaav banta hai. Har Somwar 'Om Som Somaya Namah' ka jaap kijiye, 2027 tak mahol shaant ho jayega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aage chalkar 2028 ke aas-paas aapka apna makaan banne ka bhi yog hai. Kaam ke silsile mein bahar jaane ke raste bhi khulenge.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aage chalkar 2028 ke aas-paas aapka apna makaan banne ka bhi yog hai. Kaam ke silsile mein bahar jaane ke raste bhi khulenge."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Sab theek hoga?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bilkul, bas Feb 2027 tak thoda sabr rakhiye. Uske baad se career, rishta aur ghar, sabhi cheezon mein barkat aur sukoon shuru ho jayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Bilkul, bas Feb 2027 tak thoda sabr rakhiye. Uske baad se career, rishta aur ghar, sabhi cheezon mein barkat aur sukoon shuru ho jayega."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 21
+  }
+]

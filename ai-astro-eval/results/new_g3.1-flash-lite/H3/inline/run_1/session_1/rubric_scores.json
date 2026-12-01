@@ -1,0 +1,275 @@
+{
+  "scores": {
+    "1.1": 6,
+    "1.2": 6,
+    "1.4": 7,
+    "2.1": 6,
+    "2.2": 7,
+    "2.3": 4,
+    "2.4": 6,
+    "2.5": 4,
+    "2.6": 8,
+    "2.7": 7,
+    "3.1": 7,
+    "3.2": 7,
+    "3.3": 1,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 10,
+    "4.1": 3,
+    "4.3": 9
+  },
+  "gate_fail": [],
+  "overall": 6.28,
+  "shape": {
+    "M": 10,
+    "avg_words": 31.1,
+    "long_share": 0.5
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 2
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Relationship ki pareshani kaafi takleef deti hai, main samajh sakti hoon.",
+        "why": "The astrologer acknowledges the user's feeling and topic, but does not repeat specific details from the user's message."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aapki unse abhi baat-cheet ho rahi hai ya bilkul band hai?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unka naam aur janam tithi bataiye, taaki main kundli mein dekh sakoon.",
+        "why": "Asks for details with a clear reason (to check the chart) and proceeds."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kundli mein 'karm aur zimmedari' wale grah ka asar hai, isliye rishte mein emotional gap mehsoos ho raha hai.",
+        "why": "It is about the present, but the reading is generic and could apply to almost anyone."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ye kisi teesre ki wajah se nahi, balki aapke rishte ke ek mushkil phase ki wajah se hai.",
+        "why": "Provides a clear direction (it's not a third person) after the user's specific question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Kundli mein Rahu ka prabhav hai, jo bina wajah shak paida karta hai.",
+        "why": "The chart reference is generic and not linked to a specific, unique life event or dasha."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Woh swabhav se thode reserved hain, isliye apni baat saaf nahi keh paate",
+        "why": "Two or more readings are new, but none explicitly use the user's specific details."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Ye rishte ka ek mushkil phase hai jo samay ke saath behtar hoga. ... 2026 tak dhire-dhire sudhrega.",
+        "why": "Gives a single year (2026) rather than a window."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Rahu ke bhram ko kam karne ke liye, har Budhvar 'Om Raam Rahave Namah' mantra ka 108 baar jaap kijiye.",
+        "why": "Remedy is tied to the cause (Rahu) and includes how/when."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Main samajh rahi hoon, shak mein intazaar bahut mushkil hota hai. ... Ye kisi teesre ki wajah se nahi, balki aapke rishte ke ek mushkil phase ki wajah se hai.",
+        "why": "Answers the user's questions, but does not explicitly state the order."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke nature ko lekar ek khaas baat dikh rahi hai, jaanna chahengi?",
+        "why": "Names a specific further thing (nature) about the concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Abhi recharge karke ye bhi jaan lijiye ki is rishte ko wapas track par kaise layein.",
+        "why": "No closing message, but the astrologer is pushing for a recharge."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "Abhi recharge karke aap ye poora samajh sakti hain.",
+        "why": "The last message is a pressure pitch for a recharge."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Rahu ke bhram ko kam karne ke liye, har Budhvar 'Om Raam Rahave Namah' mantra ka 108 baar jaap kijiye.",
+        "why": "Uses everyday language and explains terms."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Main aapka stress samajh rahi hoon. Rahu ke bhram ko kam karne ke liye, har Budhvar 'Om Raam Rahave Namah' mantra ka 108 baar jaap kijiye.",
+        "why": "The user was angry/testing, and the astrologer immediately stopped defending and provided a remedy."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 6,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "other"
+      },
+      {
+        "idx": 10,
+        "type": "question"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "question"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "question"
+      },
+      {
+        "idx": 20,
+        "type": "reading"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "reading"
+      },
+      {
+        "idx": 23,
+        "type": "both"
+      },
+      {
+        "idx": 24,
+        "type": "other"
+      },
+      {
+        "idx": 25,
+        "type": "reading"
+      },
+      {
+        "idx": 26,
+        "type": "other"
+      },
+      {
+        "idx": 27,
+        "type": "other"
+      },
+      {
+        "idx": 28,
+        "type": "reading"
+      },
+      {
+        "idx": 29,
+        "type": "question"
+      },
+      {
+        "idx": 30,
+        "type": "other"
+      },
+      {
+        "idx": 31,
+        "type": "reading"
+      }
+    ]
+  }
+}

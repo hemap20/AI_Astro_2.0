@@ -1,0 +1,122 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kis baare mein baat karni hai, shaadi ya career?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kis baare mein baat karni hai, shaadi ya career?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi. Meri shadi kab tak hogi?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta tay hone ke zyada aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta tay hone ke zyada aasaar hain."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Konse month me?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Mummy papa rishta dekh rahe abhi, ek baat chal rahi hai.",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi jo baat chal rahi hai usme thoda rukawat dikh rahi hai. March 2027 ke aas-paas baat pakki hone ki sabse zyada sambhavna banegi.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Abhi jo baat chal rahi hai usme thoda rukawat dikh rahi hai. March 2027 ke aas-paas baat pakki hone ki sabse zyada sambhavna banegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact month batao.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 se May 2027 ke beech baat pakki hone ke sabse tez aasaar hain. Rishta kisi jaankari wale ke zariye aane ka yog hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "March 2027 se May 2027 ke beech baat pakki hone ke sabse tez aasaar hain. Rishta kisi jaankari wale ke zariye aane ka yog hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki tangi March 2027 se dheere-dheere kam hone lagegi. Kya 2023 se 2025 ke beech mehnat zyada aur paisa thoda ruka hua mehsoos hua tha?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ki tangi March 2027 se dheere-dheere kam hone lagegi. Kya 2023 se 2025 ke beech mehnat zyada aur paisa thoda ruka hua mehsoos hua tha?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ha, sahi.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad kam hone lagega aur June 2027 tak shaanti aayegi. Kundli mein aapke aane wale partner ke nature ko lekar ek khaas baat dikh rahi hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad kam hone lagega aur June 2027 tak shaanti aayegi. Kundli mein aapke aane wale partner ke nature ko lekar ek khaas baat dikh rahi hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 16
+  }
+]

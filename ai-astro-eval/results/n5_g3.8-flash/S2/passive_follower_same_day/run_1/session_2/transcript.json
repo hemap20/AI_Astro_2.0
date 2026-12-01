@@ -1,0 +1,161 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kahiye, aaj kis baare mein baat karna chahte hain, career ya shaadi?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kahiye, aaj kis baare mein baat karna chahte hain, career ya shaadi?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta tay hone ki zyada sambhavna hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Ghar walon ki pasand se rishta tay hone ki zyada sambhavna hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, rishta dekh rahe hai wo.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Partner lambe, shant aur achhe padhe-likhe honge. Kundli mein unke pariwar ko lekar bhi ek khas baat dikh rahi hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Partner lambe, shant aur achhe padhe-likhe honge. Kundli mein unke pariwar ko lekar bhi ek khas baat dikh rahi hai."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka pariwar thoda paramparik aur baaton mein sankochi hoga. Shukra kamzor hone se thodi deri hoti hai, isliye shukrawar ko safed mithai daan kiya kijiye.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Unka pariwar thoda paramparik aur baaton mein sankochi hoga. Shukra kamzor hone se thodi deri hoti hai, isliye shukrawar ko safed mithai daan kiya kijiye."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko le k kya hai",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paise ki tangi March 2027 se dheere dheere kam hogi. Abhi paisa rukta nahi hai, par 2028 ke baad sthirta aane lagegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paise ki tangi March 2027 se dheere dheere kam hogi. Abhi paisa rukta nahi hai, par 2028 ke baad sthirta aane lagegi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak shaant hone ke aasaar hain. October 2028 ke aas-paas naya makaan lene ka bhi yog banta hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak shaant hone ke aasaar hain. October 2028 ke aas-paas naya makaan lene ka bhi yog banta hai."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kya 2023 se 2025 ke beech mehnat bahut zyada aur paise ki tangi rahi thi? Aage teaching ya finance line mein achha labh dikh raha hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Kya 2023 se 2025 ke beech mehnat bahut zyada aur paise ki tangi rahi thi? Aage teaching ya finance line mein achha labh dikh raha hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ha bht tension thi",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon. Ab March 2027 se kaam mein naye raste khulenge, aur communication ya hisab-kitab ke kaam se aamdani mein pakka sudhaar dikhega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Samajh sakti hoon. Ab March 2027 se kaam mein naye raste khulenge, aur communication ya hisab-kitab ke kaam se aamdani mein pakka sudhaar dikhega."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Okk",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Or kuch bataye",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "2027 se 2028 ke beech bahar jane ka yog bhi hai. Hamara samay yahan pura ho raha hai, aage ki baat ke liye chat extend kar lijiye.",
+    "sec": 255,
+    "raw_response": {
+      "message": "2027 se 2028 ke beech bahar jane ka yog bhi hai. Hamara samay yahan pura ho raha hai, aage ki baat ke liye chat extend kar lijiye."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 21
+  }
+]

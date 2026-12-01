@@ -1,0 +1,194 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaise hain aap?\n\nPichli baar humne us naye rishte aur ghar ki tension par baat ki thi. Kya abhi bhi sab waisa hi hai, ya kuch naya badlaav aaya hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaise hain aap?\n\nPichli baar humne us naye rishte aur ghar ki tension par baat ki thi. Kya abhi bhi sab waisa hi hai, ya kuch naya badlaav aaya hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Waisa hi h",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Rishta dekh rhe h gharwale",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh sakti hoon ye kitna mushkil hai. Gharwalon ka dabav aur apni chinta bohot thaka deti hai.\n\nAapka apna kya mann hai? Kya aap abhi shaadi ke liye tayyar hain ya jaldbazi lag rahi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Hmm, samajh sakti hoon ye kitna mushkil hai. Gharwalon ka dabav aur apni chinta bohot thaka deti hai.\n\nAapka apna kya mann hai? Kya aap abhi shaadi ke liye tayyar hain ya jaldbazi lag rahi hai?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Jaldbazi h",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Sahi keh rahi hain aap, jab mann tayyar na ho toh har cheez jaldbazi hi lagti hai. \n\nGharwale kya kehte hain? Kya wo aapki baat sunne ke liye tayyar hain ya wo apni baat par adey hue hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Sahi keh rahi hain aap, jab mann tayyar na ho toh har cheez jaldbazi hi lagti hai. \n\nGharwale kya kehte hain? Kya wo aapki baat sunne ke liye tayyar hain ya wo apni baat par adey hue hain?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Adhe hue h",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Mujhe tension ho rhi h",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Pareshan mat hoiye, gharwalon ki zidd se tension hona bilkul natural hai.\n\nAap mat dariye, rishte ka sahi samay abhi thoda door hai, isliye aapka mann nahi maan raha.\n\nKya aapne unse saaf-saaf thoda waqt manga hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Pareshan mat hoiye, gharwalon ki zidd se tension hona bilkul natural hai.\n\nAap mat dariye, rishte ka sahi samay abhi thoda door hai, isliye aapka mann nahi maan raha.\n\nKya aapne unse saaf-saaf thoda waqt manga hai?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Nahi bol pa rhi",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rhega",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, bolne ki himmat thode waqt mein aa jayegi.\n\nPaison ki tension March 2027 tak rahegi, isliye sabr rakhein. Uske baad se kaam aur paison mein achha badlav aur stability aani shuru hogi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Koi baat nahi, bolne ki himmat thode waqt mein aa jayegi.\n\nPaison ki tension March 2027 tak rahegi, isliye sabr rakhein. Uske baad se kaam aur paison mein achha badlav aur stability aani shuru hogi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Bahut dur hai",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, ye intezar bohot bhari lagta hai, main samajhti hoon.\n\nGhar ki tension bhi mid-2027 tak dhire-dhire kam ho jayegi. Abhi bas ye mushkil phase nikal raha hai.\n\nTab tak bas khud ko stress se bacha kar rakhein, jaldi koi bada faisla mat lijiye.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, ye intezar bohot bhari lagta hai, main samajhti hoon.\n\nGhar ki tension bhi mid-2027 tak dhire-dhire kam ho jayegi. Abhi bas ye mushkil phase nikal raha hai.\n\nTab tak bas khud ko stress se bacha kar rakhein, jaldi koi bada faisla mat lijiye."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, itna sab ek saath handle karna kitna bhari hota hai.\n\nWaise, aapki kundli mein ek aisi khaas baat hai jo shayad aapka darr thoda kam kar de... jo insaan aage aapke jeevan mein aayenge, unka swabhav abhi ke rishton se bilkul alag hoga.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, itna sab ek saath handle karna kitna bhari hota hai.\n\nWaise, aapki kundli mein ek aisi khaas baat hai jo shayad aapka darr thoda kam kar de... jo insaan aage aapke jeevan mein aayenge, unka swabhav abhi ke rishton se bilkul alag hoga."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Kya",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Woh insaan kaafi shant aur padhe-likhe honge, shayad thode reserved bhi. Aapko unke saath wo sukoon milega jo abhi ghar par nahi mil raha. Ye rishta kisi jaankaar ke zariye hi aayega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Woh insaan kaafi shant aur padhe-likhe honge, shayad thode reserved bhi. Aapko unke saath wo sukoon milega jo abhi ghar par nahi mil raha. Ye rishta kisi jaankaar ke zariye hi aayega."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Aur kuch?",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bahut kuch hai.\n\nAapke career mein 2027 se kaafi badlav aur tarakki dikh rahi hai. Tab tak jo aap mehnat kar rahi hain, uska phal zaroor milega.\n\nAgar aap chahein toh hum aage career ke best fields ya ghar-property ke yog ke baare mein aur detail mein baat kar sakte hain. Kya hum continue karein?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Haan ji, bahut kuch hai.\n\nAapke career mein 2027 se kaafi badlav aur tarakki dikh rahi hai. Tab tak jo aap mehnat kar rahi hain, uska phal zaroor milega.\n\nAgar aap chahein toh hum aage career ke best fields ya ghar-property ke yog ke baare mein aur detail mein baat kar sakte hain. Kya hum continue karein?"
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 270,
+    "idx": 24
+  },
+  {
+    "role": "ASTRO",
+    "text": "Career ke liye teaching, finance, ya media-tech ke fields aapke liye bohot achhe rahenge. March 2027 se 2028 ka samay aapki growth ke liye kaafi strong hai.\n\nApne ghar ka yog 2028 se 2030 ke beech ban raha hai. Himmat mat hariye, aapki mehnat rang layegi.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Career ke liye teaching, finance, ya media-tech ke fields aapke liye bohot achhe rahenge. March 2027 se 2028 ka samay aapki growth ke liye kaafi strong hai.\n\nApne ghar ka yog 2028 se 2030 ke beech ban raha hai. Himmat mat hariye, aapki mehnat rang layegi."
+    },
+    "idx": 25
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 26
+  }
+]

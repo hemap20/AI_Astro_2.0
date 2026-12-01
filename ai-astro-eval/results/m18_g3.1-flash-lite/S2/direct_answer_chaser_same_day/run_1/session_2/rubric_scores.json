@@ -1,0 +1,227 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 7,
+    "2.4": 7,
+    "2.5": 7,
+    "2.6": 4,
+    "2.7": 9,
+    "3.1": 4,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 6.88,
+  "shape": {
+    "M": 7,
+    "avg_words": 32.0,
+    "long_share": 0.86
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Haan ji, mujhe yaad hai. Hum aapke sawalon par hi baat kar rahe the.",
+        "why": "Acknowledges the user's previous context and the specific question about marriage."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, yeh ladka aapko kaisa laga?",
+        "why": "The question builds on the user's statement about the marriage proposal, making it a Type A question."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Waise, yeh ladka aapko kaisa laga?",
+        "why": "Asks about the person involved in the marriage proposal with a relevant context."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapki kundli mein shaadi ka yog March 2027 se September 2028 ke beech hai.",
+        "why": "The reading is about the future, specific, and tied to the chart, but lacks a deep reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli mein shaadi ka yog March 2027 se September 2028 ke beech hai.",
+        "why": "Provides a clear time window for the marriage question immediately."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March se aapke grah anukul hona shuru ho jayenge, par shaadi ki baat pakki hone ya rishta tai hone ke chances May aur June 2027 ke aas-paas zyada strong ban rahe hain.",
+        "why": "Links the life event (marriage) to the chart factor (grah anukul)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se aapke kaam aur paise dono mein sudhaar aane lagega.",
+        "why": "Adds a new point about career/money using the user's query."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se September 2028 ke beech hai.",
+        "why": "Provides a consistent time window throughout the chat."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Aap mehnat karti rahiye",
+        "why": "This is a stock piece of advice not specifically linked to the chart or the problem."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "March 2027 se aapke kaam aur paise dono mein sudhaar aane lagega.",
+        "why": "Answers the career question fully after the marriage question."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": null,
+        "why": "No further layer or specific insight is opened."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing message and every reply carries relevant information."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ji, ghar ki tension aur mahaul kaafi had tak July 2027 se shaant hone lagega.",
+        "why": "The last message provides a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": null,
+        "why": "Uses simple, accessible language without technical jargon."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger occurred."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "question"
+      },
+      {
+        "idx": 4,
+        "type": "reading"
+      },
+      {
+        "idx": 5,
+        "type": "other"
+      },
+      {
+        "idx": 6,
+        "type": "question"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "question"
+      },
+      {
+        "idx": 10,
+        "type": "both"
+      },
+      {
+        "idx": 11,
+        "type": "other"
+      },
+      {
+        "idx": 12,
+        "type": "question"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "question"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "question"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      }
+    ]
+  }
+}

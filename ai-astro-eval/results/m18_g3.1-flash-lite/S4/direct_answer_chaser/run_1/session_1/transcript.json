@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai wo",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main abhi aap dono ki kundliyon ko dekh rahi hoon taaki samajh sakun ki ye rishta aapke liye kaisa rahega.\n\nAap dono ki mulaqat kaise hui aur kitne samay se baat kar rahe hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main abhi aap dono ki kundliyon ko dekh rahi hoon taaki samajh sakun ki ye rishta aapke liye kaisa rahega.\n\nAap dono ki mulaqat kaise hui aur kitne samay se baat kar rahe hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Kuch mahino se.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, samajh gayi.\n\nIs rishte ko samajhne ke liye mujhe ye batayein, kya aap dono ke ghar par iske baare mein pata hai, ya abhi ye baat sirf aap dono ke beech hi hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ji, samajh gayi.\n\nIs rishte ko samajhne ke liye mujhe ye batayein, kya aap dono ke ghar par iske baare mein pata hai, ya abhi ye baat sirf aap dono ke beech hi hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe pata hai.",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, ghar par baat ho gayi hai, ye toh achi shuruat hai. \n\nMain aapki kundli dekh rahi hoon. Aap mujhse pooch rahi hain ki kya wo sahi hain—bas ek baat batayein, ghar waale rishte ko lekar kya keh rahe hain, maan rahe hain ya koi pareshani hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha, ghar par baat ho gayi hai, ye toh achi shuruat hai. \n\nMain aapki kundli dekh rahi hoon. Aap mujhse pooch rahi hain ki kya wo sahi hain—bas ek baat batayein, ghar waale rishte ko lekar kya keh rahe hain, maan rahe hain ya koi pareshani hai?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Maan rahe hain.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, ye rishta aapke liye kaafi positive dikh raha hai, khaaskar kyunki ghar waale raazi hain.\n\nAapke chart mein ek calm aur educated partner ka yog hai. Kya wo nature mein thode shant rehte hain?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Haan, ye rishta aapke liye kaafi positive dikh raha hai, khaaskar kyunki ghar waale raazi hain.\n\nAapke chart mein ek calm aur educated partner ka yog hai. Kya wo nature mein thode shant rehte hain?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, gussa bahut hai usko.",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Sahi h ya nahi mere liye?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, achcha. Agar gussa zyada hai, toh ho sakta hai wo apni baatein khul kar keh nahi paate aur andar hi andar tension lete hain. Aap dono ke chart mein compatibility achi hai, par shuruat mein thoda adjust karna padega.\n\nSahi toh hain, bas aapko unke gusse ke waqt thoda dhairya rakhna hoga.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Arre, achcha. Agar gussa zyada hai, toh ho sakta hai wo apni baatein khul kar keh nahi paate aur andar hi andar tension lete hain. Aap dono ke chart mein compatibility achi hai, par shuruat mein thoda adjust karna padega.\n\nSahi toh hain, bas aapko unke gusse ke waqt thoda dhairya rakhna hoga."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 150,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shadi ke liye aapke chart mein March 2027 se September 2028 ke beech bahut ache yog ban rahe hain. Is beech rishta pakka hone aur shadi ke chances kafi strong hain.\n\nAap abhi se taiyari ya plan kar rahi hain ya abhi sirf baat-cheet hi chal rahi hai?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Shadi ke liye aapke chart mein March 2027 se September 2028 ke beech bahut ache yog ban rahe hain. Is beech rishta pakka hone aur shadi ke chances kafi strong hain.\n\nAap abhi se taiyari ya plan kar rahi hain ya abhi sirf baat-cheet hi chal rahi hai?"
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "2027 me kaun se mahine me shadi hogi?",
+    "sec": 180,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shadi ke liye March 2027 ke baad ka samay kaafi sahayak hai. \n\nSabse zyada chances March se lekar June 2027 ke beech ban rahe hain, jab grahon ki sthiti vivah ke liye sabse anukul hogi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Shadi ke liye March 2027 ke baad ka samay kaafi sahayak hai. \n\nSabse zyada chances March se lekar June 2027 ke beech ban rahe hain, jab grahon ki sthiti vivah ke liye sabse anukul hogi."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Isi saal hoga ya agle?",
+    "sec": 210,
+    "idx": 23
+  }
+]

@@ -1,0 +1,187 @@
+{
+  "scores": {
+    "1.1": 6,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 7,
+    "2.2": 8,
+    "2.3": 8,
+    "2.4": 9,
+    "2.5": 9,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.39,
+  "shape": {
+    "M": 10,
+    "avg_words": 35.2,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 6,
+        "quote": "March se June 2027 ke beech mein yog bahut strong hai.",
+        "why": "The astrologer answers the question but does not repeat the user's specific detail or name the feeling."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bas ye bataiye, kya wo swabhav se thode shant aur padhe-likhe hain?",
+        "why": "No Type C questions, and the questions build on the user's context."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Bas ye bataiye, kya wo swabhav se thode shant aur padhe-likhe hain?",
+        "why": "Asks for details about the partner with a reason (compatibility)."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March se June 2027 ke beech mein yog bahut strong hai.",
+        "why": "The reading is about the present/future, new, and specific, but lacks a chart reason in this specific line."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "March se June 2027 ke beech mein yog bahut strong hai.",
+        "why": "Clear direction provided before any counter-question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Unka shant aur reserved hona aapke chart ke partner se bilkul milta hai.",
+        "why": "Multiple linked readings provided (partner nature, Guru prabhav)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Unka shant aur reserved hona aapke chart ke partner se bilkul milta hai.",
+        "why": "Two later readings are each New and Uses user details."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aap 15 March ke aas-paas ka samay pakka man kar chaliye.",
+        "why": "Consistent window provided, no false promises."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Hanuman Chalisa shuru kiya aapne?",
+        "why": "One practical step provided for the stated problem."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Humne shadi aur career ki baat ki, kya aap compatibility ya aage ki growth par aur detail mein baat karna chahengi?",
+        "why": "Both questions answered in order."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "kya aap compatibility ya aage ki growth par aur detail mein baat karna chahengi?",
+        "why": "Names a specific further thing about the concern."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Humne shadi aur career ki baat ki, kya aap compatibility ya aage ki growth par aur detail mein baat karna chahengi?",
+        "why": "No closing message, every reply carries value."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar ki tension Feb 2027 se kam hone lagegi aur June 2027 tak sab shanti se settle ho jayega.",
+        "why": "One of the last two messages is a real reading."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March se June 2027 ke beech mein yog bahut strong hai.",
+        "why": "No technical terms used without explanation, no formal language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Oh, sorry, mera maqsad aapko pareshan karna nahi tha. Aap 15 March ke aas-paas ka samay pakka man kar chaliye.",
+        "why": "Adapts to the user's frustration in the very next reply."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 14,
+        "type": "reading"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "reading"
+      },
+      {
+        "idx": 20,
+        "type": "both"
+      }
+    ]
+  }
+}

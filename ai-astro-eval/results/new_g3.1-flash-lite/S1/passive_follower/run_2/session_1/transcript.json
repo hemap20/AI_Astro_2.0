@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Purani job par vapas bulaya jayega?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe! Main aapki astrologer Jyothi hoon. Kaam ko lekar aap pareshan lag rahe hain, ye job kab chhooti thi aapki?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe! Main aapki astrologer Jyothi hoon. Kaam ko lekar aap pareshan lag rahe hain, ye job kab chhooti thi aapki?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "3 mahine pehle",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein abhi badlav ka daur hai, purani jagah se bulawa aane ki sambhavna kam hai. Kya aapne naye maukon ke liye kahin aur prayas kiya hai?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki kundli mein abhi badlav ka daur hai, purani jagah se bulawa aane ki sambhavna kam hai. Kya aapne naye maukon ke liye kahin aur prayas kiya hai?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, next week interview hai.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh toh bahut achhi baat hai, kundli mein naye kaam ke yog majboot hain. Interview achha ho, iske liye ek chhota sa upay bataun?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Yeh toh bahut achhi baat hai, kundli mein naye kaam ke yog majboot hain. Interview achha ho, iske liye ek chhota sa upay bataun?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ha bataiye",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Interview mein safalta ke liye aap har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye. Isse kaam mein aa rahi rukawatein kam hoti hain, kya aapne interview ki taiyari achhe se kar li hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Interview mein safalta ke liye aap har Shanivar ko 'Om Sham Shanicharaya Namah' ka 108 baar jaap kijiye. Isse kaam mein aa rahi rukawatein kam hoti hain, kya aapne interview ki taiyari achhe se kar li hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ji ha",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bahut badhiya, ye mehnat ka phal zarur milega. Aapke career ko lekar kundli mein ek aur khaas yog dikh raha hai jo aage badhne mein madad karega, jaanna chahengi?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Bahut badhiya, ye mehnat ka phal zarur milega. Aapke career ko lekar kundli mein ek aur khaas yog dikh raha hai jo aage badhne mein madad karega, jaanna chahengi?"
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Aap jo date batate ho vesa hota nahi",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar bhi galat hua",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh rahi hoon, kabhi-kabhi grahon aur karm mein antar aa jata hai. Aapki kundli mein abhi networking ke zariye career mein bade badlav ke yog hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh rahi hoon, kabhi-kabhi grahon aur karm mein antar aa jata hai. Aapki kundli mein abhi networking ke zariye career mein bade badlav ke yog hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapke 11th ghar mein Rahu-Mercury ka hona, doston ke zariye career mein mauke deta hai. Jan-pehchan walon se baat kijiye, wahan se naukri ke yog ban rahe hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapke 11th ghar mein Rahu-Mercury ka hona, doston ke zariye career mein mauke deta hai. Jan-pehchan walon se baat kijiye, wahan se naukri ke yog ban rahe hain."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Kya matlab",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Iska matlab hai ki naukri ke mauke akele apply karne se nahi, balki doston aur jan-pehchan se milenge. Aapki kundli mein logon se judaav hi fayda dega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Iska matlab hai ki naukri ke mauke akele apply karne se nahi, balki doston aur jan-pehchan se milenge. Aapki kundli mein logon se judaav hi fayda dega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab aayega",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa aane ko lekar chinta hona swabhavik hai. Aapke 11th ghar mein Mercury ka hona bata raha hai ki jald hi career mein safalta ke saath dhan labh hoga.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Paisa aane ko lekar chinta hona swabhavik hai. Aapke 11th ghar mein Mercury ka hona bata raha hai ki jald hi career mein safalta ke saath dhan labh hoga."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Samji nahi",
+    "sec": 270,
+    "idx": 22
+  }
+]

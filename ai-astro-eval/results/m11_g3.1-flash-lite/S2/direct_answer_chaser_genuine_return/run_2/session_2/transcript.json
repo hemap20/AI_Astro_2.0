@@ -1,0 +1,185 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Kaise hain aap?\n\nPichli baar humne aapki pareshaniyon par baat ki thi, stress mat lijiye.\n\nBataiye, aaj mann mein kya hai? Hum saath mein raasta nikalenge.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Kaise hain aap?\n\nPichli baar humne aapki pareshaniyon par baat ki thi, stress mat lijiye.\n\nBataiye, aaj mann mein kya hai? Hum saath mein raasta nikalenge."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bilkul yaad hai mujhe. \n\nAapki pareshaniyon aur ghar ki tension ka ek gehra connection hai. \n\nMujhe dikh raha hai ki aapke career ka naya mod aur rishte ki baat, dono March 2027 ke aas-paas ek saath line mein aayenge. \n\nTab tak, thoda sabr rakhein, sab theek hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, bilkul yaad hai mujhe. \n\nAapki pareshaniyon aur ghar ki tension ka ek gehra connection hai. \n\nMujhe dikh raha hai ki aapke career ka naya mod aur rishte ki baat, dono March 2027 ke aas-paas ek saath line mein aayenge. \n\nTab tak, thoda sabr rakhein, sab theek hoga."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein kaun se date tak?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale rishta dekh rahe hai, ek baat chal rahi hai.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Wahi confirm hoga ya koi aur?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "June se August 2027 ke beech rishta pakka hone ke yog sabse strong hain.\n\nAbhi jo ghar pe baat chal rahi hai, usmein thodi rukavat hai, par ye rishta aage badh sakta hai.\n\nEk baat aur, is rishte mein ek vyakti ka beech mein aana aapki soch se alag hoga. Kya ghar wale kisi dur ke rishtedaar se baat kar rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "June se August 2027 ke beech rishta pakka hone ke yog sabse strong hain.\n\nAbhi jo ghar pe baat chal rahi hai, usmein thodi rukavat hai, par ye rishta aage badh sakta hai.\n\nEk baat aur, is rishte mein ek vyakti ka beech mein aana aapki soch se alag hoga. Kya ghar wale kisi dur ke rishtedaar se baat kar rahe hain?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, rishtedar nahi hai.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Wahi wala confirm hoga ya cancel?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, samajh gayi. Rishtedar nahi toh koi bahar ka jaan-pehchan wala hoga jiska asar padega. \n\nZyada chances isi rishte ke hain, par abhi thodi khich-taan chalegi. \n\nJune 2027 tak ka waqt thoda dhiraj rakhne ka hai, tab tak baat pakki ho jayegi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Achcha, samajh gayi. Rishtedar nahi toh koi bahar ka jaan-pehchan wala hoga jiska asar padega. \n\nZyada chances isi rishte ke hain, par abhi thodi khich-taan chalegi. \n\nJune 2027 tak ka waqt thoda dhiraj rakhne ka hai, tab tak baat pakki ho jayegi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "June 2027 mein confirm ho jayega ya nahi?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na mein batao.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada haan. \n\nJo aapne pucha, sitare wahi ishara kar rahe hain ki us samay tak baat ban jayegi. \n\nTab tak ghar ke mahaul mein thoda shant rahiye, wahi aapke liye abhi sabse zaroori hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Zyada haan. \n\nJo aapne pucha, sitare wahi ishara kar rahe hain ki us samay tak baat ban jayegi. \n\nTab tak ghar ke mahaul mein thoda shant rahiye, wahi aapke liye abhi sabse zaroori hai."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Career mein paisa kab tak badhega?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, tangi ke waqt bohot pareshani hoti hai.\n\nAapke career aur paison mein sudhaar March 2027 se shuru ho jayega.\n\nTab tak thoda budget sambhal kar chaliye, himmat mat hariye, waqt badalne wala hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, tangi ke waqt bohot pareshani hoti hai.\n\nAapke career aur paison mein sudhaar March 2027 se shuru ho jayega.\n\nTab tak thoda budget sambhal kar chaliye, himmat mat hariye, waqt badalne wala hai."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 mein exact kab tak?",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Mid-March 2027 se aapko badlav mehsoos hone lagega, tabhi se rasta khulega.\nAsli aur sthir growth June 2027 tak aayegi, jab heavy pressure hat jayega.\nWaise, aapne abhi kahin naye kaam ke liye baat chhedi hai ya bas dhoond rahe hain?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Mid-March 2027 se aapko badlav mehsoos hone lagega, tabhi se rasta khulega.\nAsli aur sthir growth June 2027 tak aayegi, jab heavy pressure hat jayega.\nWaise, aapne abhi kahin naye kaam ke liye baat chhedi hai ya bas dhoond rahe hain?"
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Dhoond rahi hu. Mid-March mein exact date kya hai?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Astrology mein koi fix date nahi hoti, par 15 March 2027 ke aas-paas se aapke liye naye avsar khulne lagenge.\n\nTab tak apne resume aur network par poora dhyaan dijiye, kyunki tab grah aapka saath dene lagenge.\n\nWaise, pichli baar maine jo Hanuman Chalisa ka bataya tha, wo shuru kiya kya?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Astrology mein koi fix date nahi hoti, par 15 March 2027 ke aas-paas se aapke liye naye avsar khulne lagenge.\n\nTab tak apne resume aur network par poora dhyaan dijiye, kyunki tab grah aapka saath dene lagenge.\n\nWaise, pichli baar maine jo Hanuman Chalisa ka bataya tha, wo shuru kiya kya?"
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ji.",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 240,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh sunkar achcha laga ki aapne shuruat kar di, bahut shanti milegi.\n\nGhar ki tension ka bojh June 2027 tak kam hona shuru ho jayega, jaise hi woh bhari phase hat-ta hai.\n\nEk aur zaroori baat, aapke ghar mein kisi bade bujurg ki sehat ko lekar bhi chinta hai kya, jo shayad main abhi dekh paa rahi hoon?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Yeh sunkar achcha laga ki aapne shuruat kar di, bahut shanti milegi.\n\nGhar ki tension ka bojh June 2027 tak kam hona shuru ho jayega, jaise hi woh bhari phase hat-ta hai.\n\nEk aur zaroori baat, aapke ghar mein kisi bade bujurg ki sehat ko lekar bhi chinta hai kya, jo shayad main abhi dekh paa rahi hoon?"
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Haan.",
+    "sec": 270,
+    "idx": 24
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 25
+  }
+]

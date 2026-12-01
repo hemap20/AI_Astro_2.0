@@ -1,0 +1,107 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. 2022 ke aakhiri mahino me padhai ya college me bada badlav aaya tha na? Kahiye, aaj kiske baare me janna chahte hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. 2022 ke aakhiri mahino me padhai ya college me bada badlav aaya tha na? Kahiye, aaj kiske baare me janna chahte hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ha",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, arranged rishta hi dikhta hai. Kundali me partner ke baare me ek khas baat bhi dikh rahi hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yog March 2027 se September 2028 ke beech ban raha hai, arranged rishta hi dikhta hai. Kundali me partner ke baare me ek khas baat bhi dikh rahi hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "parents dekh rhe rishta",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "kya khas baat",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Partner thode lambe, samajhdar aur shaant nature ke honge, par apni baatein kam batayenge. Rishta kisi jaankar ke zariye aane ke zyada chance hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Partner thode lambe, samajhdar aur shaant nature ke honge, par apni baatein kam batayenge. Rishta kisi jaankar ke zariye aane ke zyada chance hain."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ko leke kaisa hai?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kamai achhi rahegi par haath me paisa rukna mushkil hota hai. October 2028 se February 2030 ke beech apna ghar ya property banane ka yog banega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Kamai achhi rahegi par haath me paisa rukna mushkil hota hai. October 2028 se February 2030 ke beech apna ghar ya property banane ka yog banega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar me bahut tension hai",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav February 2027 ke baad shaant hone lagega. Tuesdays ko Hanuman Chalisa padha karein aur laal masoor daan karein, thoda sukoon milega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka tanaav February 2027 ke baad shaant hone lagega. Tuesdays ko Hanuman Chalisa padha karein aur laal masoor daan karein, thoda sukoon milega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 14
+  }
+]

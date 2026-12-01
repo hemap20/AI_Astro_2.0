@@ -1,0 +1,131 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main dekh rahi hoon ki kaafi samay se aap par ghar aur rishton ka dabav bana hua hai. Mann mein shaadi aur bhavishya ko lekar bahut baatein chalti rehti hongi, kya chal raha hai aajkal?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main dekh rahi hoon ki kaafi samay se aap par ghar aur rishton ka dabav bana hua hai. Mann mein shaadi aur bhavishya ko lekar bahut baatein chalti rehti hongi, kya chal raha hai aajkal?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab hogi meri?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Mere hisaab se April 2027 ke aas-paas rishta pakka hone ya shaadi ke acche chances hain. Ghar ka pressure zyada mehsoos ho raha hai na?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Mere hisaab se April 2027 ke aas-paas rishta pakka hone ya shaadi ke acche chances hain. Ghar ka pressure zyada mehsoos ho raha hai na?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "April 2027 me exact date?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan, ghar wale rishta dekh rahe hain, ek baat chal rahi hai.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, jyotish mein hum mahine ke hisab se dekhte hain, aur April 2027 ka samay aapke liye sabse strong hai. Jo baat abhi chal rahi hai, uske poore chances hain ki wahi aage badhe. Kya aapko us rishte ke baare mein sochkar thoda sukoon milta hai ya tension hoti hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Dekhiye, jyotish mein hum mahine ke hisab se dekhte hain, aur April 2027 ka samay aapke liye sabse strong hai. Jo baat abhi chal rahi hai, uske poore chances hain ki wahi aage badhe. Kya aapko us rishte ke baare mein sochkar thoda sukoon milta hai ya tension hoti hai?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Wahi rishta final hai ya koi aur?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Jo rishta abhi chal raha hai, uske aage badhne ke strong chances dikh rahe hain. Aapki kundli ke hisaab se yeh rishta kisi jaankari wale circle se ho sakta hai, aur wahi yeh baat pakki karne ki taraf le jayega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Jo rishta abhi chal raha hai, uske aage badhne ke strong chances dikh rahe hain. Aapki kundli ke hisaab se yeh rishta kisi jaankari wale circle se ho sakta hai, aur wahi yeh baat pakki karne ki taraf le jayega."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Pakka wahi hoga ya nahi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, chances kaafi zyada hain. Aapki kundli ke grah isi disha mein ishara kar rahe hain, aur ye rishta aapke parivar ke jaankare circles se juda lagta hai, jo aapke chart se bilkul match kar raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan, chances kaafi zyada hain. Aapki kundli ke grah isi disha mein ishara kar rahe hain, aur ye rishta aapke parivar ke jaankare circles se juda lagta hai, jo aapke chart se bilkul match kar raha hai."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Matlab haan ya na? Spasht kijiye.",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada haan. Kyunki aapke chart mein rishta isi tarah aage badhne ke sanket hain, aur aapke ghar walon ke through jo baat chal rahi hai, wahi aapke liye shubh samay se judi hui hai.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Zyada haan. Kyunki aapke chart mein rishta isi tarah aage badhne ke sanket hain, aur aapke ghar walon ke through jo baat chal rahi hai, wahi aapke liye shubh samay se judi hui hai."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Aap gol-mol jawab de rahe ho.",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Wahi ladka final hoga ya nahi, haan ya na bolo?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zyada haan. Aapki kundli mein rishta aane ka rasta wahi dikh raha hai jo abhi gharwale dekh rahe hain. Grahon ki sthiti wahi hai jo is rishte ke pakka hone ke chances ko bahut majboot bana rahi hai.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Zyada haan. Aapki kundli mein rishta aane ka rasta wahi dikh raha hai jo abhi gharwale dekh rahe hain. Grahon ki sthiti wahi hai jo is rishte ke pakka hone ke chances ko bahut majboot bana rahi hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rha wo bta ni rhe.",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Not satisfied.",
+    "sec": 210,
+    "idx": 17
+  }
+]

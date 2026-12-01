@@ -1,0 +1,158 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Main Sitara hoon. 2022 ke aaspas padhai ya college mein koi bada badlav aaya tha kya aapke?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Main Sitara hoon. 2022 ke aaspas padhai ya college mein koi bada badlav aaya tha kya aapke?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi meri?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta pehchan ke logon ke zariye aane ke aasaar hain.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta pehchan ke logon ke zariye aane ke aasaar hain."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents ne rishta dekha hai ek, wo kab tak final hoga?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte mein thodi rukawat dikh rahi hai, abhi baat pakki hone mein samay lagega. Asli faisla March 2027 ke baad hi banta dikh raha hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Is rishte mein thodi rukawat dikh rahi hai, abhi baat pakki hone mein samay lagega. Asli faisla March 2027 ke baad hi banta dikh raha hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Itna late?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ye specific rishta cancel ho jayega kya?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is rishte mein kheench-taan zyada dikh rahi hai, baat aage badhna thoda mushkil lag raha hai. Shukrawar ko safed meethi cheez ka daan karein, sab accha hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is rishte mein kheench-taan zyada dikh rahi hai, baat aage badhna thoda mushkil lag raha hai. Shukrawar ko safed meethi cheez ka daan karein, sab accha hoga."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Matlab cancel samjhu ise?",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, is rishte ke judne ke aasaar bohot kam hain. Par aage aane wala partner kafi padha-likha aur samajhdar milega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Haan, is rishte ke judne ke aasaar bohot kam hain. Par aage aane wala partner kafi padha-likha aur samajhdar milega."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Job kab tak lagegi meri?",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ke liye March 2027 se accha daur shuru hoga, teaching ya finance mein tarakki ke aasaar hain. Guruwar ko chana dal ka daan karein.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Job ke liye March 2027 se accha daur shuru hoga, teaching ya finance mein tarakki ke aasaar hain. Guruwar ko chana dal ka daan karein."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaun se mahine tak?",
+    "sec": 180,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "June 2027 tak raste kafi saaf ho jayenge aur nayi job ka yog banega. Tab tak bas tayyari aur koshish jari rakhein.",
+    "sec": 195,
+    "raw_response": {
+      "message": "June 2027 tak raste kafi saaf ho jayenge aur nayi job ka yog banega. Tab tak bas tayyari aur koshish jari rakhein."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab tak khatam hogi?",
+    "sec": 210,
+    "idx": 19
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka tanaav June 2027 tak kafi hadd tak shant ho jayega. Man ki shanti ke liye Somwar ko Shiv ji par kacha doodh chadhayein.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Ghar ka tanaav June 2027 tak kafi hadd tak shant ho jayega. Man ki shanti ke liye Somwar ko Shiv ji par kacha doodh chadhayein."
+    },
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 21
+  }
+]

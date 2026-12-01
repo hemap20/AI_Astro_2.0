@@ -1,0 +1,128 @@
+[
+  {
+    "role": "USER",
+    "text": "Ladka shi h ya nhi mere liye",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar ka hai wo",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki patri me rishta achha dikh raha hai. 2025 se career aur mann par thoda bojh raha hai, kya aisa hua? Ladke ka swabhav shaant lagta hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki patri me rishta achha dikh raha hai. 2025 se career aur mann par thoda bojh raha hai, kya aisa hua? Ladke ka swabhav shaant lagta hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Nahi, wo short tempered hai.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ladka mere liye shi h ya nhi, ye btao.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gusse ki wajah se thoda talmel baithana mushkil hoga. Kundali me halke gusse ka dosh hai, isliye baat aage badhane se pehle thoda samay lein.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Gusse ki wajah se thoda talmel baithana mushkil hoga. Kundali me halke gusse ka dosh hai, isliye baat aage badhane se pehle thoda samay lein."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Matlab ye rishta karna sahi hai ya nahi?",
+    "sec": 60,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Haan ya na mein bataiye.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Meri taraf se na ka jhukav zyada hai. Pyaar ke grah ki kamzori aur gusse se aage chalkar baat bigad sakti hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Meri taraf se na ka jhukav zyada hai. Pyaar ke grah ki kamzori aur gusse se aage chalkar baat bigad sakti hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka pakka yoga March 2027 se September 2028 ke beech ban raha hai. Ghar walo ki pasand se rishta tay hoga.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki shaadi ka pakka yoga March 2027 se September 2028 ke beech ban raha hai. Ghar walo ki pasand se rishta tay hoga."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Konse mahine mein pakka hogi?",
+    "sec": 120,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 ke aakhiri mahino me, October se December ke dauran baat pakki hone ke sabse mazboot yog ban rahe hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Saal 2027 ke aakhiri mahino me, October se December ke dauran baat pakki hone ke sabse mazboot yog ban rahe hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok, arrange marriage hogi?",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, arranged shaadi hi hogi. Rishta jaan-pehchan ke logo ke zariye aayega aur ladka padha-likha aur samajhdar milega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Haan, arranged shaadi hi hogi. Rishta jaan-pehchan ke logo ke zariye aayega aur ladka padha-likha aur samajhdar milega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 17
+  }
+]

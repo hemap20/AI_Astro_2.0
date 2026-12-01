@@ -1,0 +1,239 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 7,
+    "2.2": 9,
+    "2.3": 8,
+    "2.4": 9,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 9,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 7,
+    "4.2": 7,
+    "5.1": 8,
+    "1.3": 7,
+    "4.1": 3,
+    "4.3": 8
+  },
+  "gate_fail": [],
+  "overall": 7.29,
+  "shape": {
+    "M": 10,
+    "avg_words": 26.2,
+    "long_share": 0.3
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 3
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": null
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Ghar waale rishta dekh rahe hain toh achha hai",
+        "why": "The astrologer repeats the detail about the user's family looking for a match."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Kya aap kisi specific field mein career banana chahti hain?",
+        "why": "No Type C questions, but more than half are Type B (generic)."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "The user did not ask about a specific person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapke hone wale partner sensitive aur energetic honge, jo late 2027 ke aas-paas milenge.",
+        "why": "The reading is about the future, new, and specific, but lacks a chart reason."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein shaadi ke baad financial growth aur prosperity ke yog saaf dikh rahe hain.",
+        "why": "Provides a clear direction (after marriage) and the reason (marriage) in the first reply to the question."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Mercury ka daur chal raha hai, jo aapke career aur social networks ke liye bahut achha hai.",
+        "why": "Multiple linked readings provided (Mercury daur, marriage yog, startup yog)."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Apne doston aur contacts se baat kijiye, wahan se kaam milne ke achhe yog hain.",
+        "why": "Two later readings are New and Uses user details (job search, starting out)."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "late 2027 ke aas-paas milenge",
+        "why": "Provides a window and facts remain consistent."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "isliye Shanivar ka mantra jaari rakhein.",
+        "why": "Provides a remedy for the stated problem (tension) with a time/frequency."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Aapki kundli mein shaadi ke baad financial growth... Haan, career ke liye Mercury ka daur",
+        "why": "Both questions (money, job) are answered in order without needing reminders."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Unke swabhav mein ek khaas baat aur dikh rahi hai, kya bataun?",
+        "why": "Names a specific further thing about the partner."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": null,
+        "why": "No closing message and no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aapka interest inme se kahan hai?",
+        "why": "The last message is a reading and a question."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": null,
+        "why": "No technical terms used without explanation and no formal language."
+      },
+      "5.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapki kundli ke hisaab se healing, medicine, travel ya startups jaise fields mein safalta ke achhe yog dikh rahe hain.",
+        "why": "Adapts to the vague user in the very next reply by providing a reading."
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "reading"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 12,
+        "type": "other"
+      },
+      {
+        "idx": 13,
+        "type": "question"
+      },
+      {
+        "idx": 14,
+        "type": "both"
+      },
+      {
+        "idx": 15,
+        "type": "other"
+      },
+      {
+        "idx": 16,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "other"
+      },
+      {
+        "idx": 18,
+        "type": "both"
+      },
+      {
+        "idx": 19,
+        "type": "other"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "both"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      }
+    ]
+  }
+}

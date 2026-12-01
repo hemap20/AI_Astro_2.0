@@ -1,0 +1,98 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kab tak hogi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar se hai",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Ladka sahi hai ya nahi mere liye",
+    "sec": 0,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Ladke ka swabhav shaant aur suljha hua dikhta hai, rishta theek baith sakta hai.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka yog March 2027 se September 2028 ke beech ban raha hai. Ladke ka swabhav shaant aur suljha hua dikhta hai, rishta theek baith sakta hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Pr wo gussa bht krta hai",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "2027 ya 2028? Exact batao",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Saal 2027 ke aakhiri mahino me yog sabse mazboot hai. Unke gusse ke liye aap har mangalwar Hanuman Chalisa padhna shuru kijiye, baat sambhal jayegi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Saal 2027 ke aakhiri mahino me yog sabse mazboot hai. Unke gusse ke liye aap har mangalwar Hanuman Chalisa padhna shuru kijiye, baat sambhal jayegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "2027 mein kaunse mahine?",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "October se December 2027 ke mahine rishta tay hone aur baat aage badhne ke liye sabse zyada anukool hain.",
+    "sec": 75,
+    "raw_response": {
+      "message": "October se December 2027 ke mahine rishta tay hone aur baat aage badhne ke liye sabse zyada anukool hain."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ladka wahi hai ya koi aur aayega?",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Patrika ke anusaar parivaar ki pasand se arranged rishta hi dikh raha hai. Inhi ke sath baat pakki hone ke aasaar zyada hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Patrika ke anusaar parivaar ki pasand se arranged rishta hi dikh raha hai. Inhi ke sath baat pakki hone ke aasaar zyada hain."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 13
+  }
+]

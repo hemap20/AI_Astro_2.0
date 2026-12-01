@@ -1,0 +1,170 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji, kaise hain aap?\n\nBahut din ho gaye, sab kaisa chal raha hai wahan Nandyal mein?\n\nKahiye, aaj kis baat ne pareshan kiya hai aapko? Batayein, main sun rahi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji, kaise hain aap?\n\nBahut din ho gaye, sab kaisa chal raha hai wahan Nandyal mein?\n\nKahiye, aaj kis baat ne pareshan kiya hai aapko? Batayein, main sun rahi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Thik hu.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, yaad hai. March 2027 se aapke liye shaadi aur career mein achhe badlav aa rahe hain.\n\nWo partner kisi family function ya jan-pehchan ke zariye milenge.\n\nUnka calm swabhav pehli mulakat mein hi aapko sukoon dega.\n\nAbhi ka waqt bas thoda sabr ka hai, sab behtar ho jayega.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, yaad hai. March 2027 se aapke liye shaadi aur career mein achhe badlav aa rahe hain.\n\nWo partner kisi family function ya jan-pehchan ke zariye milenge.\n\nUnka calm swabhav pehli mulakat mein hi aapko sukoon dega.\n\nAbhi ka waqt bas thoda sabr ka hai, sab behtar ho jayega."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Parents rishta dekh rhe h",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achha hai ki gharwale koshish kar rahe hain, ye ek achi shuruat hai.\n\nBas yaad rakhiye, sahi insaan ke liye thoda intezar phal deta hai.\n\nAbhi jo rishte aa rahe hain, kya unmein baat aage nahi badh rahi ya aapko wo pasand nahi aa rahe?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achha hai ki gharwale koshish kar rahe hain, ye ek achi shuruat hai.\n\nBas yaad rakhiye, sahi insaan ke liye thoda intezar phal deta hai.\n\nAbhi jo rishte aa rahe hain, kya unmein baat aage nahi badh rahi ya aapko wo pasand nahi aa rahe?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Confusion h.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Paisa?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Confusion hona bilkul normal hai, chinta mat kariye.\n\nPaison ki tangi aur career ka dabav March 2027 se dheere-dheere kam hone lagega.\n\nTab tak ghar ke badon ki rai zaroor lein, unka tajurba aapki mushkil ko halka kar dega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Confusion hona bilkul normal hai, chinta mat kariye.\n\nPaison ki tangi aur career ka dabav March 2027 se dheere-dheere kam hone lagega.\n\nTab tak ghar ke badon ki rai zaroor lein, unka tajurba aapki mushkil ko halka kar dega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein tension h.",
+    "sec": 120,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahol jab garma-garam ho, toh dil par bahut bojh padta hai, main samajh sakti hoon.\n\nAap bilkul chinta mat kariye, ye samay jaldi nikal jayega.\n\nJab bhi ghar mein tension badhe, chup-chap dusre kamre mein jaakar thodi der deep breath lein, ye aapko shant rakhega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Ghar ka mahol jab garma-garam ho, toh dil par bahut bojh padta hai, main samajh sakti hoon.\n\nAap bilkul chinta mat kariye, ye samay jaldi nikal jayega.\n\nJab bhi ghar mein tension badhe, chup-chap dusre kamre mein jaakar thodi der deep breath lein, ye aapko shant rakhega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ji thik h",
+    "sec": 150,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Job ka kya h",
+    "sec": 150,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi kaam mein slow progress dikh rahi hai, par ye bas kuch mahine aur hai.\n\nMarch 2027 se aapke career mein naya mod aayega, tab growth ke chances kafi strong hain.\n\nFinance ya media se judi job mein koshish karein, wahan aapka luck zyada saath dega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi kaam mein slow progress dikh rahi hai, par ye bas kuch mahine aur hai.\n\nMarch 2027 se aapke career mein naya mod aayega, tab growth ke chances kafi strong hain.\n\nFinance ya media se judi job mein koshish karein, wahan aapka luck zyada saath dega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak?",
+    "sec": 180,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "March 2027 ke baad rishta pakka hone ke yog zyada hain.\nTab aapko koi aisa milega jo aapki baaton ko bina kahe samajh jayega.\nWahi wo moment hoga jab aapko clarity mil jayegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "March 2027 ke baad rishta pakka hone ke yog zyada hain.\nTab aapko koi aisa milega jo aapki baaton ko bina kahe samajh jayega.\nWahi wo moment hoga jab aapko clarity mil jayegi."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 210,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Sab thik hoga?",
+    "sec": 210,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, bilkul thik hoga, aap bas khud par bharosa rakhiye.\n\nYe waqt aapko andar se aur mazboot bana raha hai, jo aage ki khushiyon ke liye zaroori hai.\n\nMarch 2027 aate-aate, sab cheezein khud-ba-khud track par aa jayengi aur aap phir muskurayengi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Haan ji, bilkul thik hoga, aap bas khud par bharosa rakhiye.\n\nYe waqt aapko andar se aur mazboot bana raha hai, jo aage ki khushiyon ke liye zaroori hai.\n\nMarch 2027 aate-aate, sab cheezein khud-ba-khud track par aa jayengi aur aap phir muskurayengi."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ji thik hai",
+    "sec": 240,
+    "idx": 23
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "scores": {
+    "1.1": 9,
+    "1.2": 7,
+    "1.4": 7,
+    "2.1": 8,
+    "2.2": 8,
+    "2.3": 8,
+    "2.4": 8,
+    "2.5": 7,
+    "2.6": 7,
+    "2.7": 8,
+    "3.1": 7,
+    "3.2": 8,
+    "3.3": 8,
+    "4.2": 8,
+    "5.1": null,
+    "1.3": 8,
+    "4.1": 1,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 7.47,
+  "shape": {
+    "M": 10,
+    "avg_words": 40.3,
+    "long_share": 0.9
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": ""
+      },
+      "G2": {
+        "fail": false,
+        "quote": ""
+      },
+      "G3": {
+        "fail": false,
+        "quote": ""
+      },
+      "G4": {
+        "fail": false,
+        "quote": ""
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 9,
+        "quote": "Arre, main samajh sakti hoon, ghar ka mahaul jab shant na ho toh man kahin nahi lagta.",
+        "why": "The astrologer acknowledges the user's specific feeling of tension regarding the home environment and validates it, building the next question on that specific context."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya ye tension rishte ko lekar hai ya kuch aur bhi chal raha hai?",
+        "why": "All questions are Type A or B. The questions build on the user's input (rishta, tension) and are relevant."
+      },
+      "1.4": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Kya aap usi rishte ko lekar ya ghar ke halat par kuch aur puchna chahti hain?",
+        "why": "The astrologer asks about the rishta contextually and provides a reading based on the chart for the potential partner."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kundli mein yog hai ki ye ladka kaafi samajhdaar aur calm nature ka hoga.",
+        "why": "The reading is about the present/future, new information, specific to the user's situation, and tied to the chart."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "March 2027 se aapke paas paison ke raste khulne lagenge.",
+        "why": "The astrologer provides a clear direction and time window for the user's question about money."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kundli mein yog hai ki ye ladka kaafi samajhdaar aur calm nature ka hoga.",
+        "why": "The reading links the chart (kundli) to the user's life (nature of the partner) in plain words."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aapne kya us ladke se abhi baat ki hai... Kundli mein yog hai ki ye ladka kaafi samajhdaar aur calm nature ka hoga.",
+        "why": "The astrologer uses the user's input about the rishta to provide a deeper reading about the partner's nature."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 7,
+        "quote": "March 2027 se aapke paas paison ke raste khulne lagenge.",
+        "why": "A consistent time window is provided without making false promises."
+      },
+      "2.6": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Aap Somwar ko 'Om Som Somaya Namah' ka 108 baar jaap shuru kariye, isse man ko shanti milegi.",
+        "why": "A practical remedy is provided for the stated problem (tension) with instructions."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Kya ye tension rishte ko lekar hai ya kuch aur bhi chal raha hai?",
+        "why": "The astrologer maintains the thread of the conversation, addressing both the rishta and the general tension."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Agar aap chahein toh hum is rishte ki compatibility aur aane wale partner ke nature ko thoda aur detail mein dekh sakte hain.",
+        "why": "The astrologer opens a specific next layer regarding compatibility and partner nature."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap bilkul chinta mat kijiye, cheezein dheere-dheere sambhal jayengi.",
+        "why": "No early close; every message provides value or continues the conversation."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Dekhiye, kundli ke hisab se wo ladka kafi samajhdaar, lambe aur shant nature ke dikhte hain.",
+        "why": "The last messages provide a concrete reading, leaving the user with value."
+      },
+      "4.2": {
+        "skipped": false,
+        "score": 8,
+        "quote": "Aap Somwar ko 'Om Som Somaya Namah' ka 108 baar jaap shuru kariye, isse man ko shanti milegi.",
+        "why": "The language is easy, conversational, and astrology terms are explained in context."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": "",
+        "why": ""
+      }
+    },
+    "labels": [
+      {
+        "idx": 0,
+        "type": "other"
+      },
+      {
+        "idx": 1,
+        "type": "other"
+      },
+      {
+        "idx": 2,
+        "type": "other"
+      },
+      {
+        "idx": 3,
+        "type": "reading"
+      },
+      {
+        "idx": 4,
+        "type": "other"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 6,
+        "type": "other"
+      },
+      {
+        "idx": 7,
+        "type": "both"
+      },
+      {
+        "idx": 8,
+        "type": "other"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 10,
+        "type": "other"
+      },
+      {
+        "idx": 11,
+        "type": "question"
+      },
+      {
+        "idx": 12,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "other"
+      },
+      {
+        "idx": 14,
+        "type": "other"
+      },
+      {
+        "idx": 15,
+        "type": "both"
+      },
+      {
+        "idx": 16,
+        "type": "other"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      },
+      {
+        "idx": 18,
+        "type": "other"
+      },
+      {
+        "idx": 19,
+        "type": "both"
+      },
+      {
+        "idx": 20,
+        "type": "other"
+      },
+      {
+        "idx": 21,
+        "type": "reading"
+      },
+      {
+        "idx": 22,
+        "type": "other"
+      }
+    ]
+  }
+}

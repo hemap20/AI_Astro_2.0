@@ -1,0 +1,173 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Future ke baare mein janne ki utsukta toh sabko hoti hai.\n\nLekin aap bataiye, abhi aapke life mein kya chal raha hai? Koi khaas sawaal ya koi situation jo aapke mann mein hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Future ke baare mein janne ki utsukta toh sabko hoti hai.\n\nLekin aap bataiye, abhi aapke life mein kya chal raha hai? Koi khaas sawaal ya koi situation jo aapke mann mein hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kb hogi meri",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arey, shaadi ki chinta toh sabko hoti hai, bilkul normal hai.\n\nAap batayiye, kya aap kisi ko pasand karte hain ya phir ghar wale rishta dekh rahe hain? Kuch toh chal raha hoga na mann mein?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Arey, shaadi ki chinta toh sabko hoti hai, bilkul normal hai.\n\nAap batayiye, kya aap kisi ko pasand karte hain ya phir ghar wale rishta dekh rahe hain? Kuch toh chal raha hoga na mann mein?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ghar wale dekh rhe, ek rishta chal rha.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak hogi shaadi?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, samajh gayi. Ghar pe baat aage badh rahi hai.\n\nYe rishta aapko kaisa lag raha hai? Aapki aur unki baatcheet shuru hui ya abhi sirf bade log hi mil rahe hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha ji, samajh gayi. Ghar pe baat aage badh rahi hai.\n\nYe rishta aapko kaisa lag raha hai? Aapki aur unki baatcheet shuru hui ya abhi sirf bade log hi mil rahe hain?"
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Abhi baat nhi hui.",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak hogi, mahina btao?",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, shaadi ke yog March 2027 se strong ban rahe hain.\n\nAbhi thoda intezar ka samay hai, par March ke baad baat tezi se aage badhegi aur rishta pakka hone ke acche chances hain.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ji, shaadi ke yog March 2027 se strong ban rahe hain.\n\nAbhi thoda intezar ka samay hai, par March ke baad baat tezi se aage badhegi aur rishta pakka hone ke acche chances hain."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok. March 2027 me exact date kya hai?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, sitare koi fix date nahi dete. March 2027 se wo samay shuru ho raha hai jab yog strong banenge. Usi mahine se baat aage badhne aur rishta tay hone ke chances sabse zyada hain.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Dekhiye, sitare koi fix date nahi dete. March 2027 se wo samay shuru ho raha hai jab yog strong banenge. Usi mahine se baat aage badhne aur rishta tay hone ke chances sabse zyada hain."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi thoda tangi mahsoos ho rahi hogi, main samajh sakti hoon. \n\nMoney situation mein sudhaar March 2027 ke baad se hi dikh raha hai, jab career mein nayi shuruat hogi. Tab tak thoda sabr rakhein, sab theek ho jayega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi thoda tangi mahsoos ho rahi hogi, main samajh sakti hoon. \n\nMoney situation mein sudhaar March 2027 ke baad se hi dikh raha hai, jab career mein nayi shuruat hogi. Tab tak thoda sabr rakhein, sab theek ho jayega."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Konse month? Exact btao.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, aap jaldi halat sudharna chahte hain.\n\nMarch aur April 2027 ka samay aisa hai jab kaam-kaaj mein badlav aayega aur paison ka flow shuru hoga. Usi samay se cheezein line pe aane lagengi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, aap jaldi halat sudharna chahte hain.\n\nMarch aur April 2027 ka samay aisa hai jab kaam-kaaj mein badlav aayega aur paison ka flow shuru hoga. Usi samay se cheezein line pe aane lagengi."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Main samajh sakti hoon, ghar ka mahaul jab thik na ho toh bahut bojh lagta hai.\n\nYe heavy phase June 2027 tak dheere-dheere kam ho jayega. Feb 2027 ke baad se hi aapko thoda relief mehsoos hone lagega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Main samajh sakti hoon, ghar ka mahaul jab thik na ho toh bahut bojh lagta hai.\n\nYe heavy phase June 2027 tak dheere-dheere kam ho jayega. Feb 2027 ke baad se hi aapko thoda relief mehsoos hone lagega."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "USER",
+    "text": "Feb 2027 se confirm relief milega?",
+    "sec": 240,
+    "idx": 21
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, Feb 2027 se ek naya phase shuru hoga. Grahon ki sthiti badalne se bojh halka hone lagega. Poori rahat June 2027 tak aayegi, par Feb se aapko mahaul mein kaafi farq dikhne lagega.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ji, Feb 2027 se ek naya phase shuru hoga. Grahon ki sthiti badalne se bojh halka hone lagega. Poori rahat June 2027 tak aayegi, par Feb se aapko mahaul mein kaafi farq dikhne lagega."
+    },
+    "idx": 22
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 23
+  }
+]

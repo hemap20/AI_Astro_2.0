@@ -1,0 +1,149 @@
+[
+  {
+    "role": "USER",
+    "text": "Future",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Main Sitara hoon.\n\nAapne 'future' pucha, toh main zaroor dekhungi ki kya dikh raha hai. Lekin sabse pehle ye bataiye, aapke mann mein kya chal raha hai? Career, rishte ya koi aur baat?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Main Sitara hoon.\n\nAapne 'future' pucha, toh main zaroor dekhungi ki kya dikh raha hai. Lekin sabse pehle ye bataiye, aapke mann mein kya chal raha hai? Career, rishte ya koi aur baat?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, shaadi ke baare mein sochna toh bahut natural hai.\n\nYe bataiye, kya aap kisi khaas rishte mein hain ya gharwale rishta dhoond rahe hain? Kuch chal raha hai mann mein?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha ji, shaadi ke baare mein sochna toh bahut natural hai.\n\nYe bataiye, kya aap kisi khaas rishte mein hain ya gharwale rishta dhoond rahe hain? Kuch chal raha hai mann mein?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Gharwale rishta dhoond rhe h",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh gayi. Gharwale rishta dekh rahe hain.\n\nAap kya chahte hain—aapko koi apni pasand ka chahiye ya aap gharwalon ki choice ke saath comfortable hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Hmm, samajh gayi. Gharwale rishta dekh rahe hain.\n\nAap kya chahte hain—aapko koi apni pasand ka chahiye ya aap gharwalon ki choice ke saath comfortable hain?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi. Ek rishta aaya h.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, ye toh badi baat hai.\n\nAapne unse khud baat ki hai ya abhi sirf gharwalo ne dekha hai? Wo kaise insaan hain, aur aapko unmein kya baat confuse kar rahi hai?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Arre, ye toh badi baat hai.\n\nAapne unse khud baat ki hai ya abhi sirf gharwalo ne dekha hai? Wo kaise insaan hain, aur aapko unmein kya baat confuse kar rahi hai?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Baat nhi hui. Pta nhi.",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, bina baat kiye sab kuch samajhna mushkil hota hai. It is normal to feel this way.\n\nAap bataiye, aapke mind mein koi ideal partner ki image hai? Aap kya qualities expect karti hain?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Koi baat nahi, bina baat kiye sab kuch samajhna mushkil hota hai. It is normal to feel this way.\n\nAap bataiye, aapke mind mein koi ideal partner ki image hai? Aap kya qualities expect karti hain?"
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi. Job kaisa hoga",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, career ki chinta? Aaj kal toh sabko hoti hai. \n\nAbhi thoda slow phase hai, shayad isliye stress ho raha hai. Lekin March 2027 ke baad kaam mein achi badhotri aur opportunities ke yog dikh rahe hain. \n\nAap abhi kya kar rahi hain, ya kis field mein jaane ka soch rahi hain?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Achcha, career ki chinta? Aaj kal toh sabko hoti hai. \n\nAbhi thoda slow phase hai, shayad isliye stress ho raha hai. Lekin March 2027 ke baad kaam mein achi badhotri aur opportunities ke yog dikh rahe hain. \n\nAap abhi kya kar rahi hain, ya kis field mein jaane ka soch rahi hain?"
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Padhai kr rhi. Paisa kaisa hoga?",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Padhai ke waqt tension hona normal hai. Abhi paison ka flow thoda ruk-ruk kar hai, par chinta mat kijiye.\n\nMarch 2027 ke baad financial halat sudhregi aur career shuru hote hi stability aane lagegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Padhai ke waqt tension hona normal hai. Abhi paison ka flow thoda ruk-ruk kar hai, par chinta mat kijiye.\n\nMarch 2027 ke baad financial halat sudhregi aur career shuru hote hi stability aane lagegi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bht h",
+    "sec": 210,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, main samajh sakti hoon. Ghar ki tension insaan ko andar se thaka deti hai.\n\nYe mushkil phase jald hi khatam hoga. Kya ghar par kisi khaas baat ko lekar pareshani chal rahi hai?",
+    "sec": 225,
+    "raw_response": {
+      "message": "Oh, main samajh sakti hoon. Ghar ki tension insaan ko andar se thaka deti hai.\n\nYe mushkil phase jald hi khatam hoga. Kya ghar par kisi khaas baat ko lekar pareshani chal rahi hai?"
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi",
+    "sec": 240,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kabhi kabhi wajah saaf nahi hoti, par ghar ka mahaul heavy lagta hai. Main samajh sakti hoon, ye bojh aapka nahi, bas is samay ka hai.\n\nAap chinta mat kijiye, ye heavy phase bas June 2027 tak ka hai. Uske baad aap dekhengi ki ghar mein aur aapke mann mein apne aap shanti aane lagegi.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Kabhi kabhi wajah saaf nahi hoti, par ghar ka mahaul heavy lagta hai. Main samajh sakti hoon, ye bojh aapka nahi, bas is samay ka hai.\n\nAap chinta mat kijiye, ye heavy phase bas June 2027 tak ka hai. Uske baad aap dekhengi ki ghar mein aur aapke mann mein apne aap shanti aane lagegi."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 19
+  }
+]

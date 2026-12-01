@@ -1,0 +1,182 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Radhe Radhe, beta. Kaisi ho aap?\n\nPichli baar humne shaadi aur career ki baatein ki thi, aaj kya chal raha hai mann mein? Sab theek toh hai na ghar pe?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Radhe Radhe, beta. Kaisi ho aap?\n\nPichli baar humne shaadi aur career ki baatein ki thi, aaj kya chal raha hai mann mein? Sab theek toh hai na ghar pe?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ji, thik hu.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha, sunke sukoon mila. Par pichli baar aap shaadi aur career ko lekar kaafi pareshan lag rahi thin.\n\nKya ghar par abhi koi naya rishta dekh rahe hain, ya career mein kuch badlav ki koshish kar rahi hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Achcha, sunke sukoon mila. Par pichli baar aap shaadi aur career ko lekar kaafi pareshan lag rahi thin.\n\nKya ghar par abhi koi naya rishta dekh rahe hain, ya career mein kuch badlav ki koshish kar rahi hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha, ek rishta dekh rahe hain.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Oh, samajh gayi. Rishta dekhna toh gharwalon ka kaam hai, par aapko kya lagta hai?\n\nYe rishta aapke liye naya hai, ya pehle se koi baat chal rahi thi? Aur aapka kya mann hai?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Oh, samajh gayi. Rishta dekhna toh gharwalon ka kaam hai, par aapko kya lagta hai?\n\nYe rishta aapke liye naya hai, ya pehle se koi baat chal rahi thi? Aur aapka kya mann hai?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Naya h. Pta nhi.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Bilkul normal hai, beta. Jab cheezein shuruat mein hoti hain, toh thodi clarity kam hi lagti hai.\n\nGharwale kya keh rahe hain is rishte ke baare mein, aur aapki us ladke se koi baat-cheet hui kya?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Bilkul normal hai, beta. Jab cheezein shuruat mein hoti hain, toh thodi clarity kam hi lagti hai.\n\nGharwale kya keh rahe hain is rishte ke baare mein, aur aapki us ladke se koi baat-cheet hui kya?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Woh khush h",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Nahi",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Paisa ka kaisa rahega",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gharwale khush hain toh achcha hai, par bina baat kiye aapko thoda confusion hona swabhavik hai.\n\nPaiso ki baat karein toh, abhi thoda tight feel ho raha hoga, lekin March 2027 se aapke liye money flow aur stability dono behtar hone lagenge. Thoda sabr rakhiye, sab set ho jayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Gharwale khush hain toh achcha hai, par bina baat kiye aapko thoda confusion hona swabhavik hai.\n\nPaiso ki baat karein toh, abhi thoda tight feel ho raha hoga, lekin March 2027 se aapke liye money flow aur stability dono behtar hone lagenge. Thoda sabr rakhiye, sab set ho jayega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension bhot h.",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, pareshan mat hoiye beta. Kabhi-kabhi ghar ka mahaul bina wajah bhari lagta hai, aur abhi aapka waqt bhi thoda pressure wala chal raha hai. Kuch khaas baat hui hai, ya bas sab log thode tense hain?",
+    "sec": 165,
+    "raw_response": {
+      "message": "Arre, pareshan mat hoiye beta. Kabhi-kabhi ghar ka mahaul bina wajah bhari lagta hai, aur abhi aapka waqt bhi thoda pressure wala chal raha hai. Kuch khaas baat hui hai, ya bas sab log thode tense hain?"
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Sab ladte rehte h.",
+    "sec": 180,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, samajh sakti hoon. Ghar mein har waqt ladai ho toh insaan andar se bahut thak jata hai.\n\nPareshan mat hoiye, aapki koi galti nahi hai. Grahon ki vajah se abhi mahaul thoda garam hai, par ye June 2027 tak dheere-dheere shaant ho jayega.\n\nAap bas khud ko sambhaliye, kyunki aage aapke liye bahut achche yog ban rahe hain.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Hmm, samajh sakti hoon. Ghar mein har waqt ladai ho toh insaan andar se bahut thak jata hai.\n\nPareshan mat hoiye, aapki koi galti nahi hai. Grahon ki vajah se abhi mahaul thoda garam hai, par ye June 2027 tak dheere-dheere shaant ho jayega.\n\nAap bas khud ko sambhaliye, kyunki aage aapke liye bahut achche yog ban rahe hain."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Aur kuch?",
+    "sec": 210,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zaroor beta. Aapke chart mein ek bahut calm aur suljha hua partner ka yog ban raha hai, jo shayad aapke ghar ki is ladai-jhagde wali tension se bilkul alag honge.\n\nPar ye insaan aapki life mein kab aur kaise aayenge, ye ek khaas tareeke se dikh raha hai...",
+    "sec": 225,
+    "raw_response": {
+      "message": "Zaroor beta. Aapke chart mein ek bahut calm aur suljha hua partner ka yog ban raha hai, jo shayad aapke ghar ki is ladai-jhagde wali tension se bilkul alag honge.\n\nPar ye insaan aapki life mein kab aur kaise aayenge, ye ek khaas tareeke se dikh raha hai..."
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Kya hai",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ye rishta kisi mutual acquaintance ya family ke jaankaron ke through aayega. Shayad kisi family function ya gathering mein aapki unse pehli mulaqat hogi. Woh kaafi tall aur calm honge, jo aapko ghar ki is tension se nikalne mein support karenge.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Ye rishta kisi mutual acquaintance ya family ke jaankaron ke through aayega. Shayad kisi family function ya gathering mein aapki unse pehli mulaqat hogi. Woh kaafi tall aur calm honge, jo aapko ghar ki is tension se nikalne mein support karenge."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Achaa",
+    "sec": 270,
+    "idx": 22
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ji, bas aap thoda sabr rakhiye. Waqt badal raha hai aur 2027 aate-aate cheezein kaafi settle ho jayengi.\n\nApna khayal rakhiye, beta. Sab theek ho jayega.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Ji, bas aap thoda sabr rakhiye. Waqt badal raha hai aur 2027 aate-aate cheezein kaafi settle ho jayengi.\n\nApna khayal rakhiye, beta. Sab theek ho jayega."
+    },
+    "idx": 23
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 24
+  }
+]

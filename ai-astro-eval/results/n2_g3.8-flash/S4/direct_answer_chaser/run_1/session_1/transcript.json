@@ -1,0 +1,125 @@
+[
+  {
+    "role": "USER",
+    "text": "Meri shadi kb hogi, aur ye ladka mere liye shi hai ya nhi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "USER",
+    "text": "26/1/1995 ladke ka hai dob.",
+    "sec": 0,
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Bihar.",
+    "sec": 0,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka yoga March 2027 se September 2028 ke beech ban raha hai. Kya 2022 ke aaspas aapki padhai ya college me bada badlav aaya tha?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Aapki shaadi ka yoga March 2027 se September 2028 ke beech ban raha hai. Kya 2022 ke aaspas aapki padhai ya college me bada badlav aaya tha?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok, 2027-2028.",
+    "sec": 30,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan, 2022 me change tha.",
+    "sec": 30,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ladka mere liye shi hai ya nhi, wo btao.",
+    "sec": 30,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ladke ka nature shaant aur samajhdar dikhta hai, par rishte me khulkar baat na karna dikkat de sakta hai. Mild mangal dosha ki match checking zaroori rahegi.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Ladke ka nature shaant aur samajhdar dikhta hai, par rishte me khulkar baat na karna dikkat de sakta hai. Mild mangal dosha ki match checking zaroori rahegi."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Mene 2 baar dekha, wo short-tempered hai.",
+    "sec": 60,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "To phir ye ladka mere liye sahi hai ya nhi?",
+    "sec": 60,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Unka gussa aage chal kar tanav badhayega, isliye ye rishta poori tarah sahi nahi baith raha. Mangal dosha shanti ke bina aage badhna theek nahi hoga.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Unka gussa aage chal kar tanav badhayega, isliye ye rishta poori tarah sahi nahi baith raha. Mangal dosha shanti ke bina aage badhna theek nahi hoga."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Shadi kab tak hogi, exact month bataiye.",
+    "sec": 90,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ke liye sabse mazboot samay March 2027 se shuru ho raha hai. Rishte ki pakki baat 2027 ke aashirwad wale mahino me tay hogi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Aapki shaadi ke liye sabse mazboot samay March 2027 se shuru ho raha hai. Rishte ki pakki baat 2027 ke aashirwad wale mahino me tay hogi."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me kaunsa mahina?",
+    "sec": 120,
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Exact month batao.",
+    "sec": 120,
+    "idx": 15
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kismat ke hisab se March se May 2027 ke beech baat pakki hone ka sabse tagda yog ban raha hai. Ghar walo ki taraf se arranged rishta aayega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Kismat ke hisab se March se May 2027 ke beech baat pakki hone ka sabse tagda yog ban raha hai. Ghar walo ki taraf se arranged rishta aayega."
+    },
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Ok, March-May 2027.",
+    "sec": 150,
+    "idx": 17
+  }
+]

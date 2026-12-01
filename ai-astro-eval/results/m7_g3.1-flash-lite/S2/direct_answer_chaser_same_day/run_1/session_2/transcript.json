@@ -1,0 +1,86 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi.",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste. Ghar-parivar aur shaadi ki baaton ko lekar mann mein kaafi uljhan hai, hai na? Nandyal mein abhi ghar par mahaul kaisa hai, kya rishte ko lekar sabhi bahut pressure daal rahe hain?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste. Ghar-parivar aur shaadi ki baaton ko lekar mann mein kaafi uljhan hai, hai na? Nandyal mein abhi ghar par mahaul kaisa hai, kya rishte ko lekar sabhi bahut pressure daal rahe hain?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan, rishta dekh rahe hain ghar wale.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi kab tak hogi?",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Gharwalo ki chinta samajh mein aati hai, par abhi thoda sabr rakhein. March 2027 se September 2028 ke beech shaadi ke bahut acche yog hain. Aapke liye rishta aane aur baat pakki hone ka waqt March-April 2027 ke aas-paas hi ban raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Gharwalo ki chinta samajh mein aati hai, par abhi thoda sabr rakhein. March 2027 se September 2028 ke beech shaadi ke bahut acche yog hain. Aapke liye rishta aane aur baat pakki hone ka waqt March-April 2027 ke aas-paas hi ban raha hai."
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ab ye batao, job kab tak lagegi?",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Job ke liye bhi March 2027 se acche yog hain. Abhi thodi rukawatein hain, par tab tak skills par focus karein. Guru ke liye har Guruvar chana dal ka daan shuru karein, mauke jaldi banenge.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Job ke liye bhi March 2027 se acche yog hain. Abhi thodi rukawatein hain, par tab tak skills par focus karein. Guru ke liye har Guruvar chana dal ka daan shuru karein, mauke jaldi banenge."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahaul abhi thoda bhari lag raha hai, par yeh stress June 2027 tak dheere-dheere kam ho jayega. Mangal aur Shani ka asar ghar mein thodi bechaini badha raha hai. Aap Mangalwar se Hanuman Chalisa padhna shuru karein, isse ghar ki shanti aur aapke mann ko kafi sukoon milega.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ghar ka mahaul abhi thoda bhari lag raha hai, par yeh stress June 2027 tak dheere-dheere kam ho jayega. Mangal aur Shani ka asar ghar mein thodi bechaini badha raha hai. Aap Mangalwar se Hanuman Chalisa padhna shuru karein, isse ghar ki shanti aur aapke mann ko kafi sukoon milega."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 120,
+    "idx": 11
+  }
+]

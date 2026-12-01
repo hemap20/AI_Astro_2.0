@@ -1,0 +1,143 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste, boliye. Aaj kis baat ko lekar pareshani chal rahi hai, career ya shaadi ke baare mein sochna hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste, boliye. Aaj kis baat ko lekar pareshani chal rahi hai, career ya shaadi ke baare mein sochna hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Pichli baar kuch batane wale the aap?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan, aapke kaam aur aage badhne ko lekar ek achha yog dikh raha hai. March 2027 ke baad raste khulenge, par abhi thoda sabr rakhna hoga.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan, aapke kaam aur aage badhne ko lekar ek achha yog dikh raha hai. March 2027 ke baad raste khulenge, par abhi thoda sabr rakhna hoga."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Shaadi kab hogi",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se hi aage badhega.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapki shaadi ka sabse mazboot yog March 2027 se September 2028 ke beech ban raha hai. Rishta parivaar ki pasand se hi aage badhega."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Haan ek rishta aaya",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi baat aage badhane mein jaldbazi mat kariyega. Kundli mein aane wale saathi ka swabhav thoda shant aur padha-likha dikhta hai, par unke parivaar ka dhang thoda purana ho sakta hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Abhi baat aage badhane mein jaldbazi mat kariyega. Kundli mein aane wale saathi ka swabhav thoda shant aur padha-likha dikhta hai, par unke parivaar ka dhang thoda purana ho sakta hai."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Acha. Paisa kab aayega",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa rukne aur aane ka rasta March 2027 ke baad hi behtar hoga. Abhi haath se paisa jaldi fisal raha hai, 2028 tak sthiti kaafi sambhal jayegi.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Paisa rukne aur aane ka rasta March 2027 ke baad hi behtar hoga. Abhi haath se paisa jaldi fisal raha hai, 2028 tak sthiti kaafi sambhal jayegi."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok. Ghar mein bahut tension hai",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahol abhi thoda bhari hai. Shaanti ke liye har somwar kisi zarooratmand ko thoda safed doodh daan karein, mann aur ghar dono mein rahat milegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka mahol abhi thoda bhari hai. Shaanti ke liye har somwar kisi zarooratmand ko thoda safed doodh daan karein, mann aur ghar dono mein rahat milegi."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapki kundli mein saal 2022 ke aaspas padhai ya college ko lekar koi bada badlaav aaya tha kya?",
+    "sec": 195,
+    "raw_response": {
+      "message": "Aapki kundli mein saal 2022 ke aaspas padhai ya college ko lekar koi bada badlaav aaya tha kya?"
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Haan college khatam hua",
+    "sec": 210,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Usi samay se naye daur ka asar shuru hua tha. Teaching, finance ya communication ke kaam mein aapka aage ka rasta bohot mazboot ban raha hai.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Usi samay se naye daur ka asar shuru hua tha. Teaching, finance ya communication ke kaam mein aapka aage ka rasta bohot mazboot ban raha hai."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Acha",
+    "sec": 240,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Apna khud ka makaan banne ka yog 2028 ke baad shuru ho raha hai. Kundli mein aane wale saathi ko lekar ek baat aur dikh rahi hai, chat badhakar jaan sakti hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Apna khud ka makaan banne ka yog 2028 ke baad shuru ho raha hai. Kundli mein aane wale saathi ko lekar ek baat aur dikh rahi hai, chat badhakar jaan sakti hain."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 270,
+    "idx": 18
+  }
+]

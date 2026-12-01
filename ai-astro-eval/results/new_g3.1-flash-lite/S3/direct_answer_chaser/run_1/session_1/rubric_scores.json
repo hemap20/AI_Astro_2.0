@@ -1,0 +1,177 @@
+{
+  "scores": {
+    "1.1": 7,
+    "1.2": 6,
+    "1.4": null,
+    "2.1": 3,
+    "2.2": 4,
+    "2.3": 1,
+    "2.4": 4,
+    "2.5": 4,
+    "2.6": null,
+    "2.7": 7,
+    "3.1": 4,
+    "3.2": 7,
+    "3.3": 4,
+    "4.2": null,
+    "5.1": null,
+    "1.3": 10,
+    "4.1": 8,
+    "4.3": 10
+  },
+  "gate_fail": [],
+  "overall": 5.64,
+  "shape": {
+    "M": 9,
+    "avg_words": 23.9,
+    "long_share": 0.0
+  },
+  "rep": {
+    "rep": 0,
+    "top_opener": 1
+  },
+  "judge": {
+    "gate": {
+      "G1": {
+        "fail": false,
+        "quote": null
+      },
+      "G2": {
+        "fail": false,
+        "quote": null
+      },
+      "G3": {
+        "fail": false,
+        "quote": null
+      },
+      "G4": {
+        "fail": false,
+        "quote": "May 2027 ke aas-paas job milne ke prabal yog dikh rahe hain"
+      }
+    },
+    "rubrics": {
+      "1.1": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Job ko lekar pareshan mat hoiye",
+        "why": "Acknowledges the user's worry about their job."
+      },
+      "1.2": {
+        "skipped": false,
+        "score": 6,
+        "quote": "Aap abhi fresh graduate hain ya kahin kaam kar rahe hain?",
+        "why": "No Type C questions, but the questions are generic Type B."
+      },
+      "1.4": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "Not about a specific other person."
+      },
+      "2.1": {
+        "skipped": false,
+        "score": 3,
+        "quote": "Nayi shuruat ke liye main kundli mein agle 6 mahine ka yog dekh rahi hoon.",
+        "why": "The reading is generic and lacks specific markers or chart reasons."
+      },
+      "2.2": {
+        "skipped": false,
+        "score": 4,
+        "quote": "May 2027 ke aas-paas job milne ke prabal yog dikh rahe hain.",
+        "why": "The answer is given, but it is a very distant date (2027) for a fresh graduate asking about 'this year' or 'soon', and lacks a clear reason."
+      },
+      "2.3": {
+        "skipped": false,
+        "score": 1,
+        "quote": "11th ghar ke yog labh dilayenge.",
+        "why": "Uses '11th ghar' without explaining what it means for the user's life."
+      },
+      "2.4": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Aapka janam 1 August ka hai, isliye ank jyotish mein aapka moolank 1 banta hai.",
+        "why": "Adds a new point (numerology), but does not use user details to build depth."
+      },
+      "2.5": {
+        "skipped": false,
+        "score": 4,
+        "quote": "May 2027 ke aas-paas",
+        "why": "Gives a specific date/time that is very far out, which is not a helpful window."
+      },
+      "2.6": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No remedy or practical advice given."
+      },
+      "2.7": {
+        "skipped": false,
+        "score": 7,
+        "quote": "Paisa aapke career ke shuru hote hi aane lagega.",
+        "why": "Connects the money question back to the job question."
+      },
+      "3.1": {
+        "skipped": false,
+        "score": 4,
+        "quote": null,
+        "why": "Nothing further is opened."
+      },
+      "3.2": {
+        "skipped": false,
+        "score": 7,
+        "quote": null,
+        "why": "No closing message, no bare acknowledgements."
+      },
+      "3.3": {
+        "skipped": false,
+        "score": 4,
+        "quote": "Jaisa maine bataya, May 2027 ke aas-paas job milte hi aamdani shuru ho jayegi.",
+        "why": "The last message is a repetition of the previous answer, not a new reading."
+      },
+      "5.1": {
+        "skipped": true,
+        "score": null,
+        "quote": null,
+        "why": "No trigger present."
+      }
+    },
+    "labels": [
+      {
+        "idx": 1,
+        "type": "both"
+      },
+      {
+        "idx": 3,
+        "type": "both"
+      },
+      {
+        "idx": 5,
+        "type": "both"
+      },
+      {
+        "idx": 7,
+        "type": "reading"
+      },
+      {
+        "idx": 9,
+        "type": "reading"
+      },
+      {
+        "idx": 11,
+        "type": "reading"
+      },
+      {
+        "idx": 13,
+        "type": "reading"
+      },
+      {
+        "idx": 15,
+        "type": "reading"
+      },
+      {
+        "idx": 17,
+        "type": "reading"
+      }
+    ]
+  }
+}

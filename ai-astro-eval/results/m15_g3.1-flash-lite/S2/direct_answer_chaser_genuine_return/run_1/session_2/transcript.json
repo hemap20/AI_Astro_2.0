@@ -1,0 +1,116 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste! Kaise hain aap?\n\nPichli baar humne aapke rishte aur ghar ki pareshaniyon ke baare mein baat ki thi, kya tab se kuch badla hai ya wahi tension abhi bhi chal rahi hai?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste! Kaise hain aap?\n\nPichli baar humne aapke rishte aur ghar ki pareshaniyon ke baare mein baat ki thi, kya tab se kuch badla hai ya wahi tension abhi bhi chal rahi hai?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Wahi tension h. Mummy papa ne rishta dekhna shuru kar diya hai.",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh sakti hoon, ghar pe pehle se tension ho toh rishte ki baatein aur bojh lagti hain.\n\nPareshan mat hoiye, rishte aana shuru ho gaye hain, par sahi yog March 2027 ke aas-paas hi ban raha hai.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Samajh sakti hoon, ghar pe pehle se tension ho toh rishte ki baatein aur bojh lagti hain.\n\nPareshan mat hoiye, rishte aana shuru ho gaye hain, par sahi yog March 2027 ke aas-paas hi ban raha hai."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "March 2027 me exact konsa month?",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Chinta mat kijiye, April aur May 2027 ka samay aapke liye sabse best hai.\n\nInhi mahino mein koi achha rishta pakka hone ki puri sambhavna dikh rahi hai, wo bhi kisi jankari ya parivar ke through.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Chinta mat kijiye, April aur May 2027 ka samay aapke liye sabse best hai.\n\nInhi mahino mein koi achha rishta pakka hone ki puri sambhavna dikh rahi hai, wo bhi kisi jankari ya parivar ke through."
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kab tak aayega?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Financial tension ke liye aap bas March 2027 tak sabr rakhiye. June 2027 tak stability aane ke bade yog hain.\n\nEk khaas baat hai jo aapke career aur paise dono se judi hai, kya aap jaanna chahengi?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Financial tension ke liye aap bas March 2027 tak sabr rakhiye. June 2027 tak stability aane ke bade yog hain.\n\nEk khaas baat hai jo aapke career aur paise dono se judi hai, kya aap jaanna chahengi?"
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Pehle mera jawab do.",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Kya koi job change hoga ya wahi rahegi?",
+    "sec": 120,
+    "idx": 10
+  },
+  {
+    "role": "ASTRO",
+    "text": "Zaroor, job change ka strong yog March 2027 se September 2028 ke beech ban raha hai.\n\nJo baat main batana chahti thi wo ye hai ki us waqt aapka career sirf badlega nahi, balki settle bhi hoga—aapka kaam aapke skills se match karega, aur wahi se paise ka flow naya rasta pakdega.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Zaroor, job change ka strong yog March 2027 se September 2028 ke beech ban raha hai.\n\nJo baat main batana chahti thi wo ye hai ki us waqt aapka career sirf badlega nahi, balki settle bhi hoga—aapka kaam aapke skills se match karega, aur wahi se paise ka flow naya rasta pakdega."
+    },
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ghar ki tension kab khatam hogi?",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ka mahol March 2027 ke baad dheere-dheere sambhalne lagega. June 2027 tak kaafi shanti aa jayegi.\n\nAbhi bas kuch din aur sabr rakhiye, aapki ye chinta jald hi purani baat ho jayegi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Ghar ka mahol March 2027 ke baad dheere-dheere sambhalne lagega. June 2027 tak kaafi shanti aa jayegi.\n\nAbhi bas kuch din aur sabr rakhiye, aapki ye chinta jald hi purani baat ho jayegi."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 180,
+    "idx": 15
+  }
+]

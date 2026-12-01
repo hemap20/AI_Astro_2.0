@@ -1,0 +1,170 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste.\n\nMain Sitara hoon. Bataiye, aaj man mein kya pareshani hai ya kya puchna chahti hain aap? Sab khul ke batayein, main sun rahi hoon.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste.\n\nMain Sitara hoon. Bataiye, aaj man mein kya pareshani hai ya kya puchna chahti hain aap? Sab khul ke batayein, main sun rahi hoon."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "pichli baar kuch batane wale the aap",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Haan ji, mujhe yaad hai. Humne marriage aur career ke bare mein baat ki thi, jahan March 2027 ke baad cheezein behtar hone ke yog the.\n\nKya aap usi rishte ko lekar ya ghar ke halat par kuch aur puchna chahti hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Haan ji, mujhe yaad hai. Humne marriage aur career ke bare mein baat ki thi, jahan March 2027 ke baad cheezein behtar hone ke yog the.\n\nKya aap usi rishte ko lekar ya ghar ke halat par kuch aur puchna chahti hain?"
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ha ghar wale rishta dekh rahe h",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha ji, samajh rahi hoon. Ye tension hona normal hai.\n\nAapne kya us ladke se abhi baat ki hai, ya abhi bas ghar walon ki taraf se hi baatein chal rahi hain?",
+    "sec": 75,
+    "raw_response": {
+      "message": "Achcha ji, samajh rahi hoon. Ye tension hona normal hai.\n\nAapne kya us ladke se abhi baat ki hai, ya abhi bas ghar walon ki taraf se hi baatein chal rahi hain?"
+    },
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Nahi sirf ghar wale",
+    "sec": 90,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Samajh gayi. Aise mein ghabrahat hona swabhavik hai.\n\nKundli mein yog hai ki ye ladka kaafi samajhdaar aur calm nature ka hoga. Thoda reserve rehta hai par dil ka saaf hai.\n\nKya unke baare mein kuch pata chala hai ghar walon se?",
+    "sec": 105,
+    "raw_response": {
+      "message": "Samajh gayi. Aise mein ghabrahat hona swabhavik hai.\n\nKundli mein yog hai ki ye ladka kaafi samajhdaar aur calm nature ka hoga. Thoda reserve rehta hai par dil ka saaf hai.\n\nKya unke baare mein kuch pata chala hai ghar walon se?"
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Pta nhi kuch खास",
+    "sec": 120,
+    "idx": 8
+  },
+  {
+    "role": "ASTRO",
+    "text": "Koi baat nahi, ye toh shuruat mein hota hai. Aksar aise rishton mein ladke thode shant aur kam bolne wale hote hain, shayad isliye ghar wale abhi zyada nahi bata rahe.\n\nAap tension mat lijiye, aapka samay March 2027 se kaafi behtar ho raha hai.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Koi baat nahi, ye toh shuruat mein hota hai. Aksar aise rishton mein ladke thode shant aur kam bolne wale hote hain, shayad isliye ghar wale abhi zyada nahi bata rahe.\n\nAap tension mat lijiye, aapka samay March 2027 se kaafi behtar ho raha hai."
+    },
+    "idx": 9
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 150,
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa hoga",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi thodi tangi mehsoos ho rahi hogi, par pareshan na ho.\n\nMarch 2027 se aapke paas paison ke raste khulne lagenge. Abhi ke liye focus kisi stable naukri par rakhein, business abhi shuru karna jaldbazi hogi.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Abhi thodi tangi mehsoos ho rahi hogi, par pareshan na ho.\n\nMarch 2027 se aapke paas paison ke raste khulne lagenge. Abhi ke liye focus kisi stable naukri par rakhein, business abhi shuru karna jaldbazi hogi."
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Ghar pe bohot tension hai",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Arre, main samajh sakti hoon, ghar ka mahaul jab shant na ho toh man kahin nahi lagta. \n\nKya ye tension rishte ko lekar hai ya kuch aur bhi chal raha hai? Bataiye, dil halka ho jayega.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Arre, main samajh sakti hoon, ghar ka mahaul jab shant na ho toh man kahin nahi lagta. \n\nKya ye tension rishte ko lekar hai ya kuch aur bhi chal raha hai? Bataiye, dil halka ho jayega."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Sab hi hai",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "ASTRO",
+    "text": "Hmm, main samajh sakti hoon. Jab sab kuch ek saath hota hai toh man bahut bhari ho jata hai.\n\nAap Somwar ko 'Om Som Somaya Namah' ka 108 baar jaap shuru kariye, isse man ko shanti milegi.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Hmm, main samajh sakti hoon. Jab sab kuch ek saath hota hai toh man bahut bhari ho jata hai.\n\nAap Somwar ko 'Om Som Somaya Namah' ka 108 baar jaap shuru kariye, isse man ko shanti milegi."
+    },
+    "idx": 17
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 240,
+    "idx": 18
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aap bilkul chinta mat kijiye, cheezein dheere-dheere sambhal jayengi.\n\nAgar aap chahein toh hum is rishte ki compatibility aur aane wale partner ke nature ko thoda aur detail mein dekh sakte hain. Kya hum aur baat karein?",
+    "sec": 255,
+    "raw_response": {
+      "message": "Aap bilkul chinta mat kijiye, cheezein dheere-dheere sambhal jayengi.\n\nAgar aap chahein toh hum is rishte ki compatibility aur aane wale partner ke nature ko thoda aur detail mein dekh sakte hain. Kya hum aur baat karein?"
+    },
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Haan bataiye",
+    "sec": 270,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Dekhiye, kundli ke hisab se wo ladka kafi samajhdaar, lambe aur shant nature ke dikhte hain. Wo thode reserved hain, isliye shuru mein shayad khul kar baat na karein, par andar se wo warm aur supportive rahenge.\n\nIn-laws bhi thode traditional aur discipline wale rahenge. Aapki tuning unke saath achi baithegi, bas thoda waqt dene ki zaroorat hogi. Mesha, Mithuna, Tula ya Dhanu rashi ke log aapke liye bahut ache rahenge.",
+    "sec": 285,
+    "raw_response": {
+      "message": "Dekhiye, kundli ke hisab se wo ladka kafi samajhdaar, lambe aur shant nature ke dikhte hain. Wo thode reserved hain, isliye shuru mein shayad khul kar baat na karein, par andar se wo warm aur supportive rahenge.\n\nIn-laws bhi thode traditional aur discipline wale rahenge. Aapki tuning unke saath achi baithegi, bas thoda waqt dene ki zaroorat hogi. Mesha, Mithuna, Tula ya Dhanu rashi ke log aapke liye bahut ache rahenge."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 300,
+    "idx": 22
+  }
+]

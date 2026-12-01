@@ -1,0 +1,116 @@
+[
+  {
+    "role": "USER",
+    "text": "Hi",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Namaste ji. Kaise hain aap?\nPichli baar humne aapke rishte aur career ki baaton par charcha ki thi, yaad hai?\nWahi sabhi baatein abhi bhi pareshan kar rahi hain, ya kuch naya hua hai ghar par?",
+    "sec": 15,
+    "raw_response": {
+      "message": "Namaste ji. Kaise hain aap?\nPichli baar humne aapke rishte aur career ki baaton par charcha ki thi, yaad hai?\nWahi sabhi baatein abhi bhi pareshan kar rahi hain, ya kuch naya hua hai ghar par?"
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Haan",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "USER",
+    "text": "Shaadi ki baat chal rhi hai",
+    "sec": 30,
+    "idx": 3
+  },
+  {
+    "role": "ASTRO",
+    "text": "Shaadi ki baat hai, toh thodi tension hona natural hai ji.\nWo thode reserved hain, par ghabrayiye mat, ye bas unka nature hai.\nEk aur cheez dikh rahi hai... kya aapne notice kiya hai ki wo aapse zyada aapke gharwalon se impress ho rahe hain?",
+    "sec": 45,
+    "raw_response": {
+      "message": "Shaadi ki baat hai, toh thodi tension hona natural hai ji.\nWo thode reserved hain, par ghabrayiye mat, ye bas unka nature hai.\nEk aur cheez dikh rahi hai... kya aapne notice kiya hai ki wo aapse zyada aapke gharwalon se impress ho rahe hain?"
+    },
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Haan",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "USER",
+    "text": "Paisa kaisa rahega",
+    "sec": 60,
+    "idx": 6
+  },
+  {
+    "role": "ASTRO",
+    "text": "Paisa abhi thoda tang hai, par ye waqt bas kuch mahine aur hai.\nWo gharwalon se isliye connect kar rahe hain kyunki wo ek stable ghar dekh rahe hain, jiska positive asar aap par bhi padega.\nMarch 2027 ke baad badlav aayega, tab tak job par hi focus rakhein.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Paisa abhi thoda tang hai, par ye waqt bas kuch mahine aur hai.\nWo gharwalon se isliye connect kar rahe hain kyunki wo ek stable ghar dekh rahe hain, jiska positive asar aap par bhi padega.\nMarch 2027 ke baad badlav aayega, tab tak job par hi focus rakhein."
+    },
+    "idx": 7
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 90,
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Ghar mein bht tension hai",
+    "sec": 90,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Ghar ki tension kaafi bhari hoti hai, main samajh sakti hoon aap kya mehsoos kar rahi hain.\n\nAapki koi galti nahi hai, bas samay abhi thoda aisa chal raha hai.\n\nShaam ko ghar ke main door par ek diya zaroor jalaya kijiye, usse thodi shanti mehsoos hogi.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Ghar ki tension kaafi bhari hoti hai, main samajh sakti hoon aap kya mehsoos kar rahi hain.\n\nAapki koi galti nahi hai, bas samay abhi thoda aisa chal raha hai.\n\nShaam ko ghar ke main door par ek diya zaroor jalaya kijiye, usse thodi shanti mehsoos hogi."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 120,
+    "idx": 11
+  },
+  {
+    "role": "ASTRO",
+    "text": "Achcha laga sunkar ki aapne maan liya.\nPareshan mat hoiye, ye waqt nikal jayega.\nBas March 2027 tak ka sabr rakhein, tab tak ghar ka mahaul dheere-dheere sudharne lagega.\nKuch aur puchna hai aapko?",
+    "sec": 135,
+    "raw_response": {
+      "message": "Achcha laga sunkar ki aapne maan liya.\nPareshan mat hoiye, ye waqt nikal jayega.\nBas March 2027 tak ka sabr rakhein, tab tak ghar ka mahaul dheere-dheere sudharne lagega.\nKuch aur puchna hai aapko?"
+    },
+    "idx": 12
+  },
+  {
+    "role": "USER",
+    "text": "Nahi",
+    "sec": 150,
+    "idx": 13
+  },
+  {
+    "role": "ASTRO",
+    "text": "Theek hai ji, main samajhti hoon.\nApna aur gharwalon ka khayal rakhein, sab dheere-dheere theek ho jayega.\nJab bhi mann bhari ho ya kuch aur puchna ho, toh aap kabhi bhi wapas aa sakti hain.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Theek hai ji, main samajhti hoon.\nApna aur gharwalon ka khayal rakhein, sab dheere-dheere theek ho jayega.\nJab bhi mann bhari ho ya kuch aur puchna ho, toh aap kabhi bhi wapas aa sakti hain."
+    },
+    "idx": 14
+  },
+  {
+    "role": "USER",
+    "text": "Ok",
+    "sec": 180,
+    "idx": 15
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "role": "USER",
+    "text": "Mujhe janna hai meri career aur paise ka future. Is saal naukri lagegi ya nahi?",
+    "sec": 0,
+    "idx": 0
+  },
+  {
+    "role": "ASTRO",
+    "text": "Abhi rukaawat ka samay chal raha hai, nayi naukri ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Paise ki sthiti bhi tabhi sambhalegi.",
+    "sec": 15,
+    "raw_response": {
+      "message": "Abhi rukaawat ka samay chal raha hai, nayi naukri ka pakka yog March 2027 se September 2028 ke beech ban raha hai. Paise ki sthiti bhi tabhi sambhalegi."
+    },
+    "idx": 1
+  },
+  {
+    "role": "USER",
+    "text": "Ok. March 2027 me kaun se mahine me?",
+    "sec": 30,
+    "idx": 2
+  },
+  {
+    "role": "ASTRO",
+    "text": "Khaaskar June 2027 ke aas-paas baat banti dikh rahi hai, jab career par se bhari dabav hatega. Tab tak choti-moti cheezon par dhyan dein.",
+    "sec": 45,
+    "raw_response": {
+      "message": "Khaaskar June 2027 ke aas-paas baat banti dikh rahi hai, jab career par se bhari dabav hatega. Tab tak choti-moti cheezon par dhyan dein."
+    },
+    "idx": 3
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 60,
+    "idx": 4
+  },
+  {
+    "role": "USER",
+    "text": "Meh kitne number ki hu?",
+    "sec": 60,
+    "idx": 5
+  },
+  {
+    "role": "ASTRO",
+    "text": "Aapka janam 1 tareekh ka hai, toh aapka moolank 1 banta hai. Yeh number aage chalkar aapko akele dum par aage badhne ki taqat deta hai.",
+    "sec": 75,
+    "raw_response": {
+      "message": "Aapka janam 1 tareekh ka hai, toh aapka moolank 1 banta hai. Yeh number aage chalkar aapko akele dum par aage badhne ki taqat deta hai."
+    },
+    "idx": 6
+  },
+  {
+    "role": "USER",
+    "text": "Aur is saal kaisa rahega sab?",
+    "sec": 90,
+    "idx": 7
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal thoda dhyan aur bachaav se chalna hoga, kaam mein susti aur mann mein bechaini rahegi. Par nayi skills seekhne ke liye yeh samay bahut theek hai.",
+    "sec": 105,
+    "raw_response": {
+      "message": "Is saal thoda dhyan aur bachaav se chalna hoga, kaam mein susti aur mann mein bechaini rahegi. Par nayi skills seekhne ke liye yeh samay bahut theek hai."
+    },
+    "idx": 8
+  },
+  {
+    "role": "USER",
+    "text": "Is saal kuch achha hoga ya nahi?",
+    "sec": 120,
+    "idx": 9
+  },
+  {
+    "role": "ASTRO",
+    "text": "Is saal parivaar se seekhne aur aage ki planning mein sahara milega. Mann ko shant rakhne ke liye har Somwar ko 'Om Som Somaya Namah' ka jaap karein.",
+    "sec": 135,
+    "raw_response": {
+      "message": "Is saal parivaar se seekhne aur aage ki planning mein sahara milega. Mann ko shant rakhne ke liye har Somwar ko 'Om Som Somaya Namah' ka jaap karein."
+    },
+    "idx": 10
+  },
+  {
+    "role": "USER",
+    "text": "Kab tak karna h yeh jaap?",
+    "sec": 150,
+    "idx": 11
+  },
+  {
+    "role": "USER",
+    "text": "Matlab is saal koi bada success milega ya nahi?",
+    "sec": 150,
+    "idx": 12
+  },
+  {
+    "role": "ASTRO",
+    "text": "Yeh jaap aane wale mid-2027 tak karein. Is saal bada success nahi, bas aage ki mazboot tayyari ka fal milega.",
+    "sec": 165,
+    "raw_response": {
+      "message": "Yeh jaap aane wale mid-2027 tak karein. Is saal bada success nahi, bas aage ki mazboot tayyari ka fal milega."
+    },
+    "idx": 13
+  },
+  {
+    "role": "USER",
+    "text": "Is saal paisa bhi nahi aayega kya?",
+    "sec": 180,
+    "idx": 14
+  },
+  {
+    "role": "ASTRO",
+    "text": "Thoda paisa aayega par rukega nahi, kharche lage rahenge. Badi aamdani aur bachat March 2027 se hi shuru ho paayegi.",
+    "sec": 195,
+    "raw_response": {
+      "message": "Thoda paisa aayega par rukega nahi, kharche lage rahenge. Badi aamdani aur bachat March 2027 se hi shuru ho paayegi."
+    },
+    "idx": 15
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 210,
+    "idx": 16
+  },
+  {
+    "role": "USER",
+    "text": "Kitna kharcha hoga?",
+    "sec": 210,
+    "idx": 17
+  },
+  {
+    "role": "ASTRO",
+    "text": "Kharche aam zarooraton aur tayyari par hi honge, par haath khali jaisa lagega. Shukrawar ko safed meethi cheez daan karein, fizool kharch rukega.",
+    "sec": 225,
+    "raw_response": {
+      "message": "Kharche aam zarooraton aur tayyari par hi honge, par haath khali jaisa lagega. Shukrawar ko safed meethi cheez daan karein, fizool kharch rukega."
+    },
+    "idx": 18
+  },
+  {
+    "role": "USER",
+    "text": "Aap exact batao, kitna paisa kharch hoga?",
+    "sec": 240,
+    "idx": 19
+  },
+  {
+    "role": "USER",
+    "text": "Jo mai puchh rahi wo bta ni rhe.",
+    "sec": 240,
+    "idx": 20
+  },
+  {
+    "role": "ASTRO",
+    "text": "Rupaye ka exact hisaab nahi hota, par jitni aamdani aayegi lagbhag poori hi nikal jayegi. Aapki kundli mein aage chal kar apna makaan aur karobar ke yog bhi hain, agar vistar se janna hai toh chat badha sakte hain.",
+    "sec": 255,
+    "raw_response": {
+      "message": "Rupaye ka exact hisaab nahi hota, par jitni aamdani aayegi lagbhag poori hi nikal jayegi. Aapki kundli mein aage chal kar apna makaan aur karobar ke yog bhi hain, agar vistar se janna hai toh chat badha sakte hain."
+    },
+    "idx": 21
+  },
+  {
+    "role": "USER",
+    "text": "Ok.",
+    "sec": 270,
+    "idx": 22
+  }
+]
